@@ -46,3 +46,11 @@ certs/
 lighthouse*.html
 lighthouse*.json
 lh.json
+
+# API Keys and Secrets
+.env
+*.env
+wp/var 2/www/woo.groovygallerydesigns.com/scripts/keys
+wp/var 2/www/woo.groovygallerydesigns.com/scripts/AI-Merch-bot/.env
+wp/var 2/www/woo.groovygallerydesigns.com/testing/.env
+wp/var 2/www/woo.groovygallerydesigns.com/openai/.env
