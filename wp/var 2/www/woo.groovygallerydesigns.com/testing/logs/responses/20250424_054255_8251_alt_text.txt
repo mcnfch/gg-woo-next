@@ -1,0 +1,5 @@
+===== RAW RESPONSE =====
+{"seo_optimized_Alt_tag": "Colorful star-shaped festival sunglasses perfect for rave, music festivals, and parties, with vibrant, eye-catching design."}
+
+===== PARSED RESULT =====
+{'seo_optimized_Alt_tag': 'Colorful star-shaped festival sunglasses perfect for rave, music festivals, and parties, with vibrant, eye-catching design.'}

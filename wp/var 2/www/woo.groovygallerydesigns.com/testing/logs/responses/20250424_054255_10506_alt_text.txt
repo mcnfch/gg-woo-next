@@ -1,0 +1,5 @@
+===== RAW RESPONSE =====
+{"seo_optimized_Alt_tag": "Colorful neon festival sunglasses with reflective, vibrant lenses perfect for raves, music festivals, and party celebrations."}
+
+===== PARSED RESULT =====
+{'seo_optimized_Alt_tag': 'Colorful neon festival sunglasses with reflective, vibrant lenses perfect for raves, music festivals, and party celebrations.'}

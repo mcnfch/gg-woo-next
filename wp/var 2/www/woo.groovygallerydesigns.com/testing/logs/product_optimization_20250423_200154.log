@@ -1,0 +1,593 @@
+2025-04-23 20:01:54,472 - INFO - Starting new optimization run at 20250423_200154
+2025-04-23 20:01:54,548 - INFO - Starting product optimization process
+2025-04-23 20:01:54,551 - INFO - Created backup at /var/www/woo.groovygallerydesigns.com/testing/data/festival-rave-outfits-backup.json
+2025-04-23 20:01:54,551 - INFO - Found 10 products to process
+2025-04-23 20:01:54,551 - INFO - Processing product 1/10
+2025-04-23 20:01:54,551 - INFO - Processing product: 11775 - Black White Irregular Cyber Art Stripe Jumpsuit Holiday Party Cosplay Costume Halloween Shows Women Bodysuit Performance Zentai
+2025-04-23 20:01:54,551 - INFO - Generating optimized title for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sa7651643b2714f1483d73842bbc101a4T.webp
+2025-04-23 20:01:54,551 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sa7651643b2714f1483d73842bbc101a4T.webp
+2025-04-23 20:01:54,557 - INFO - Uploading image to OpenAI: /tmp/tmpc6u_xxd0.webp
+2025-04-23 20:01:55,299 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-23 20:01:55,853 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-23 20:01:56,419 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_dhIZNgjozrWseDGgoyojH6BW/messages "HTTP/1.1 200 OK"
+2025-04-23 20:01:58,465 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_dhIZNgjozrWseDGgoyojH6BW/runs "HTTP/1.1 200 OK"
+2025-04-23 20:02:04,306 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_dhIZNgjozrWseDGgoyojH6BW/runs/run_j86H3zxpubhwTWfVzUV4Y9Xh "HTTP/1.1 200 OK"
+2025-04-23 20:02:06,841 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_dhIZNgjozrWseDGgoyojH6BW/runs/run_j86H3zxpubhwTWfVzUV4Y9Xh "HTTP/1.1 200 OK"
+2025-04-23 20:02:09,166 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_dhIZNgjozrWseDGgoyojH6BW/runs/run_j86H3zxpubhwTWfVzUV4Y9Xh "HTTP/1.1 200 OK"
+2025-04-23 20:02:09,323 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_dhIZNgjozrWseDGgoyojH6BW/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-23 20:02:09,325 - INFO - ===== RAW RESPONSE FROM TITLE ASSISTANT FOR PRODUCT 11775 =====
+2025-04-23 20:02:09,325 - INFO - {"seo_optimized_title": "Tribal Geometric Patterned Rave Jumpsuit for Festivals and Nightlife" }
+2025-04-23 20:02:09,325 - INFO - ===== PARSED RESULT =====
+2025-04-23 20:02:09,325 - INFO - {'seo_optimized_title': 'Tribal Geometric Patterned Rave Jumpsuit for Festivals and Nightlife'}
+2025-04-23 20:02:09,325 - INFO - ================================================================================
+2025-04-23 20:02:09,864 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-U91gXEnKdMjciiYPhkyiVJ "HTTP/1.1 200 OK"
+2025-04-23 20:02:09,865 - INFO - Generated title: Tribal Geometric Patterned Rave Jumpsuit for Festivals and Nightlife
+2025-04-23 20:02:09,865 - INFO - Generating optimized description for title: Tribal Geometric Patterned Rave Jumpsuit for Festivals and Nightlife
+2025-04-23 20:02:09,865 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sa7651643b2714f1483d73842bbc101a4T.webp
+2025-04-23 20:02:09,871 - INFO - Uploading image to OpenAI: /tmp/tmp2nbmj9ef.webp
+2025-04-23 20:02:10,652 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-23 20:02:10,890 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-23 20:02:11,352 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_IpeUpO57liosFNUb7NbS2IFu/messages "HTTP/1.1 200 OK"
+2025-04-23 20:02:12,465 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_IpeUpO57liosFNUb7NbS2IFu/runs "HTTP/1.1 200 OK"
+2025-04-23 20:02:12,939 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_IpeUpO57liosFNUb7NbS2IFu/runs/run_HN1VM4sdj17LHagDHRj69vdB "HTTP/1.1 200 OK"
+2025-04-23 20:02:15,262 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_IpeUpO57liosFNUb7NbS2IFu/runs/run_HN1VM4sdj17LHagDHRj69vdB "HTTP/1.1 200 OK"
+2025-04-23 20:02:17,521 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_IpeUpO57liosFNUb7NbS2IFu/runs/run_HN1VM4sdj17LHagDHRj69vdB "HTTP/1.1 200 OK"
+2025-04-23 20:02:17,710 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_IpeUpO57liosFNUb7NbS2IFu/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-23 20:02:17,711 - INFO - ===== RAW RESPONSE FROM DESCRIPTION ASSISTANT FOR PRODUCT 11775 =====
+2025-04-23 20:02:17,711 - INFO - {
+  "seo_optimized_description": "Elevate your festival and rave fashion with this eye-catching tribal geometric patterned jumpsuit. Designed for music festivals, nightclubs, and energetic rave events, this body-hugging outfit features bold black and white optical illusions and intricate tribal motifs that guarantee you stand out in any crowd. Perfect for dancing all night long, its comfortable yet stylish fit makes it ideal for festival attendees seeking a unique and vibrant look. Embrace the nightlife with this striking, body-con jumpsuit that combines tribal artistry with modern rave aesthetics."
+}
+2025-04-23 20:02:17,711 - INFO - ===== PARSED RESULT =====
+2025-04-23 20:02:17,711 - INFO - {'seo_optimized_description': 'Elevate your festival and rave fashion with this eye-catching tribal geometric patterned jumpsuit. Designed for music festivals, nightclubs, and energetic rave events, this body-hugging outfit features bold black and white optical illusions and intricate tribal motifs that guarantee you stand out in any crowd. Perfect for dancing all night long, its comfortable yet stylish fit makes it ideal for festival attendees seeking a unique and vibrant look. Embrace the nightlife with this striking, body-con jumpsuit that combines tribal artistry with modern rave aesthetics.'}
+2025-04-23 20:02:17,711 - INFO - ================================================================================
+2025-04-23 20:02:18,031 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-AmCg48SMwCkVrt1AGpjESo "HTTP/1.1 200 OK"
+2025-04-23 20:02:18,031 - INFO - Generated description: Elevate your festival and rave fashion with this eye-catching tribal geometric patterned jumpsuit. Designed for music festivals, nightclubs, and energetic rave events, this body-hugging outfit features bold black and white optical illusions and intricate tribal motifs that guarantee you stand out in any crowd. Perfect for dancing all night long, its comfortable yet stylish fit makes it ideal for festival attendees seeking a unique and vibrant look. Embrace the nightlife with this striking, body-con jumpsuit that combines tribal artistry with modern rave aesthetics.
+2025-04-23 20:02:18,031 - INFO - Generating optimized alt text for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sa7651643b2714f1483d73842bbc101a4T.webp
+2025-04-23 20:02:18,031 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sa7651643b2714f1483d73842bbc101a4T.webp
+2025-04-23 20:02:18,037 - INFO - Uploading image to OpenAI: /tmp/tmp0xywwcod.webp
+2025-04-23 20:02:18,512 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-23 20:02:18,756 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-23 20:02:19,209 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_wdt71DZB2iJWhoJ7VBIb2RJd/messages "HTTP/1.1 200 OK"
+2025-04-23 20:02:20,128 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_wdt71DZB2iJWhoJ7VBIb2RJd/runs "HTTP/1.1 200 OK"
+2025-04-23 20:02:20,374 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_wdt71DZB2iJWhoJ7VBIb2RJd/runs/run_gxhlcGfNdBpaJyinOvLcKyoX "HTTP/1.1 200 OK"
+2025-04-23 20:02:22,798 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_wdt71DZB2iJWhoJ7VBIb2RJd/runs/run_gxhlcGfNdBpaJyinOvLcKyoX "HTTP/1.1 200 OK"
+2025-04-23 20:02:25,091 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_wdt71DZB2iJWhoJ7VBIb2RJd/runs/run_gxhlcGfNdBpaJyinOvLcKyoX "HTTP/1.1 200 OK"
+2025-04-23 20:02:25,406 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_wdt71DZB2iJWhoJ7VBIb2RJd/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-23 20:02:25,407 - INFO - ===== RAW RESPONSE FROM ALT_TEXT ASSISTANT FOR PRODUCT 11775 =====
+2025-04-23 20:02:25,407 - INFO - {
+  "seo_optimized_Alt_tag": "Black and white tribal geometric patterned rave jumpsuit for festivals, featuring optical illusions and tribal motifs, perfect for nightlife, dancing, and rave events"
+}
+2025-04-23 20:02:25,407 - INFO - ===== PARSED RESULT =====
+2025-04-23 20:02:25,407 - INFO - {'seo_optimized_Alt_tag': 'Black and white tribal geometric patterned rave jumpsuit for festivals, featuring optical illusions and tribal motifs, perfect for nightlife, dancing, and rave events'}
+2025-04-23 20:02:25,407 - INFO - ================================================================================
+2025-04-23 20:02:25,637 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-7XBjZwxuE454x2a5M3VJDj "HTTP/1.1 200 OK"
+2025-04-23 20:02:25,639 - INFO - Generated alt text: Black and white tribal geometric patterned rave jumpsuit for festivals, featuring optical illusions and tribal motifs, perfect for nightlife, dancing, and rave events
+2025-04-23 20:02:25,639 - INFO - Processing product 2/10
+2025-04-23 20:02:25,639 - INFO - Processing product: 11763 - [You're My Secret] Multicolour Printing Holiday Women Jumpsuit Halloween Bodysuits Cosplay Costumes Role Playing Dress Up Outfit
+2025-04-23 20:02:25,639 - INFO - Generating optimized title for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S548499a1bfb74c7ca360d807895ea7f0Y.webp
+2025-04-23 20:02:25,639 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S548499a1bfb74c7ca360d807895ea7f0Y.webp
+2025-04-23 20:02:25,645 - INFO - Uploading image to OpenAI: /tmp/tmp656f4yic.webp
+2025-04-23 20:02:26,083 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-23 20:02:26,350 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-23 20:02:27,007 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_BIQ7zLUjF0SrX2pGpQlXbIFC/messages "HTTP/1.1 200 OK"
+2025-04-23 20:02:27,935 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_BIQ7zLUjF0SrX2pGpQlXbIFC/runs "HTTP/1.1 200 OK"
+2025-04-23 20:02:28,157 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_BIQ7zLUjF0SrX2pGpQlXbIFC/runs/run_cWEXD9xoeR8yuMchCMS28TB0 "HTTP/1.1 200 OK"
+2025-04-23 20:02:30,409 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_BIQ7zLUjF0SrX2pGpQlXbIFC/runs/run_cWEXD9xoeR8yuMchCMS28TB0 "HTTP/1.1 200 OK"
+2025-04-23 20:02:32,806 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_BIQ7zLUjF0SrX2pGpQlXbIFC/runs/run_cWEXD9xoeR8yuMchCMS28TB0 "HTTP/1.1 200 OK"
+2025-04-23 20:02:35,076 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_BIQ7zLUjF0SrX2pGpQlXbIFC/runs/run_cWEXD9xoeR8yuMchCMS28TB0 "HTTP/1.1 200 OK"
+2025-04-23 20:02:35,205 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_BIQ7zLUjF0SrX2pGpQlXbIFC/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-23 20:02:35,206 - INFO - ===== RAW RESPONSE FROM TITLE ASSISTANT FOR PRODUCT 11763 =====
+2025-04-23 20:02:35,206 - INFO - {
+  "seo_optimized_title": "Vibrant Psychedelic Rave Jumpsuit for Festival Parties"
+}
+2025-04-23 20:02:35,206 - INFO - ===== PARSED RESULT =====
+2025-04-23 20:02:35,206 - INFO - {'seo_optimized_title': 'Vibrant Psychedelic Rave Jumpsuit for Festival Parties'}
+2025-04-23 20:02:35,206 - INFO - ================================================================================
+2025-04-23 20:02:35,471 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-99Ey4ufZxBeVhQRsqreM4b "HTTP/1.1 200 OK"
+2025-04-23 20:02:35,472 - INFO - Generated title: Vibrant Psychedelic Rave Jumpsuit for Festival Parties
+2025-04-23 20:02:35,472 - INFO - Generating optimized description for title: Vibrant Psychedelic Rave Jumpsuit for Festival Parties
+2025-04-23 20:02:35,472 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S548499a1bfb74c7ca360d807895ea7f0Y.webp
+2025-04-23 20:02:35,478 - INFO - Uploading image to OpenAI: /tmp/tmp72319awa.webp
+2025-04-23 20:02:36,126 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-23 20:02:36,365 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-23 20:02:36,865 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_2wW8SstMmu6D5h90ezMHkIVI/messages "HTTP/1.1 200 OK"
+2025-04-23 20:02:38,156 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_2wW8SstMmu6D5h90ezMHkIVI/runs "HTTP/1.1 200 OK"
+2025-04-23 20:02:38,741 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_2wW8SstMmu6D5h90ezMHkIVI/runs/run_tT50mK9U0yxqVivouf6zY0QB "HTTP/1.1 200 OK"
+2025-04-23 20:02:40,970 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_2wW8SstMmu6D5h90ezMHkIVI/runs/run_tT50mK9U0yxqVivouf6zY0QB "HTTP/1.1 200 OK"
+2025-04-23 20:02:43,277 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_2wW8SstMmu6D5h90ezMHkIVI/runs/run_tT50mK9U0yxqVivouf6zY0QB "HTTP/1.1 200 OK"
+2025-04-23 20:02:43,425 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_2wW8SstMmu6D5h90ezMHkIVI/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-23 20:02:43,426 - INFO - ===== RAW RESPONSE FROM DESCRIPTION ASSISTANT FOR PRODUCT 11763 =====
+2025-04-23 20:02:43,426 - INFO - {
+  "seo_optimized_description": "Elevate your festival and rave look with our Vibrant Psychedelic Rave Jumpsuit, featuring bold, trippy patterns in vivid shades of purple, pink, and blue. Designed for maximum comfort and eye-catching style, this high-neck, long-sleeve jumpsuit is perfect for music festivals, dance parties, and nightlife events. Made from stretchy, lightweight fabric, it offers freedom of movement and durability, making you stand out on the dance floor. Complete your rave outfit with chunky boots and vibrant accessories for an unforgettable festival experience."
+}
+2025-04-23 20:02:43,426 - INFO - ===== PARSED RESULT =====
+2025-04-23 20:02:43,426 - INFO - {'seo_optimized_description': 'Elevate your festival and rave look with our Vibrant Psychedelic Rave Jumpsuit, featuring bold, trippy patterns in vivid shades of purple, pink, and blue. Designed for maximum comfort and eye-catching style, this high-neck, long-sleeve jumpsuit is perfect for music festivals, dance parties, and nightlife events. Made from stretchy, lightweight fabric, it offers freedom of movement and durability, making you stand out on the dance floor. Complete your rave outfit with chunky boots and vibrant accessories for an unforgettable festival experience.'}
+2025-04-23 20:02:43,426 - INFO - ================================================================================
+2025-04-23 20:02:44,359 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-DVc4ou9ygMpCWdzBpovbgN "HTTP/1.1 200 OK"
+2025-04-23 20:02:44,363 - INFO - Generated description: Elevate your festival and rave look with our Vibrant Psychedelic Rave Jumpsuit, featuring bold, trippy patterns in vivid shades of purple, pink, and blue. Designed for maximum comfort and eye-catching style, this high-neck, long-sleeve jumpsuit is perfect for music festivals, dance parties, and nightlife events. Made from stretchy, lightweight fabric, it offers freedom of movement and durability, making you stand out on the dance floor. Complete your rave outfit with chunky boots and vibrant accessories for an unforgettable festival experience.
+2025-04-23 20:02:44,364 - INFO - Generating optimized alt text for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S548499a1bfb74c7ca360d807895ea7f0Y.webp
+2025-04-23 20:02:44,364 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S548499a1bfb74c7ca360d807895ea7f0Y.webp
+2025-04-23 20:02:44,369 - INFO - Uploading image to OpenAI: /tmp/tmp_kewf7j9.webp
+2025-04-23 20:02:44,901 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-23 20:02:45,210 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-23 20:02:46,110 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_cn3LuBH6XOvEkKNFK4EbcG7i/messages "HTTP/1.1 200 OK"
+2025-04-23 20:02:48,007 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_cn3LuBH6XOvEkKNFK4EbcG7i/runs "HTTP/1.1 200 OK"
+2025-04-23 20:02:48,243 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_cn3LuBH6XOvEkKNFK4EbcG7i/runs/run_np7V2AIifdvC1TMkUCamybQ8 "HTTP/1.1 200 OK"
+2025-04-23 20:02:50,472 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_cn3LuBH6XOvEkKNFK4EbcG7i/runs/run_np7V2AIifdvC1TMkUCamybQ8 "HTTP/1.1 200 OK"
+2025-04-23 20:02:52,709 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_cn3LuBH6XOvEkKNFK4EbcG7i/runs/run_np7V2AIifdvC1TMkUCamybQ8 "HTTP/1.1 200 OK"
+2025-04-23 20:02:52,872 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_cn3LuBH6XOvEkKNFK4EbcG7i/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-23 20:02:52,872 - INFO - ===== RAW RESPONSE FROM ALT_TEXT ASSISTANT FOR PRODUCT 11763 =====
+2025-04-23 20:02:52,872 - INFO - {
+  "seo_optimized_Alt_tag": "Vibrant psychedelic rave jumpsuit with bold purple, pink, and blue patterns, high-neck long sleeves, stretchy lightweight fabric perfect for music festivals, dance parties, and nightlife events, paired with chunky boots and vibrant accessories"
+}
+2025-04-23 20:02:52,873 - INFO - ===== PARSED RESULT =====
+2025-04-23 20:02:52,873 - INFO - {'seo_optimized_Alt_tag': 'Vibrant psychedelic rave jumpsuit with bold purple, pink, and blue patterns, high-neck long sleeves, stretchy lightweight fabric perfect for music festivals, dance parties, and nightlife events, paired with chunky boots and vibrant accessories'}
+2025-04-23 20:02:52,873 - INFO - ================================================================================
+2025-04-23 20:02:53,111 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-YQG5xCha9bXYFYrMnMrGzj "HTTP/1.1 200 OK"
+2025-04-23 20:02:53,112 - INFO - Generated alt text: Vibrant psychedelic rave jumpsuit with bold purple, pink, and blue patterns, high-neck long sleeves, stretchy lightweight fabric perfect for music festivals, dance parties, and nightlife events, paired with chunky boots and vibrant accessories
+2025-04-23 20:02:53,112 - INFO - Processing product 3/10
+2025-04-23 20:02:53,112 - INFO - Processing product: 11725 - VIP FASHION Women BuzzSaw Costume Sexy Jumpsuit Elegant Sporty Party Bodysuits Art Festival Catsuit Performance Show Zentai Suit
+2025-04-23 20:02:53,112 - INFO - Generating optimized title for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S85d047efdb6e4a27a5fb60a7baaae8d3G.webp
+2025-04-23 20:02:53,112 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S85d047efdb6e4a27a5fb60a7baaae8d3G.webp
+2025-04-23 20:02:53,116 - INFO - Uploading image to OpenAI: /tmp/tmp2qr44j2m.webp
+2025-04-23 20:02:53,579 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-23 20:02:53,815 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-23 20:02:54,264 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_KGRih6mNh3q6pJCIlVI9yp36/messages "HTTP/1.1 200 OK"
+2025-04-23 20:02:55,164 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_KGRih6mNh3q6pJCIlVI9yp36/runs "HTTP/1.1 200 OK"
+2025-04-23 20:02:55,587 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_KGRih6mNh3q6pJCIlVI9yp36/runs/run_tR1vOOtq0SMSXfQxCeE66KCT "HTTP/1.1 200 OK"
+2025-04-23 20:02:57,833 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_KGRih6mNh3q6pJCIlVI9yp36/runs/run_tR1vOOtq0SMSXfQxCeE66KCT "HTTP/1.1 200 OK"
+2025-04-23 20:02:58,000 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_KGRih6mNh3q6pJCIlVI9yp36/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-23 20:02:58,001 - INFO - ===== RAW RESPONSE FROM TITLE ASSISTANT FOR PRODUCT 11725 =====
+2025-04-23 20:02:58,001 - INFO - {"seo_optimized_title": "Futuristic Black and White Geometric Rave Outfit for Festival and Party Enthusiasts"}
+2025-04-23 20:02:58,001 - INFO - ===== PARSED RESULT =====
+2025-04-23 20:02:58,001 - INFO - {'seo_optimized_title': 'Futuristic Black and White Geometric Rave Outfit for Festival and Party Enthusiasts'}
+2025-04-23 20:02:58,001 - INFO - ================================================================================
+2025-04-23 20:02:58,225 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-LjGpQbmTV1HDzFFf6wvaqp "HTTP/1.1 200 OK"
+2025-04-23 20:02:58,226 - INFO - Generated title: Futuristic Black and White Geometric Rave Outfit for Festival and Party Enthusiasts
+2025-04-23 20:02:58,226 - INFO - Generating optimized description for title: Futuristic Black and White Geometric Rave Outfit for Festival and Party Enthusiasts
+2025-04-23 20:02:58,226 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S85d047efdb6e4a27a5fb60a7baaae8d3G.webp
+2025-04-23 20:02:58,230 - INFO - Uploading image to OpenAI: /tmp/tmpju3b9grb.webp
+2025-04-23 20:02:58,591 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-23 20:02:58,867 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-23 20:02:59,298 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_QbRSpK2slP92ZUNUdtRp5uHf/messages "HTTP/1.1 200 OK"
+2025-04-23 20:03:00,435 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_QbRSpK2slP92ZUNUdtRp5uHf/runs "HTTP/1.1 200 OK"
+2025-04-23 20:03:00,709 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_QbRSpK2slP92ZUNUdtRp5uHf/runs/run_yos9VSBuSPlO72oGnyFH05QQ "HTTP/1.1 200 OK"
+2025-04-23 20:03:03,048 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_QbRSpK2slP92ZUNUdtRp5uHf/runs/run_yos9VSBuSPlO72oGnyFH05QQ "HTTP/1.1 200 OK"
+2025-04-23 20:03:03,189 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_QbRSpK2slP92ZUNUdtRp5uHf/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-23 20:03:03,190 - INFO - ===== RAW RESPONSE FROM DESCRIPTION ASSISTANT FOR PRODUCT 11725 =====
+2025-04-23 20:03:03,190 - INFO - {
+  "seo_optimized_description": "Elevate your festival and rave experience with this futuristic black and white geometric bodysuit. Designed for bold party enthusiasts, this striking outfit features a sleek, form-fitting silhouette with eye-catching, symmetrical patterns that create a visually stunning effect under vibrant festival lights. Perfect for music festivals, dance parties, and rave events, this high-quality, comfortable jumpsuit combines style and performance. Make a statement and stand out in any crowd with this edgy, fashion-forward rave costume that embodies modern rave culture and futuristic aesthetics."
+}
+2025-04-23 20:03:03,190 - INFO - ===== PARSED RESULT =====
+2025-04-23 20:03:03,190 - INFO - {'seo_optimized_description': 'Elevate your festival and rave experience with this futuristic black and white geometric bodysuit. Designed for bold party enthusiasts, this striking outfit features a sleek, form-fitting silhouette with eye-catching, symmetrical patterns that create a visually stunning effect under vibrant festival lights. Perfect for music festivals, dance parties, and rave events, this high-quality, comfortable jumpsuit combines style and performance. Make a statement and stand out in any crowd with this edgy, fashion-forward rave costume that embodies modern rave culture and futuristic aesthetics.'}
+2025-04-23 20:03:03,190 - INFO - ================================================================================
+2025-04-23 20:03:03,450 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-JagPQmZTVJcBoKJ8uv3HBd "HTTP/1.1 200 OK"
+2025-04-23 20:03:03,450 - INFO - Generated description: Elevate your festival and rave experience with this futuristic black and white geometric bodysuit. Designed for bold party enthusiasts, this striking outfit features a sleek, form-fitting silhouette with eye-catching, symmetrical patterns that create a visually stunning effect under vibrant festival lights. Perfect for music festivals, dance parties, and rave events, this high-quality, comfortable jumpsuit combines style and performance. Make a statement and stand out in any crowd with this edgy, fashion-forward rave costume that embodies modern rave culture and futuristic aesthetics.
+2025-04-23 20:03:03,451 - INFO - Generating optimized alt text for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S85d047efdb6e4a27a5fb60a7baaae8d3G.webp
+2025-04-23 20:03:03,451 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S85d047efdb6e4a27a5fb60a7baaae8d3G.webp
+2025-04-23 20:03:03,455 - INFO - Uploading image to OpenAI: /tmp/tmpk6jb8pva.webp
+2025-04-23 20:03:03,922 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-23 20:03:04,171 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-23 20:03:04,551 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_oSmXFS3YKtR4CHDTiEaQjEC6/messages "HTTP/1.1 200 OK"
+2025-04-23 20:03:07,042 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_oSmXFS3YKtR4CHDTiEaQjEC6/runs "HTTP/1.1 200 OK"
+2025-04-23 20:03:07,414 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_oSmXFS3YKtR4CHDTiEaQjEC6/runs/run_3SMCyTA5fUs8K1yIheqvE8NL "HTTP/1.1 200 OK"
+2025-04-23 20:03:10,041 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_oSmXFS3YKtR4CHDTiEaQjEC6/runs/run_3SMCyTA5fUs8K1yIheqvE8NL "HTTP/1.1 200 OK"
+2025-04-23 20:03:10,160 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_oSmXFS3YKtR4CHDTiEaQjEC6/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-23 20:03:10,161 - INFO - ===== RAW RESPONSE FROM ALT_TEXT ASSISTANT FOR PRODUCT 11725 =====
+2025-04-23 20:03:10,161 - INFO - { "seo_optimized_Alt_tag": "Futuristic black and white geometric rave outfit for festival and party enthusiasts, form-fitting bodysuit with symmetrical patterns, ideal for music festivals, dance parties, and rave events, embodying modern rave culture and futuristic aesthetics" }
+2025-04-23 20:03:10,161 - INFO - ===== PARSED RESULT =====
+2025-04-23 20:03:10,161 - INFO - {'seo_optimized_Alt_tag': 'Futuristic black and white geometric rave outfit for festival and party enthusiasts, form-fitting bodysuit with symmetrical patterns, ideal for music festivals, dance parties, and rave events, embodying modern rave culture and futuristic aesthetics'}
+2025-04-23 20:03:10,161 - INFO - ================================================================================
+2025-04-23 20:03:10,499 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-N5avBQiP8THq3TeJYmxRcn "HTTP/1.1 200 OK"
+2025-04-23 20:03:10,499 - INFO - Generated alt text: Futuristic black and white geometric rave outfit for festival and party enthusiasts, form-fitting bodysuit with symmetrical patterns, ideal for music festivals, dance parties, and rave events, embodying modern rave culture and futuristic aesthetics
+2025-04-23 20:03:10,500 - INFO - Processing product 4/10
+2025-04-23 20:03:10,500 - INFO - Processing product: 11709 - [You're My Secret] Robot Punk Jumpsuit Catsuit Halloween Cosplay Costumes For Women Carnival Party Long Sleeve Bodysuit Outfit
+2025-04-23 20:03:10,500 - INFO - Generating optimized title for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S1ed0fe33846a44b8893b6d37a20207ady.webp
+2025-04-23 20:03:10,500 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S1ed0fe33846a44b8893b6d37a20207ady.webp
+2025-04-23 20:03:10,504 - INFO - Uploading image to OpenAI: /tmp/tmpifed9kjj.webp
+2025-04-23 20:03:10,911 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-23 20:03:11,817 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-23 20:03:12,633 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_D8VfLMeSOANI0pcfcDnLXcA0/messages "HTTP/1.1 200 OK"
+2025-04-23 20:03:14,096 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_D8VfLMeSOANI0pcfcDnLXcA0/runs "HTTP/1.1 200 OK"
+2025-04-23 20:03:15,928 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_D8VfLMeSOANI0pcfcDnLXcA0/runs/run_k5UWIZsl351yXRZJV4YzUxhn "HTTP/1.1 200 OK"
+2025-04-23 20:03:18,189 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_D8VfLMeSOANI0pcfcDnLXcA0/runs/run_k5UWIZsl351yXRZJV4YzUxhn "HTTP/1.1 200 OK"
+2025-04-23 20:03:18,373 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_D8VfLMeSOANI0pcfcDnLXcA0/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-23 20:03:18,374 - INFO - ===== RAW RESPONSE FROM TITLE ASSISTANT FOR PRODUCT 11709 =====
+2025-04-23 20:03:18,374 - INFO - {
+  "seo_optimized_title": "Futuristic Cyber Bodywear for Rave Festival Enthusiasts"
+}
+2025-04-23 20:03:18,374 - INFO - ===== PARSED RESULT =====
+2025-04-23 20:03:18,374 - INFO - {'seo_optimized_title': 'Futuristic Cyber Bodywear for Rave Festival Enthusiasts'}
+2025-04-23 20:03:18,374 - INFO - ================================================================================
+2025-04-23 20:03:18,621 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-5wBi3UXHeZKw32NfporkKr "HTTP/1.1 200 OK"
+2025-04-23 20:03:18,621 - INFO - Generated title: Futuristic Cyber Bodywear for Rave Festival Enthusiasts
+2025-04-23 20:03:18,621 - INFO - Generating optimized description for title: Futuristic Cyber Bodywear for Rave Festival Enthusiasts
+2025-04-23 20:03:18,621 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S1ed0fe33846a44b8893b6d37a20207ady.webp
+2025-04-23 20:03:18,626 - INFO - Uploading image to OpenAI: /tmp/tmpi_le2q4b.webp
+2025-04-23 20:03:19,060 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-23 20:03:20,994 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-23 20:03:21,695 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_0sHvuA7xqwJqJ7dtnzpIGCjn/messages "HTTP/1.1 200 OK"
+2025-04-23 20:03:22,987 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_0sHvuA7xqwJqJ7dtnzpIGCjn/runs "HTTP/1.1 200 OK"
+2025-04-23 20:03:23,412 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_0sHvuA7xqwJqJ7dtnzpIGCjn/runs/run_YTgnUZnckz3nFAqTBPzhwuxz "HTTP/1.1 200 OK"
+2025-04-23 20:03:25,691 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_0sHvuA7xqwJqJ7dtnzpIGCjn/runs/run_YTgnUZnckz3nFAqTBPzhwuxz "HTTP/1.1 200 OK"
+2025-04-23 20:03:28,034 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_0sHvuA7xqwJqJ7dtnzpIGCjn/runs/run_YTgnUZnckz3nFAqTBPzhwuxz "HTTP/1.1 200 OK"
+2025-04-23 20:03:28,208 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_0sHvuA7xqwJqJ7dtnzpIGCjn/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-23 20:03:28,209 - INFO - ===== RAW RESPONSE FROM DESCRIPTION ASSISTANT FOR PRODUCT 11709 =====
+2025-04-23 20:03:28,209 - INFO - {"seo_optimized_description": "Elevate your rave festival experience with our futuristic cyber bodywear, designed for thrill-seekers and electronic dance music enthusiasts. Featuring cutting-edge, sci-fi inspired designs with sleek, high-tech details, this bodywear seamlessly blends style and functionality. Perfect for night-time festivals, LED light shows, and immersive electronic events, our cyber bodywear ensures you stand out on the dance floor. Embrace the digital revolution and express your bold personality with this innovative, form-fitting costume that combines futuristic aesthetics with ultimate comfort, making it an essential piece for any rave or festival wardrobe."}
+2025-04-23 20:03:28,209 - INFO - ===== PARSED RESULT =====
+2025-04-23 20:03:28,209 - INFO - {'seo_optimized_description': 'Elevate your rave festival experience with our futuristic cyber bodywear, designed for thrill-seekers and electronic dance music enthusiasts. Featuring cutting-edge, sci-fi inspired designs with sleek, high-tech details, this bodywear seamlessly blends style and functionality. Perfect for night-time festivals, LED light shows, and immersive electronic events, our cyber bodywear ensures you stand out on the dance floor. Embrace the digital revolution and express your bold personality with this innovative, form-fitting costume that combines futuristic aesthetics with ultimate comfort, making it an essential piece for any rave or festival wardrobe.'}
+2025-04-23 20:03:28,209 - INFO - ================================================================================
+2025-04-23 20:03:28,451 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-FDoJpDeLY7CzWwFHAq6yiZ "HTTP/1.1 200 OK"
+2025-04-23 20:03:28,451 - INFO - Generated description: Elevate your rave festival experience with our futuristic cyber bodywear, designed for thrill-seekers and electronic dance music enthusiasts. Featuring cutting-edge, sci-fi inspired designs with sleek, high-tech details, this bodywear seamlessly blends style and functionality. Perfect for night-time festivals, LED light shows, and immersive electronic events, our cyber bodywear ensures you stand out on the dance floor. Embrace the digital revolution and express your bold personality with this innovative, form-fitting costume that combines futuristic aesthetics with ultimate comfort, making it an essential piece for any rave or festival wardrobe.
+2025-04-23 20:03:28,451 - INFO - Generating optimized alt text for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S1ed0fe33846a44b8893b6d37a20207ady.webp
+2025-04-23 20:03:28,451 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S1ed0fe33846a44b8893b6d37a20207ady.webp
+2025-04-23 20:03:28,456 - INFO - Uploading image to OpenAI: /tmp/tmp6jul31t1.webp
+2025-04-23 20:03:28,825 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-23 20:03:29,153 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-23 20:03:29,583 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_8jCPf0s889h6nYcmeuR1pqdM/messages "HTTP/1.1 200 OK"
+2025-04-23 20:03:30,510 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_8jCPf0s889h6nYcmeuR1pqdM/runs "HTTP/1.1 200 OK"
+2025-04-23 20:03:30,751 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_8jCPf0s889h6nYcmeuR1pqdM/runs/run_IoDPEGp35mGV0dnWqKiGRmiC "HTTP/1.1 200 OK"
+2025-04-23 20:03:33,142 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_8jCPf0s889h6nYcmeuR1pqdM/runs/run_IoDPEGp35mGV0dnWqKiGRmiC "HTTP/1.1 200 OK"
+2025-04-23 20:03:33,285 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_8jCPf0s889h6nYcmeuR1pqdM/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-23 20:03:33,286 - INFO - ===== RAW RESPONSE FROM ALT_TEXT ASSISTANT FOR PRODUCT 11709 =====
+2025-04-23 20:03:33,286 - INFO - { "seo_optimized_Alt_tag": "Futuristic cyber bodywear for rave festival enthusiasts featuring sci-fi inspired high-tech designs, glowing LED accents, and form-fitting comfort perfect for electronic dance music events and night-time festivals." }
+2025-04-23 20:03:33,286 - INFO - ===== PARSED RESULT =====
+2025-04-23 20:03:33,286 - INFO - {'seo_optimized_Alt_tag': 'Futuristic cyber bodywear for rave festival enthusiasts featuring sci-fi inspired high-tech designs, glowing LED accents, and form-fitting comfort perfect for electronic dance music events and night-time festivals.'}
+2025-04-23 20:03:33,286 - INFO - ================================================================================
+2025-04-23 20:03:33,470 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-9k4uVPyfT7ksaZsabWGb3T "HTTP/1.1 200 OK"
+2025-04-23 20:03:33,478 - INFO - Generated alt text: Futuristic cyber bodywear for rave festival enthusiasts featuring sci-fi inspired high-tech designs, glowing LED accents, and form-fitting comfort perfect for electronic dance music events and night-time festivals.
+2025-04-23 20:03:33,478 - INFO - Processing product 5/10
+2025-04-23 20:03:33,478 - INFO - Processing product: 11675 - VIP FASHION Female Halloween Costume For Women Cosplay Robot Printed Costumes Jumpsuit Skull Carnival Costume Bodysuit Rompers
+2025-04-23 20:03:33,478 - INFO - Generating optimized title for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-H283ca2da927944808303a8b9cbe87ef8B.webp
+2025-04-23 20:03:33,479 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-H283ca2da927944808303a8b9cbe87ef8B.webp
+2025-04-23 20:03:33,483 - INFO - Uploading image to OpenAI: /tmp/tmpb8xz2zt1.webp
+2025-04-23 20:03:33,825 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-23 20:03:34,053 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-23 20:03:34,541 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_hA0qCaTs53dwjCiK2owTGmSr/messages "HTTP/1.1 200 OK"
+2025-04-23 20:03:35,763 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_hA0qCaTs53dwjCiK2owTGmSr/runs "HTTP/1.1 200 OK"
+2025-04-23 20:03:36,031 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_hA0qCaTs53dwjCiK2owTGmSr/runs/run_OylsBs8yNNSBCNuEH7NEcOEh "HTTP/1.1 200 OK"
+2025-04-23 20:03:38,257 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_hA0qCaTs53dwjCiK2owTGmSr/runs/run_OylsBs8yNNSBCNuEH7NEcOEh "HTTP/1.1 200 OK"
+2025-04-23 20:03:40,512 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_hA0qCaTs53dwjCiK2owTGmSr/runs/run_OylsBs8yNNSBCNuEH7NEcOEh "HTTP/1.1 200 OK"
+2025-04-23 20:03:40,742 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_hA0qCaTs53dwjCiK2owTGmSr/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-23 20:03:40,743 - INFO - ===== RAW RESPONSE FROM TITLE ASSISTANT FOR PRODUCT 11675 =====
+2025-04-23 20:03:40,743 - INFO - {"seo_optimized_title": "Futuristic Cyber Skeleton Jumpsuits for Rave Festivals and Burning Man Events"}
+2025-04-23 20:03:40,743 - INFO - ===== PARSED RESULT =====
+2025-04-23 20:03:40,743 - INFO - {'seo_optimized_title': 'Futuristic Cyber Skeleton Jumpsuits for Rave Festivals and Burning Man Events'}
+2025-04-23 20:03:40,743 - INFO - ================================================================================
+2025-04-23 20:03:40,995 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-NboWqHCp2gActByyRet6gP "HTTP/1.1 200 OK"
+2025-04-23 20:03:40,996 - INFO - Generated title: Futuristic Cyber Skeleton Jumpsuits for Rave Festivals and Burning Man Events
+2025-04-23 20:03:40,996 - INFO - Generating optimized description for title: Futuristic Cyber Skeleton Jumpsuits for Rave Festivals and Burning Man Events
+2025-04-23 20:03:40,996 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-H283ca2da927944808303a8b9cbe87ef8B.webp
+2025-04-23 20:03:41,000 - INFO - Uploading image to OpenAI: /tmp/tmpuf_xhp1z.webp
+2025-04-23 20:03:41,411 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-23 20:03:41,715 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-23 20:03:42,064 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_5liVYtug1h1O1AGsFCwwsuTU/messages "HTTP/1.1 200 OK"
+2025-04-23 20:03:44,867 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_5liVYtug1h1O1AGsFCwwsuTU/runs "HTTP/1.1 200 OK"
+2025-04-23 20:03:45,095 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_5liVYtug1h1O1AGsFCwwsuTU/runs/run_C4h23hKsPXxTCfKZG2AzmmNh "HTTP/1.1 200 OK"
+2025-04-23 20:03:47,379 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_5liVYtug1h1O1AGsFCwwsuTU/runs/run_C4h23hKsPXxTCfKZG2AzmmNh "HTTP/1.1 200 OK"
+2025-04-23 20:03:49,726 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_5liVYtug1h1O1AGsFCwwsuTU/runs/run_C4h23hKsPXxTCfKZG2AzmmNh "HTTP/1.1 200 OK"
+2025-04-23 20:03:49,880 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_5liVYtug1h1O1AGsFCwwsuTU/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-23 20:03:49,881 - INFO - ===== RAW RESPONSE FROM DESCRIPTION ASSISTANT FOR PRODUCT 11675 =====
+2025-04-23 20:03:49,881 - INFO - {
+  "seo_optimized_description": "Experience the futuristic allure of our Cyber Skeleton Jumpsuits, perfect for rave festivals, Burning Man, and electronic dance events. These high-tech, LED-illuminated garments feature bold, eye-catching skeletal and sci-fi designs crafted from breathable, flexible materials for ultimate comfort and style. Elevate your festival look with unique, neon-enhanced prints inspired by cyberpunk and cyber fashion trends. Ideal for those seeking to stand out in the rave scene, these jumpsuits combine innovative design and vibrant aesthetics to make a lasting impression on the dance floor. Perfect for music festivals, raves, and Burning Man adventures, these apparel pieces redefine cyber rave fashion."
+}
+2025-04-23 20:03:49,881 - INFO - ===== PARSED RESULT =====
+2025-04-23 20:03:49,881 - INFO - {'seo_optimized_description': 'Experience the futuristic allure of our Cyber Skeleton Jumpsuits, perfect for rave festivals, Burning Man, and electronic dance events. These high-tech, LED-illuminated garments feature bold, eye-catching skeletal and sci-fi designs crafted from breathable, flexible materials for ultimate comfort and style. Elevate your festival look with unique, neon-enhanced prints inspired by cyberpunk and cyber fashion trends. Ideal for those seeking to stand out in the rave scene, these jumpsuits combine innovative design and vibrant aesthetics to make a lasting impression on the dance floor. Perfect for music festivals, raves, and Burning Man adventures, these apparel pieces redefine cyber rave fashion.'}
+2025-04-23 20:03:49,881 - INFO - ================================================================================
+2025-04-23 20:03:50,081 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-Gowjh7YxRFPBwTsoHcopk1 "HTTP/1.1 200 OK"
+2025-04-23 20:03:50,081 - INFO - Generated description: Experience the futuristic allure of our Cyber Skeleton Jumpsuits, perfect for rave festivals, Burning Man, and electronic dance events. These high-tech, LED-illuminated garments feature bold, eye-catching skeletal and sci-fi designs crafted from breathable, flexible materials for ultimate comfort and style. Elevate your festival look with unique, neon-enhanced prints inspired by cyberpunk and cyber fashion trends. Ideal for those seeking to stand out in the rave scene, these jumpsuits combine innovative design and vibrant aesthetics to make a lasting impression on the dance floor. Perfect for music festivals, raves, and Burning Man adventures, these apparel pieces redefine cyber rave fashion.
+2025-04-23 20:03:50,081 - INFO - Generating optimized alt text for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-H283ca2da927944808303a8b9cbe87ef8B.webp
+2025-04-23 20:03:50,081 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-H283ca2da927944808303a8b9cbe87ef8B.webp
+2025-04-23 20:03:50,085 - INFO - Uploading image to OpenAI: /tmp/tmpapfxevub.webp
+2025-04-23 20:03:50,772 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-23 20:03:51,071 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-23 20:03:51,487 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_B8eWAwW2Qz45eIa4rCGarjsy/messages "HTTP/1.1 200 OK"
+2025-04-23 20:03:52,261 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_B8eWAwW2Qz45eIa4rCGarjsy/runs "HTTP/1.1 200 OK"
+2025-04-23 20:03:52,661 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_B8eWAwW2Qz45eIa4rCGarjsy/runs/run_Q24xRhZ1Ef0KiWeJlrs1y88F "HTTP/1.1 200 OK"
+2025-04-23 20:03:54,921 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_B8eWAwW2Qz45eIa4rCGarjsy/runs/run_Q24xRhZ1Ef0KiWeJlrs1y88F "HTTP/1.1 200 OK"
+2025-04-23 20:03:57,175 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_B8eWAwW2Qz45eIa4rCGarjsy/runs/run_Q24xRhZ1Ef0KiWeJlrs1y88F "HTTP/1.1 200 OK"
+2025-04-23 20:03:57,348 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_B8eWAwW2Qz45eIa4rCGarjsy/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-23 20:03:57,349 - INFO - ===== RAW RESPONSE FROM ALT_TEXT ASSISTANT FOR PRODUCT 11675 =====
+2025-04-23 20:03:57,349 - INFO - {"seo_optimized_Alt_tag": "Futuristic cyber skeleton jumpsuits featuring LED-illuminated, sci-fi designs in neon colors, perfect for rave festivals, Burning Man, and electronic dance events. Breathable, flexible costumes with bold skeletal and cyberpunk-inspired prints to elevate festival style and create a striking impression on the dance floor."}
+2025-04-23 20:03:57,349 - INFO - ===== PARSED RESULT =====
+2025-04-23 20:03:57,349 - INFO - {'seo_optimized_Alt_tag': 'Futuristic cyber skeleton jumpsuits featuring LED-illuminated, sci-fi designs in neon colors, perfect for rave festivals, Burning Man, and electronic dance events. Breathable, flexible costumes with bold skeletal and cyberpunk-inspired prints to elevate festival style and create a striking impression on the dance floor.'}
+2025-04-23 20:03:57,349 - INFO - ================================================================================
+2025-04-23 20:03:57,682 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-UaCc1Ld1hGVdsDi7BhhyFe "HTTP/1.1 200 OK"
+2025-04-23 20:03:57,683 - INFO - Generated alt text: Futuristic cyber skeleton jumpsuits featuring LED-illuminated, sci-fi designs in neon colors, perfect for rave festivals, Burning Man, and electronic dance events. Breathable, flexible costumes with bold skeletal and cyberpunk-inspired prints to elevate festival style and create a striking impression on the dance floor.
+2025-04-23 20:03:57,683 - INFO - Processing product 6/10
+2025-04-23 20:03:57,683 - INFO - Processing product: 11133 - Colorful 3D Printing Women Holiday Party Cyber Punk Rainbow Jumpsuit Onesie Halloween Cosplay Costume Elastic Bodysuit Romper
+2025-04-23 20:03:57,683 - INFO - Generating optimized title for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S656a97e1b4fb43a6a645622ab4cef08eF.webp
+2025-04-23 20:03:57,683 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S656a97e1b4fb43a6a645622ab4cef08eF.webp
+2025-04-23 20:03:57,688 - INFO - Uploading image to OpenAI: /tmp/tmp8ixx93cc.webp
+2025-04-23 20:03:58,044 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-23 20:03:58,296 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-23 20:03:59,252 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_fiZlZ9mEN4wu4QXMHlwgigvy/messages "HTTP/1.1 200 OK"
+2025-04-23 20:04:00,089 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_fiZlZ9mEN4wu4QXMHlwgigvy/runs "HTTP/1.1 200 OK"
+2025-04-23 20:04:00,822 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_fiZlZ9mEN4wu4QXMHlwgigvy/runs/run_dpGfFBVGvbwX3y9v8jYqOSZq "HTTP/1.1 200 OK"
+2025-04-23 20:04:04,278 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_fiZlZ9mEN4wu4QXMHlwgigvy/runs/run_dpGfFBVGvbwX3y9v8jYqOSZq "HTTP/1.1 200 OK"
+2025-04-23 20:04:04,453 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_fiZlZ9mEN4wu4QXMHlwgigvy/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-23 20:04:04,461 - INFO - ===== RAW RESPONSE FROM TITLE ASSISTANT FOR PRODUCT 11133 =====
+2025-04-23 20:04:04,461 - INFO - {"seo_optimized_title": "Vibrant Neon Psychedelic Festival Rave Body Paint Outfit for Nightlife Events"}
+2025-04-23 20:04:04,461 - INFO - ===== PARSED RESULT =====
+2025-04-23 20:04:04,461 - INFO - {'seo_optimized_title': 'Vibrant Neon Psychedelic Festival Rave Body Paint Outfit for Nightlife Events'}
+2025-04-23 20:04:04,461 - INFO - ================================================================================
+2025-04-23 20:04:04,646 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-Crma4UwaEfsh61Hpwj7J9p "HTTP/1.1 200 OK"
+2025-04-23 20:04:04,646 - INFO - Generated title: Vibrant Neon Psychedelic Festival Rave Body Paint Outfit for Nightlife Events
+2025-04-23 20:04:04,646 - INFO - Generating optimized description for title: Vibrant Neon Psychedelic Festival Rave Body Paint Outfit for Nightlife Events
+2025-04-23 20:04:04,646 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S656a97e1b4fb43a6a645622ab4cef08eF.webp
+2025-04-23 20:04:04,651 - INFO - Uploading image to OpenAI: /tmp/tmp2qz3npv9.webp
+2025-04-23 20:04:05,314 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-23 20:04:05,529 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-23 20:04:06,075 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_VK4DW3xP5vzzgnuAGA5OPE4Q/messages "HTTP/1.1 200 OK"
+2025-04-23 20:04:07,227 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_VK4DW3xP5vzzgnuAGA5OPE4Q/runs "HTTP/1.1 200 OK"
+2025-04-23 20:04:07,520 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_VK4DW3xP5vzzgnuAGA5OPE4Q/runs/run_aqO6UAH43FS8MAVKCwFr1CIX "HTTP/1.1 200 OK"
+2025-04-23 20:04:09,836 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_VK4DW3xP5vzzgnuAGA5OPE4Q/runs/run_aqO6UAH43FS8MAVKCwFr1CIX "HTTP/1.1 200 OK"
+2025-04-23 20:04:12,301 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_VK4DW3xP5vzzgnuAGA5OPE4Q/runs/run_aqO6UAH43FS8MAVKCwFr1CIX "HTTP/1.1 200 OK"
+2025-04-23 20:04:14,624 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_VK4DW3xP5vzzgnuAGA5OPE4Q/runs/run_aqO6UAH43FS8MAVKCwFr1CIX "HTTP/1.1 200 OK"
+2025-04-23 20:04:14,836 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_VK4DW3xP5vzzgnuAGA5OPE4Q/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-23 20:04:14,837 - INFO - ===== RAW RESPONSE FROM DESCRIPTION ASSISTANT FOR PRODUCT 11133 =====
+2025-04-23 20:04:14,837 - INFO - { "seo_optimized_description": "Discover the ultimate vibrant neon psychedelic festival and rave body paint outfit, perfect for nightlife events, music festivals, and themed parties. This eye-catching, glow-in-the-dark bodysuit features stunning swirling patterns and luminous colors that stand out in any dark environment. Make a bold statement at rave parties, music festivals, and club nights with this striking, high-quality neon body paint outfit designed for comfort, style, and maximum visual impact. Elevate your festival experience and turn heads with this unique, artistic ravewear essential." }
+2025-04-23 20:04:14,837 - INFO - ===== PARSED RESULT =====
+2025-04-23 20:04:14,837 - INFO - {'seo_optimized_description': 'Discover the ultimate vibrant neon psychedelic festival and rave body paint outfit, perfect for nightlife events, music festivals, and themed parties. This eye-catching, glow-in-the-dark bodysuit features stunning swirling patterns and luminous colors that stand out in any dark environment. Make a bold statement at rave parties, music festivals, and club nights with this striking, high-quality neon body paint outfit designed for comfort, style, and maximum visual impact. Elevate your festival experience and turn heads with this unique, artistic ravewear essential.'}
+2025-04-23 20:04:14,837 - INFO - ================================================================================
+2025-04-23 20:04:15,143 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-XtmrcZTXTzjWoezNsaDF6V "HTTP/1.1 200 OK"
+2025-04-23 20:04:15,143 - INFO - Generated description: Discover the ultimate vibrant neon psychedelic festival and rave body paint outfit, perfect for nightlife events, music festivals, and themed parties. This eye-catching, glow-in-the-dark bodysuit features stunning swirling patterns and luminous colors that stand out in any dark environment. Make a bold statement at rave parties, music festivals, and club nights with this striking, high-quality neon body paint outfit designed for comfort, style, and maximum visual impact. Elevate your festival experience and turn heads with this unique, artistic ravewear essential.
+2025-04-23 20:04:15,143 - INFO - Generating optimized alt text for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S656a97e1b4fb43a6a645622ab4cef08eF.webp
+2025-04-23 20:04:15,143 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S656a97e1b4fb43a6a645622ab4cef08eF.webp
+2025-04-23 20:04:15,148 - INFO - Uploading image to OpenAI: /tmp/tmp6zxszjkf.webp
+2025-04-23 20:04:15,670 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-23 20:04:16,170 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-23 20:04:16,695 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_L6H1bKyhtzlGr67eecCiJfTU/messages "HTTP/1.1 200 OK"
+2025-04-23 20:04:17,932 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_L6H1bKyhtzlGr67eecCiJfTU/runs "HTTP/1.1 200 OK"
+2025-04-23 20:04:18,165 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_L6H1bKyhtzlGr67eecCiJfTU/runs/run_MsVK8CilpGcuPPUNpsx29KGu "HTTP/1.1 200 OK"
+2025-04-23 20:04:20,405 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_L6H1bKyhtzlGr67eecCiJfTU/runs/run_MsVK8CilpGcuPPUNpsx29KGu "HTTP/1.1 200 OK"
+2025-04-23 20:04:22,643 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_L6H1bKyhtzlGr67eecCiJfTU/runs/run_MsVK8CilpGcuPPUNpsx29KGu "HTTP/1.1 200 OK"
+2025-04-23 20:04:22,827 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_L6H1bKyhtzlGr67eecCiJfTU/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-23 20:04:22,829 - INFO - ===== RAW RESPONSE FROM ALT_TEXT ASSISTANT FOR PRODUCT 11133 =====
+2025-04-23 20:04:22,829 - INFO - {
+  "seo_optimized_Alt_tag": "Vibrant neon psychedelic body paint outfit featuring swirling luminous colors, perfect for rave festivals, nightlife events, and themed parties, showcased on a model in front of a dark textured background"
+}
+2025-04-23 20:04:22,829 - INFO - ===== PARSED RESULT =====
+2025-04-23 20:04:22,829 - INFO - {'seo_optimized_Alt_tag': 'Vibrant neon psychedelic body paint outfit featuring swirling luminous colors, perfect for rave festivals, nightlife events, and themed parties, showcased on a model in front of a dark textured background'}
+2025-04-23 20:04:22,829 - INFO - ================================================================================
+2025-04-23 20:04:23,003 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-RSLjAtacR5Nzmd69MyRH6V "HTTP/1.1 200 OK"
+2025-04-23 20:04:23,015 - INFO - Generated alt text: Vibrant neon psychedelic body paint outfit featuring swirling luminous colors, perfect for rave festivals, nightlife events, and themed parties, showcased on a model in front of a dark textured background
+2025-04-23 20:04:23,015 - INFO - Processing product 7/10
+2025-04-23 20:04:23,015 - INFO - Processing product: 11052 - Women Art Irregular Lines Jumpsuit Cyber Punk Bodysuit Halloween Holiday Party Cosplay Costume Performance Romper Zentai Suit
+2025-04-23 20:04:23,015 - INFO - Generating optimized title for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S02dacfb653e5438ea52882e03597a3d8s.webp
+2025-04-23 20:04:23,015 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S02dacfb653e5438ea52882e03597a3d8s.webp
+2025-04-23 20:04:23,021 - INFO - Uploading image to OpenAI: /tmp/tmp3o43cvxd.webp
+2025-04-23 20:04:23,694 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-23 20:04:23,911 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-23 20:04:24,536 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_jznj0yBXGk61dBuSJu9Izk6P/messages "HTTP/1.1 200 OK"
+2025-04-23 20:04:25,497 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_jznj0yBXGk61dBuSJu9Izk6P/runs "HTTP/1.1 200 OK"
+2025-04-23 20:04:26,177 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_jznj0yBXGk61dBuSJu9Izk6P/runs/run_m9hI0YI6rhwPgfYgqziTOyda "HTTP/1.1 200 OK"
+2025-04-23 20:04:28,530 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_jznj0yBXGk61dBuSJu9Izk6P/runs/run_m9hI0YI6rhwPgfYgqziTOyda "HTTP/1.1 200 OK"
+2025-04-23 20:04:30,789 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_jznj0yBXGk61dBuSJu9Izk6P/runs/run_m9hI0YI6rhwPgfYgqziTOyda "HTTP/1.1 200 OK"
+2025-04-23 20:04:30,950 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_jznj0yBXGk61dBuSJu9Izk6P/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-23 20:04:30,952 - INFO - ===== RAW RESPONSE FROM TITLE ASSISTANT FOR PRODUCT 11052 =====
+2025-04-23 20:04:30,952 - INFO - {"seo_optimized_title": "Vibrant Neon Zebra Print Rave Jumpsuits for Festival Fashion" }
+2025-04-23 20:04:30,952 - INFO - ===== PARSED RESULT =====
+2025-04-23 20:04:30,952 - INFO - {'seo_optimized_title': 'Vibrant Neon Zebra Print Rave Jumpsuits for Festival Fashion'}
+2025-04-23 20:04:30,953 - INFO - ================================================================================
+2025-04-23 20:04:31,280 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-8HewZbhN6MjDYBibqe1mo6 "HTTP/1.1 200 OK"
+2025-04-23 20:04:31,281 - INFO - Generated title: Vibrant Neon Zebra Print Rave Jumpsuits for Festival Fashion
+2025-04-23 20:04:31,281 - INFO - Generating optimized description for title: Vibrant Neon Zebra Print Rave Jumpsuits for Festival Fashion
+2025-04-23 20:04:31,281 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S02dacfb653e5438ea52882e03597a3d8s.webp
+2025-04-23 20:04:31,286 - INFO - Uploading image to OpenAI: /tmp/tmponop2nw3.webp
+2025-04-23 20:04:32,001 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-23 20:04:32,294 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-23 20:04:32,702 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_UgvmBXusB2KiobZlcQapVYNh/messages "HTTP/1.1 200 OK"
+2025-04-23 20:04:33,552 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_UgvmBXusB2KiobZlcQapVYNh/runs "HTTP/1.1 200 OK"
+2025-04-23 20:04:33,858 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_UgvmBXusB2KiobZlcQapVYNh/runs/run_e4jGjEIyT9ibog5u0DbnHgtd "HTTP/1.1 200 OK"
+2025-04-23 20:04:36,118 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_UgvmBXusB2KiobZlcQapVYNh/runs/run_e4jGjEIyT9ibog5u0DbnHgtd "HTTP/1.1 200 OK"
+2025-04-23 20:04:38,406 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_UgvmBXusB2KiobZlcQapVYNh/runs/run_e4jGjEIyT9ibog5u0DbnHgtd "HTTP/1.1 200 OK"
+2025-04-23 20:04:38,536 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_UgvmBXusB2KiobZlcQapVYNh/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-23 20:04:38,537 - INFO - ===== RAW RESPONSE FROM DESCRIPTION ASSISTANT FOR PRODUCT 11052 =====
+2025-04-23 20:04:38,537 - INFO - {
+  "seo_optimized_description": "Elevate your festival look with these vibrant neon zebra print rave jumpsuits, perfect for music festivals, electronic dance parties, and raves. Made from high-quality, stretchy fabric for all-day comfort, these eye-catching bodysuits feature bold, luminous patterns in green and blue that glow under black lights. Stand out in the crowd with trendy, body-hugging designs that combine style and comfort, ideal for rave enthusiasts and festival fashion lovers seeking a unique, statement-making outfit. Perfect for dance floors, themed parties, and summer festivals—embrace the wild side of rave fashion with these must-have neon jumpsuits."
+}
+2025-04-23 20:04:38,537 - INFO - ===== PARSED RESULT =====
+2025-04-23 20:04:38,537 - INFO - {'seo_optimized_description': 'Elevate your festival look with these vibrant neon zebra print rave jumpsuits, perfect for music festivals, electronic dance parties, and raves. Made from high-quality, stretchy fabric for all-day comfort, these eye-catching bodysuits feature bold, luminous patterns in green and blue that glow under black lights. Stand out in the crowd with trendy, body-hugging designs that combine style and comfort, ideal for rave enthusiasts and festival fashion lovers seeking a unique, statement-making outfit. Perfect for dance floors, themed parties, and summer festivals—embrace the wild side of rave fashion with these must-have neon jumpsuits.'}
+2025-04-23 20:04:38,537 - INFO - ================================================================================
+2025-04-23 20:04:38,875 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-CMwJY1R3iFAowtuK2HEmmZ "HTTP/1.1 200 OK"
+2025-04-23 20:04:38,876 - INFO - Generated description: Elevate your festival look with these vibrant neon zebra print rave jumpsuits, perfect for music festivals, electronic dance parties, and raves. Made from high-quality, stretchy fabric for all-day comfort, these eye-catching bodysuits feature bold, luminous patterns in green and blue that glow under black lights. Stand out in the crowd with trendy, body-hugging designs that combine style and comfort, ideal for rave enthusiasts and festival fashion lovers seeking a unique, statement-making outfit. Perfect for dance floors, themed parties, and summer festivals—embrace the wild side of rave fashion with these must-have neon jumpsuits.
+2025-04-23 20:04:38,876 - INFO - Generating optimized alt text for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S02dacfb653e5438ea52882e03597a3d8s.webp
+2025-04-23 20:04:38,876 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S02dacfb653e5438ea52882e03597a3d8s.webp
+2025-04-23 20:04:38,882 - INFO - Uploading image to OpenAI: /tmp/tmpfgy6f8t2.webp
+2025-04-23 20:04:39,665 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-23 20:04:39,929 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-23 20:04:40,263 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_y1ciBEz01ziAI0uzy7KsmqBG/messages "HTTP/1.1 200 OK"
+2025-04-23 20:04:41,467 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_y1ciBEz01ziAI0uzy7KsmqBG/runs "HTTP/1.1 200 OK"
+2025-04-23 20:04:42,321 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_y1ciBEz01ziAI0uzy7KsmqBG/runs/run_JsXpnP0fOgqrX881Uimq8EzZ "HTTP/1.1 200 OK"
+2025-04-23 20:04:44,624 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_y1ciBEz01ziAI0uzy7KsmqBG/runs/run_JsXpnP0fOgqrX881Uimq8EzZ "HTTP/1.1 200 OK"
+2025-04-23 20:04:46,892 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_y1ciBEz01ziAI0uzy7KsmqBG/runs/run_JsXpnP0fOgqrX881Uimq8EzZ "HTTP/1.1 200 OK"
+2025-04-23 20:04:47,150 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_y1ciBEz01ziAI0uzy7KsmqBG/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-23 20:04:47,150 - INFO - ===== RAW RESPONSE FROM ALT_TEXT ASSISTANT FOR PRODUCT 11052 =====
+2025-04-23 20:04:47,151 - INFO - {"seo_optimized_Alt_tag": "Vibrant neon zebra print rave jumpsuits in green and blue with luminous patterns, perfect for festivals, music raves, and electronic dance parties, featuring high-quality stretchy fabric for all-day comfort and glow under black lights."}
+2025-04-23 20:04:47,151 - INFO - ===== PARSED RESULT =====
+2025-04-23 20:04:47,151 - INFO - {'seo_optimized_Alt_tag': 'Vibrant neon zebra print rave jumpsuits in green and blue with luminous patterns, perfect for festivals, music raves, and electronic dance parties, featuring high-quality stretchy fabric for all-day comfort and glow under black lights.'}
+2025-04-23 20:04:47,151 - INFO - ================================================================================
+2025-04-23 20:04:47,470 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-JFPRQLHUdP3Gvc784YhpXg "HTTP/1.1 200 OK"
+2025-04-23 20:04:47,482 - INFO - Generated alt text: Vibrant neon zebra print rave jumpsuits in green and blue with luminous patterns, perfect for festivals, music raves, and electronic dance parties, featuring high-quality stretchy fabric for all-day comfort and glow under black lights.
+2025-04-23 20:04:47,482 - INFO - Processing product 8/10
+2025-04-23 20:04:47,482 - INFO - Processing product: 10965 - Colorful 3D Printing CyberPunk Rainbow Jumpsuit Halloween Holiday Party Cosplay Costume Elastic Bodysuits Rompers Women Zentai
+2025-04-23 20:04:47,482 - INFO - Generating optimized title for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S107a00c1563d40ebbf3b5b50a4ca8c0bH.webp
+2025-04-23 20:04:47,482 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S107a00c1563d40ebbf3b5b50a4ca8c0bH.webp
+2025-04-23 20:04:47,487 - INFO - Uploading image to OpenAI: /tmp/tmpou8ovsu4.webp
+2025-04-23 20:04:48,012 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-23 20:04:48,390 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-23 20:04:48,804 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_TOi1ZZwkH5Zb0RVLoxToRSan/messages "HTTP/1.1 200 OK"
+2025-04-23 20:04:50,318 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_TOi1ZZwkH5Zb0RVLoxToRSan/runs "HTTP/1.1 200 OK"
+2025-04-23 20:04:50,615 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_TOi1ZZwkH5Zb0RVLoxToRSan/runs/run_p7DEI6pixd1zPmdtblvVxfW1 "HTTP/1.1 200 OK"
+2025-04-23 20:04:52,865 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_TOi1ZZwkH5Zb0RVLoxToRSan/runs/run_p7DEI6pixd1zPmdtblvVxfW1 "HTTP/1.1 200 OK"
+2025-04-23 20:04:55,158 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_TOi1ZZwkH5Zb0RVLoxToRSan/runs/run_p7DEI6pixd1zPmdtblvVxfW1 "HTTP/1.1 200 OK"
+2025-04-23 20:04:55,315 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_TOi1ZZwkH5Zb0RVLoxToRSan/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-23 20:04:55,315 - INFO - ===== RAW RESPONSE FROM TITLE ASSISTANT FOR PRODUCT 10965 =====
+2025-04-23 20:04:55,315 - INFO - {
+  "seo_optimized_title": "Futuristic Neon Rave BodySuit - Ultimate Festival Wear with Bold LED Design"
+}
+2025-04-23 20:04:55,315 - INFO - ===== PARSED RESULT =====
+2025-04-23 20:04:55,316 - INFO - {'seo_optimized_title': 'Futuristic Neon Rave BodySuit - Ultimate Festival Wear with Bold LED Design'}
+2025-04-23 20:04:55,316 - INFO - ================================================================================
+2025-04-23 20:04:55,580 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-EjomsXmmMVJkKcdB3hV8wn "HTTP/1.1 200 OK"
+2025-04-23 20:04:55,580 - INFO - Generated title: Futuristic Neon Rave BodySuit - Ultimate Festival Wear with Bold LED Design
+2025-04-23 20:04:55,581 - INFO - Generating optimized description for title: Futuristic Neon Rave BodySuit - Ultimate Festival Wear with Bold LED Design
+2025-04-23 20:04:55,581 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S107a00c1563d40ebbf3b5b50a4ca8c0bH.webp
+2025-04-23 20:04:55,586 - INFO - Uploading image to OpenAI: /tmp/tmprtbjea30.webp
+2025-04-23 20:04:55,934 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-23 20:04:58,942 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-23 20:04:59,386 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_55A6lMtqg8erXbdebS5NxFjP/messages "HTTP/1.1 200 OK"
+2025-04-23 20:05:00,339 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_55A6lMtqg8erXbdebS5NxFjP/runs "HTTP/1.1 200 OK"
+2025-04-23 20:05:01,163 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_55A6lMtqg8erXbdebS5NxFjP/runs/run_Do2o6rGk25Gnk2D0JsRHU3mb "HTTP/1.1 200 OK"
+2025-04-23 20:05:03,517 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_55A6lMtqg8erXbdebS5NxFjP/runs/run_Do2o6rGk25Gnk2D0JsRHU3mb "HTTP/1.1 200 OK"
+2025-04-23 20:05:05,751 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_55A6lMtqg8erXbdebS5NxFjP/runs/run_Do2o6rGk25Gnk2D0JsRHU3mb "HTTP/1.1 200 OK"
+2025-04-23 20:05:05,873 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_55A6lMtqg8erXbdebS5NxFjP/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-23 20:05:05,874 - INFO - ===== RAW RESPONSE FROM DESCRIPTION ASSISTANT FOR PRODUCT 10965 =====
+2025-04-23 20:05:05,874 - INFO - {"seo_optimized_description": "Experience the ultimate in festival fashion with our Futuristic Neon Rave BodySuit, designed for vibrant dance parties and electronic music festivals. Featuring bold LED-inspired patterns, this high-tech bodysuit illuminates your presence with eye-catching neon lights and intricate geometric designs. Perfect for rave, EDM festivals, and rave costumes, this bodysuit combines style and functionality with a futuristic aesthetic that ensures you stand out in the crowd. Made from stretchable, breathable fabric, it offers optimal comfort for all-night dancing. Elevate your festival wardrobe with this stunning, LED-adorned dancewear and light up the night at any rave or music festival."}
+2025-04-23 20:05:05,874 - INFO - ===== PARSED RESULT =====
+2025-04-23 20:05:05,874 - INFO - {'seo_optimized_description': 'Experience the ultimate in festival fashion with our Futuristic Neon Rave BodySuit, designed for vibrant dance parties and electronic music festivals. Featuring bold LED-inspired patterns, this high-tech bodysuit illuminates your presence with eye-catching neon lights and intricate geometric designs. Perfect for rave, EDM festivals, and rave costumes, this bodysuit combines style and functionality with a futuristic aesthetic that ensures you stand out in the crowd. Made from stretchable, breathable fabric, it offers optimal comfort for all-night dancing. Elevate your festival wardrobe with this stunning, LED-adorned dancewear and light up the night at any rave or music festival.'}
+2025-04-23 20:05:05,874 - INFO - ================================================================================
+2025-04-23 20:05:06,204 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-2R1F7W4QfZGLrxe9qaJv1i "HTTP/1.1 200 OK"
+2025-04-23 20:05:06,204 - INFO - Generated description: Experience the ultimate in festival fashion with our Futuristic Neon Rave BodySuit, designed for vibrant dance parties and electronic music festivals. Featuring bold LED-inspired patterns, this high-tech bodysuit illuminates your presence with eye-catching neon lights and intricate geometric designs. Perfect for rave, EDM festivals, and rave costumes, this bodysuit combines style and functionality with a futuristic aesthetic that ensures you stand out in the crowd. Made from stretchable, breathable fabric, it offers optimal comfort for all-night dancing. Elevate your festival wardrobe with this stunning, LED-adorned dancewear and light up the night at any rave or music festival.
+2025-04-23 20:05:06,204 - INFO - Generating optimized alt text for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S107a00c1563d40ebbf3b5b50a4ca8c0bH.webp
+2025-04-23 20:05:06,204 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S107a00c1563d40ebbf3b5b50a4ca8c0bH.webp
+2025-04-23 20:05:06,210 - INFO - Uploading image to OpenAI: /tmp/tmp4e805xkr.webp
+2025-04-23 20:05:08,022 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-23 20:05:08,254 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-23 20:05:09,379 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_MAQe0RCBRBPlcqZBrnaQ9rBs/messages "HTTP/1.1 200 OK"
+2025-04-23 20:05:10,768 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_MAQe0RCBRBPlcqZBrnaQ9rBs/runs "HTTP/1.1 200 OK"
+2025-04-23 20:05:11,028 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_MAQe0RCBRBPlcqZBrnaQ9rBs/runs/run_iZLrSvP8aT7L0hrLH7khx5m3 "HTTP/1.1 200 OK"
+2025-04-23 20:05:13,854 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_MAQe0RCBRBPlcqZBrnaQ9rBs/runs/run_iZLrSvP8aT7L0hrLH7khx5m3 "HTTP/1.1 200 OK"
+2025-04-23 20:05:16,878 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_MAQe0RCBRBPlcqZBrnaQ9rBs/runs/run_iZLrSvP8aT7L0hrLH7khx5m3 "HTTP/1.1 200 OK"
+2025-04-23 20:05:17,004 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_MAQe0RCBRBPlcqZBrnaQ9rBs/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-23 20:05:17,005 - INFO - ===== RAW RESPONSE FROM ALT_TEXT ASSISTANT FOR PRODUCT 10965 =====
+2025-04-23 20:05:17,005 - INFO - {"seo_optimized_Alt_tag": "Futuristic neon rave bodysuit with LED-inspired geometric patterns, illuminated neon lights, stretchable breathable fabric, ideal for EDM festivals, electronic dance parties, and rave costumes, showcasing vibrant and high-tech festival fashion"}
+2025-04-23 20:05:17,005 - INFO - ===== PARSED RESULT =====
+2025-04-23 20:05:17,005 - INFO - {'seo_optimized_Alt_tag': 'Futuristic neon rave bodysuit with LED-inspired geometric patterns, illuminated neon lights, stretchable breathable fabric, ideal for EDM festivals, electronic dance parties, and rave costumes, showcasing vibrant and high-tech festival fashion'}
+2025-04-23 20:05:17,005 - INFO - ================================================================================
+2025-04-23 20:05:17,346 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-7XgRuxeDFMCEm5UNXubaHp "HTTP/1.1 200 OK"
+2025-04-23 20:05:17,347 - INFO - Generated alt text: Futuristic neon rave bodysuit with LED-inspired geometric patterns, illuminated neon lights, stretchable breathable fabric, ideal for EDM festivals, electronic dance parties, and rave costumes, showcasing vibrant and high-tech festival fashion
+2025-04-23 20:05:17,347 - INFO - Processing product 9/10
+2025-04-23 20:05:17,347 - INFO - Processing product: 10902 - 2024 3D Digital Color Printed Bodysuit Caitsuit Adult Anime Character Cosplay Jumpsuits Aerial Yoga Performance Stage Costumes
+2025-04-23 20:05:17,347 - INFO - Generating optimized title for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S99614f55952246c79efba80d6cdf2bdaa.webp
+2025-04-23 20:05:17,347 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S99614f55952246c79efba80d6cdf2bdaa.webp
+2025-04-23 20:05:17,352 - INFO - Uploading image to OpenAI: /tmp/tmpvc5g2pw_.webp
+2025-04-23 20:05:17,705 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-23 20:05:17,975 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-23 20:05:18,588 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_I9Kk4a8swiCPJ4LEiENazywd/messages "HTTP/1.1 200 OK"
+2025-04-23 20:05:19,373 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_I9Kk4a8swiCPJ4LEiENazywd/runs "HTTP/1.1 200 OK"
+2025-04-23 20:05:19,623 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_I9Kk4a8swiCPJ4LEiENazywd/runs/run_g3xiEVNRrsVc55kfY4h9dlNG "HTTP/1.1 200 OK"
+2025-04-23 20:05:21,841 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_I9Kk4a8swiCPJ4LEiENazywd/runs/run_g3xiEVNRrsVc55kfY4h9dlNG "HTTP/1.1 200 OK"
+2025-04-23 20:05:24,067 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_I9Kk4a8swiCPJ4LEiENazywd/runs/run_g3xiEVNRrsVc55kfY4h9dlNG "HTTP/1.1 200 OK"
+2025-04-23 20:05:24,237 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_I9Kk4a8swiCPJ4LEiENazywd/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-23 20:05:24,238 - INFO - ===== RAW RESPONSE FROM TITLE ASSISTANT FOR PRODUCT 10902 =====
+2025-04-23 20:05:24,238 - INFO - {
+  "seo_optimized_title": "Futuristic Cyber Rave Costume for EDM Music Festivals & Nightlife Events"
+}
+2025-04-23 20:05:24,238 - INFO - ===== PARSED RESULT =====
+2025-04-23 20:05:24,238 - INFO - {'seo_optimized_title': 'Futuristic Cyber Rave Costume for EDM Music Festivals & Nightlife Events'}
+2025-04-23 20:05:24,238 - INFO - ================================================================================
+2025-04-23 20:05:24,471 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-FQZPAvx9QKVmct4vPjQaLD "HTTP/1.1 200 OK"
+2025-04-23 20:05:24,472 - INFO - Generated title: Futuristic Cyber Rave Costume for EDM Music Festivals & Nightlife Events
+2025-04-23 20:05:24,472 - INFO - Generating optimized description for title: Futuristic Cyber Rave Costume for EDM Music Festivals & Nightlife Events
+2025-04-23 20:05:24,472 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S99614f55952246c79efba80d6cdf2bdaa.webp
+2025-04-23 20:05:24,477 - INFO - Uploading image to OpenAI: /tmp/tmpryc42e7p.webp
+2025-04-23 20:05:25,137 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-23 20:05:25,419 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-23 20:05:25,865 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_almW3mmkpq1e25JqsOS3F82A/messages "HTTP/1.1 200 OK"
+2025-04-23 20:05:29,539 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_almW3mmkpq1e25JqsOS3F82A/runs "HTTP/1.1 200 OK"
+2025-04-23 20:05:29,932 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_almW3mmkpq1e25JqsOS3F82A/runs/run_nq7OFqk3Bbg2qcwUKvsAgVM6 "HTTP/1.1 200 OK"
+2025-04-23 20:05:32,176 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_almW3mmkpq1e25JqsOS3F82A/runs/run_nq7OFqk3Bbg2qcwUKvsAgVM6 "HTTP/1.1 200 OK"
+2025-04-23 20:05:34,414 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_almW3mmkpq1e25JqsOS3F82A/runs/run_nq7OFqk3Bbg2qcwUKvsAgVM6 "HTTP/1.1 200 OK"
+2025-04-23 20:05:34,547 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_almW3mmkpq1e25JqsOS3F82A/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-23 20:05:34,548 - INFO - ===== RAW RESPONSE FROM DESCRIPTION ASSISTANT FOR PRODUCT 10902 =====
+2025-04-23 20:05:34,548 - INFO - {
+  "seo_optimized_description": "Experience the ultimate futuristic cyber rave costume perfect for EDM music festivals, nightclubs, and nightlife events. This neon-lit, sci-fi inspired bodysuit features vibrant LED accents, reflecting the energetic and avant-garde style of modern electronic dance music culture. Stand out in the crowd with this eye-catching, high-tech outfit designed for rave enthusiasts and festival goers seeking a bold, cyberpunk aesthetic. Ideal for rave, electronic music festivals, and nightlife parties, this costume combines innovative fashion with thrilling visual effects for a memorable festival experience."
+}
+2025-04-23 20:05:34,548 - INFO - ===== PARSED RESULT =====
+2025-04-23 20:05:34,548 - INFO - {'seo_optimized_description': 'Experience the ultimate futuristic cyber rave costume perfect for EDM music festivals, nightclubs, and nightlife events. This neon-lit, sci-fi inspired bodysuit features vibrant LED accents, reflecting the energetic and avant-garde style of modern electronic dance music culture. Stand out in the crowd with this eye-catching, high-tech outfit designed for rave enthusiasts and festival goers seeking a bold, cyberpunk aesthetic. Ideal for rave, electronic music festivals, and nightlife parties, this costume combines innovative fashion with thrilling visual effects for a memorable festival experience.'}
+2025-04-23 20:05:34,548 - INFO - ================================================================================
+2025-04-23 20:05:34,874 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-3EkVC2ch4SEzuMNYD7eN4M "HTTP/1.1 200 OK"
+2025-04-23 20:05:34,875 - INFO - Generated description: Experience the ultimate futuristic cyber rave costume perfect for EDM music festivals, nightclubs, and nightlife events. This neon-lit, sci-fi inspired bodysuit features vibrant LED accents, reflecting the energetic and avant-garde style of modern electronic dance music culture. Stand out in the crowd with this eye-catching, high-tech outfit designed for rave enthusiasts and festival goers seeking a bold, cyberpunk aesthetic. Ideal for rave, electronic music festivals, and nightlife parties, this costume combines innovative fashion with thrilling visual effects for a memorable festival experience.
+2025-04-23 20:05:34,875 - INFO - Generating optimized alt text for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S99614f55952246c79efba80d6cdf2bdaa.webp
+2025-04-23 20:05:34,875 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S99614f55952246c79efba80d6cdf2bdaa.webp
+2025-04-23 20:05:34,882 - INFO - Uploading image to OpenAI: /tmp/tmpz0h6v46q.webp
+2025-04-23 20:05:35,278 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-23 20:05:35,521 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-23 20:05:38,670 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_CRJEmcqw5GEmuUvJrq1bIsQ2/messages "HTTP/1.1 200 OK"
+2025-04-23 20:05:48,658 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_CRJEmcqw5GEmuUvJrq1bIsQ2/runs "HTTP/1.1 200 OK"
+2025-04-23 20:05:49,025 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_CRJEmcqw5GEmuUvJrq1bIsQ2/runs/run_DxvibrmpCAWF8KAI00ttKkHT "HTTP/1.1 200 OK"
+2025-04-23 20:05:51,324 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_CRJEmcqw5GEmuUvJrq1bIsQ2/runs/run_DxvibrmpCAWF8KAI00ttKkHT "HTTP/1.1 200 OK"
+2025-04-23 20:05:53,622 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_CRJEmcqw5GEmuUvJrq1bIsQ2/runs/run_DxvibrmpCAWF8KAI00ttKkHT "HTTP/1.1 200 OK"
+2025-04-23 20:05:55,970 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_CRJEmcqw5GEmuUvJrq1bIsQ2/runs/run_DxvibrmpCAWF8KAI00ttKkHT "HTTP/1.1 200 OK"
+2025-04-23 20:05:56,102 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_CRJEmcqw5GEmuUvJrq1bIsQ2/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-23 20:05:56,102 - INFO - ===== RAW RESPONSE FROM ALT_TEXT ASSISTANT FOR PRODUCT 10902 =====
+2025-04-23 20:05:56,102 - INFO - {"seo_optimized_Alt_tag": "Futuristic cyber rave costume featuring a neon-lit, sci-fi inspired bodysuit with vibrant LED accents, ideal for EDM festivals, electronic music events, and nightlife parties, showcasing a bold cyberpunk aesthetic."}
+2025-04-23 20:05:56,102 - INFO - ===== PARSED RESULT =====
+2025-04-23 20:05:56,102 - INFO - {'seo_optimized_Alt_tag': 'Futuristic cyber rave costume featuring a neon-lit, sci-fi inspired bodysuit with vibrant LED accents, ideal for EDM festivals, electronic music events, and nightlife parties, showcasing a bold cyberpunk aesthetic.'}
+2025-04-23 20:05:56,102 - INFO - ================================================================================
+2025-04-23 20:05:56,300 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-DH3sDwjVQond7hvHAvaDVa "HTTP/1.1 200 OK"
+2025-04-23 20:05:56,300 - INFO - Generated alt text: Futuristic cyber rave costume featuring a neon-lit, sci-fi inspired bodysuit with vibrant LED accents, ideal for EDM festivals, electronic music events, and nightlife parties, showcasing a bold cyberpunk aesthetic.
+2025-04-23 20:05:56,300 - INFO - Processing product 10/10
+2025-04-23 20:05:56,300 - INFO - Processing product: 8519 - Glowing Jumpsuit - Tribal Festival Outfit
+2025-04-23 20:05:56,300 - INFO - Generating optimized title for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/01/kf-S6e261501d5874501b023ea18179f728dv.webp
+2025-04-23 20:05:56,301 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/01/kf-S6e261501d5874501b023ea18179f728dv.webp
+2025-04-23 20:05:56,305 - INFO - Uploading image to OpenAI: /tmp/tmp7t65wgz1.webp
+2025-04-23 20:05:56,676 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-23 20:05:57,413 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-23 20:05:57,851 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_NHMVka6H1LS2Te0x8H1Su9qr/messages "HTTP/1.1 200 OK"
+2025-04-23 20:05:58,690 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_NHMVka6H1LS2Te0x8H1Su9qr/runs "HTTP/1.1 200 OK"
+2025-04-23 20:05:58,921 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_NHMVka6H1LS2Te0x8H1Su9qr/runs/run_FqcDFBeC888zm8ZxxVDuGwwR "HTTP/1.1 200 OK"
+2025-04-23 20:06:01,283 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_NHMVka6H1LS2Te0x8H1Su9qr/runs/run_FqcDFBeC888zm8ZxxVDuGwwR "HTTP/1.1 200 OK"
+2025-04-23 20:06:01,415 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_NHMVka6H1LS2Te0x8H1Su9qr/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-23 20:06:01,416 - INFO - ===== RAW RESPONSE FROM TITLE ASSISTANT FOR PRODUCT 8519 =====
+2025-04-23 20:06:01,416 - INFO - {
+  "seo_optimized_title": "Glow-in-the-Dark Neon Bodycon Jumpsuit for Rave and Festival Parties"
+}
+2025-04-23 20:06:01,416 - INFO - ===== PARSED RESULT =====
+2025-04-23 20:06:01,416 - INFO - {'seo_optimized_title': 'Glow-in-the-Dark Neon Bodycon Jumpsuit for Rave and Festival Parties'}
+2025-04-23 20:06:01,416 - INFO - ================================================================================
+2025-04-23 20:06:01,640 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-4T7rzfVxWSuGkRGXLGV5B1 "HTTP/1.1 200 OK"
+2025-04-23 20:06:01,642 - INFO - Generated title: Glow-in-the-Dark Neon Bodycon Jumpsuit for Rave and Festival Parties
+2025-04-23 20:06:01,642 - INFO - Generating optimized description for title: Glow-in-the-Dark Neon Bodycon Jumpsuit for Rave and Festival Parties
+2025-04-23 20:06:01,642 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/01/kf-S6e261501d5874501b023ea18179f728dv.webp
+2025-04-23 20:06:01,647 - INFO - Uploading image to OpenAI: /tmp/tmpmvlzuesd.webp
+2025-04-23 20:06:01,987 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-23 20:06:02,308 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-23 20:06:02,735 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_3SEZzqIYqK78nUCOWUbjQuSx/messages "HTTP/1.1 200 OK"
+2025-04-23 20:06:04,012 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_3SEZzqIYqK78nUCOWUbjQuSx/runs "HTTP/1.1 200 OK"
+2025-04-23 20:06:04,405 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_3SEZzqIYqK78nUCOWUbjQuSx/runs/run_BEPcwqAaI6nZJxZJEb7uyxzw "HTTP/1.1 200 OK"
+2025-04-23 20:06:06,676 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_3SEZzqIYqK78nUCOWUbjQuSx/runs/run_BEPcwqAaI6nZJxZJEb7uyxzw "HTTP/1.1 200 OK"
+2025-04-23 20:06:09,148 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_3SEZzqIYqK78nUCOWUbjQuSx/runs/run_BEPcwqAaI6nZJxZJEb7uyxzw "HTTP/1.1 200 OK"
+2025-04-23 20:06:09,430 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_3SEZzqIYqK78nUCOWUbjQuSx/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-23 20:06:09,431 - INFO - ===== RAW RESPONSE FROM DESCRIPTION ASSISTANT FOR PRODUCT 8519 =====
+2025-04-23 20:06:09,431 - INFO - {
+  "seo_optimized_description": "Elevate your rave and festival style with our Glow-in-the-Dark Neon Bodycon Jumpsuit, designed to make you stand out in any party crowd. Featuring vibrant, luminous patterns that glow under black lights, this form-fitting jumpsuit offers a bold, futuristic look perfect for music festivals, dance parties, and rave events. Crafted from high-quality, stretchy material for all-day comfort and a sleek silhouette. Dress to impress and light up the night with this eye-catching rave fashion essential."
+}
+2025-04-23 20:06:09,431 - INFO - ===== PARSED RESULT =====
+2025-04-23 20:06:09,431 - INFO - {'seo_optimized_description': 'Elevate your rave and festival style with our Glow-in-the-Dark Neon Bodycon Jumpsuit, designed to make you stand out in any party crowd. Featuring vibrant, luminous patterns that glow under black lights, this form-fitting jumpsuit offers a bold, futuristic look perfect for music festivals, dance parties, and rave events. Crafted from high-quality, stretchy material for all-day comfort and a sleek silhouette. Dress to impress and light up the night with this eye-catching rave fashion essential.'}
+2025-04-23 20:06:09,431 - INFO - ================================================================================
+2025-04-23 20:06:09,694 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-7pNtGyU96w3q99D7zf7M2w "HTTP/1.1 200 OK"
+2025-04-23 20:06:09,698 - INFO - Generated description: Elevate your rave and festival style with our Glow-in-the-Dark Neon Bodycon Jumpsuit, designed to make you stand out in any party crowd. Featuring vibrant, luminous patterns that glow under black lights, this form-fitting jumpsuit offers a bold, futuristic look perfect for music festivals, dance parties, and rave events. Crafted from high-quality, stretchy material for all-day comfort and a sleek silhouette. Dress to impress and light up the night with this eye-catching rave fashion essential.
+2025-04-23 20:06:09,698 - INFO - Generating optimized alt text for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/01/kf-S6e261501d5874501b023ea18179f728dv.webp
+2025-04-23 20:06:09,698 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/01/kf-S6e261501d5874501b023ea18179f728dv.webp
+2025-04-23 20:06:09,703 - INFO - Uploading image to OpenAI: /tmp/tmpgo_xqqu1.webp
+2025-04-23 20:06:10,092 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-23 20:06:11,097 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-23 20:06:11,566 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_MWoV1Zz2FaaAw4wAuFHe7TAd/messages "HTTP/1.1 200 OK"
+2025-04-23 20:06:12,531 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_MWoV1Zz2FaaAw4wAuFHe7TAd/runs "HTTP/1.1 200 OK"
+2025-04-23 20:06:12,772 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_MWoV1Zz2FaaAw4wAuFHe7TAd/runs/run_CjDhtQfyJKAKRES6FAeTlT9B "HTTP/1.1 200 OK"
+2025-04-23 20:06:14,999 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_MWoV1Zz2FaaAw4wAuFHe7TAd/runs/run_CjDhtQfyJKAKRES6FAeTlT9B "HTTP/1.1 200 OK"
+2025-04-23 20:06:15,181 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_MWoV1Zz2FaaAw4wAuFHe7TAd/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-23 20:06:15,182 - INFO - ===== RAW RESPONSE FROM ALT_TEXT ASSISTANT FOR PRODUCT 8519 =====
+2025-04-23 20:06:15,182 - INFO - {
+  "seo_optimized_Alt_tag": "Futuristic glow-in-the-dark neon bodysuit with luminous, abstract patterns perfect for rave festivals and party events, featuring a sleek fit and vibrant under black light illumination."
+}
+2025-04-23 20:06:15,182 - INFO - ===== PARSED RESULT =====
+2025-04-23 20:06:15,182 - INFO - {'seo_optimized_Alt_tag': 'Futuristic glow-in-the-dark neon bodysuit with luminous, abstract patterns perfect for rave festivals and party events, featuring a sleek fit and vibrant under black light illumination.'}
+2025-04-23 20:06:15,182 - INFO - ================================================================================
+2025-04-23 20:06:15,388 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-7bbstqxv8Np9vCc7KLqHZm "HTTP/1.1 200 OK"
+2025-04-23 20:06:15,388 - INFO - Generated alt text: Futuristic glow-in-the-dark neon bodysuit with luminous, abstract patterns perfect for rave festivals and party events, featuring a sleek fit and vibrant under black light illumination.
+2025-04-23 20:06:15,391 - INFO - Optimization complete. Saved to /var/www/woo.groovygallerydesigns.com/testing/data/festival-rave-outfits-optimized.json
+2025-04-23 20:06:15,393 - INFO - Updated original file at /var/www/woo.groovygallerydesigns.com/testing/data/festival-rave-outfits.json

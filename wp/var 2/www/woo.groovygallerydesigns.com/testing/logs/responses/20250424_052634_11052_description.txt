@@ -1,0 +1,8 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_short_description": "Vibrant zebra print bodysuits perfect for music festivals, raves, and dance events. Bright, eye-catching designs ensure you'll stand out in any crowd.",
+  "seo_optimized_long_description": "<p>Discover bold zebra patterned bodysuits in vibrant green and blue, ideal for festivals and rave parties. Make a statement with these stylish, comfortable outfits designed for energetic environments.</p>"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_short_description': "Vibrant zebra print bodysuits perfect for music festivals, raves, and dance events. Bright, eye-catching designs ensure you'll stand out in any crowd.", 'seo_optimized_long_description': '<p>Discover bold zebra patterned bodysuits in vibrant green and blue, ideal for festivals and rave parties. Make a statement with these stylish, comfortable outfits designed for energetic environments.</p>'}

@@ -1,0 +1,8 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_short_description": "Futuristic cyber bodysuit with LED lights and reflective patterns, perfect for rave, EDM festivals, and themed parties. Eye-catching, lightweight, and comfortable for vibrant festival experiences.",
+  "seo_optimized_long_description": "<p>Enhance your rave and EDM event look with this futuristic bodysuit featuring LED lights and reflective patterns, designed for maximum visibility and style.</p>"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_short_description': 'Futuristic cyber bodysuit with LED lights and reflective patterns, perfect for rave, EDM festivals, and themed parties. Eye-catching, lightweight, and comfortable for vibrant festival experiences.', 'seo_optimized_long_description': '<p>Enhance your rave and EDM event look with this futuristic bodysuit featuring LED lights and reflective patterns, designed for maximum visibility and style.</p>'}

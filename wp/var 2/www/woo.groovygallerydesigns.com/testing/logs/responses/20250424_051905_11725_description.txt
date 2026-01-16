@@ -1,0 +1,8 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_short_description": "Futuristic black and white psychedelic jumpsuit perfect for rave festivals, music events, and electronic dance parties with a bold, eye-catching design that stands out.",
+  "seo_optimized_long_description": "<p>Elevate your festival look with this futuristic black and white psychedelic jumpsuit, ideal for raves, music festivals, and EDM events. Its bold design ensures you stand out in any crowd.</p>"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_short_description': 'Futuristic black and white psychedelic jumpsuit perfect for rave festivals, music events, and electronic dance parties with a bold, eye-catching design that stands out.', 'seo_optimized_long_description': '<p>Elevate your festival look with this futuristic black and white psychedelic jumpsuit, ideal for raves, music festivals, and EDM events. Its bold design ensures you stand out in any crowd.</p>'}

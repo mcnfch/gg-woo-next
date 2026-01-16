@@ -1,0 +1,8 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_short_description": "Futuristic LED reflective rave jumpsuits perfect for festivals, nightlife, and dance events. Unique cyberpunk designs with glow-in-the-dark features for an unforgettable experience.",
+  "seo_optimized_long_description": "<p>Discover our futuristic cyberpunk rave jumpsuits, ideal for festivals, nightlife, and dance events. Featuring LED-reflective materials and unique designs, perfect for vibrant dance floors.</p>"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_short_description': 'Futuristic LED reflective rave jumpsuits perfect for festivals, nightlife, and dance events. Unique cyberpunk designs with glow-in-the-dark features for an unforgettable experience.', 'seo_optimized_long_description': '<p>Discover our futuristic cyberpunk rave jumpsuits, ideal for festivals, nightlife, and dance events. Featuring LED-reflective materials and unique designs, perfect for vibrant dance floors.</p>'}

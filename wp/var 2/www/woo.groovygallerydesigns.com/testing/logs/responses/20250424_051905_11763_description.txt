@@ -1,0 +1,8 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_short_description": "Vibrant psychedelic rave jumpsuit perfect for festivals, music events, and rave parties. Eye-catching, comfortable, and stylish for an energetic dance floor experience.",
+  "seo_optimized_long_description": "<p>Shop our vibrant psychedelic rave jumpsuit, ideal for festivals and music events. Make a bold statement with this colorful, comfortable, and fashionable piece designed for rave enthusiasts.</p>"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_short_description': 'Vibrant psychedelic rave jumpsuit perfect for festivals, music events, and rave parties. Eye-catching, comfortable, and stylish for an energetic dance floor experience.', 'seo_optimized_long_description': '<p>Shop our vibrant psychedelic rave jumpsuit, ideal for festivals and music events. Make a bold statement with this colorful, comfortable, and fashionable piece designed for rave enthusiasts.</p>'}

@@ -1,0 +1,7 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_Alt_tag": "Black and white tribal geometric patterned rave jumpsuit for festivals, featuring optical illusions and tribal motifs, perfect for nightlife, dancing, and rave events"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_Alt_tag': 'Black and white tribal geometric patterned rave jumpsuit for festivals, featuring optical illusions and tribal motifs, perfect for nightlife, dancing, and rave events'}

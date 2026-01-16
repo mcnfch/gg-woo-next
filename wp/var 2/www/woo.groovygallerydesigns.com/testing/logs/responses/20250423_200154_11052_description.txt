@@ -1,0 +1,7 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_description": "Elevate your festival look with these vibrant neon zebra print rave jumpsuits, perfect for music festivals, electronic dance parties, and raves. Made from high-quality, stretchy fabric for all-day comfort, these eye-catching bodysuits feature bold, luminous patterns in green and blue that glow under black lights. Stand out in the crowd with trendy, body-hugging designs that combine style and comfort, ideal for rave enthusiasts and festival fashion lovers seeking a unique, statement-making outfit. Perfect for dance floors, themed parties, and summer festivals—embrace the wild side of rave fashion with these must-have neon jumpsuits."
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_description': 'Elevate your festival look with these vibrant neon zebra print rave jumpsuits, perfect for music festivals, electronic dance parties, and raves. Made from high-quality, stretchy fabric for all-day comfort, these eye-catching bodysuits feature bold, luminous patterns in green and blue that glow under black lights. Stand out in the crowd with trendy, body-hugging designs that combine style and comfort, ideal for rave enthusiasts and festival fashion lovers seeking a unique, statement-making outfit. Perfect for dance floors, themed parties, and summer festivals—embrace the wild side of rave fashion with these must-have neon jumpsuits.'}

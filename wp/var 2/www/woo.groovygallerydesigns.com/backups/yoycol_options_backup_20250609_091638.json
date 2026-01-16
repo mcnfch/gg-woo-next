@@ -1,0 +1,35 @@
+{
+    "yoycol_options": [
+        {
+            "option_id": 191415,
+            "option_name": "yoycol_salt",
+            "option_value": "727b0245-e042-47ab-a9da-24a54122999a",
+            "autoload": "auto"
+        },
+        {
+            "option_id": 191416,
+            "option_name": "yoycol_domain",
+            "option_value": "https://woo.groovygallerydesigns.com",
+            "autoload": "auto"
+        },
+        {
+            "option_id": 192282,
+            "option_name": "yoycol_access_token",
+            "option_value": "2wfL72vod9SiFoSN+qOzaryauWS4olY7wZhgcWCGEojUyb2ex3LxL81antT/ao+YYLCqUjMhjWyrEDnYPcJv/oO/dZcLCCBFH3tt/8TbO2x8hk9vtNGwPW9REXwxeVDr",
+            "autoload": "auto"
+        },
+        {
+            "option_id": 192283,
+            "option_name": "yoycol_store_id",
+            "option_value": "43885",
+            "autoload": "auto"
+        },
+        {
+            "option_id": 205051,
+            "option_name": "yoycol_access_key",
+            "option_value": "371c332679082532fcdb3e02a55abe24",
+            "autoload": "auto"
+        }
+    ],
+    "backup_date": "2025-06-09 09:16:38"
+}

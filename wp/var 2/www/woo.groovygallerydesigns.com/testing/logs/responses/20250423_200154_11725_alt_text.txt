@@ -1,0 +1,5 @@
+===== RAW RESPONSE =====
+{ "seo_optimized_Alt_tag": "Futuristic black and white geometric rave outfit for festival and party enthusiasts, form-fitting bodysuit with symmetrical patterns, ideal for music festivals, dance parties, and rave events, embodying modern rave culture and futuristic aesthetics" }
+
+===== PARSED RESULT =====
+{'seo_optimized_Alt_tag': 'Futuristic black and white geometric rave outfit for festival and party enthusiasts, form-fitting bodysuit with symmetrical patterns, ideal for music festivals, dance parties, and rave events, embodying modern rave culture and futuristic aesthetics'}

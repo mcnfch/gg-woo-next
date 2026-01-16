@@ -1,0 +1,7 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_description": "Elevate your festival and rave look with our Vibrant Psychedelic Rave Jumpsuit, featuring bold, trippy patterns in vivid shades of purple, pink, and blue. Designed for maximum comfort and eye-catching style, this high-neck, long-sleeve jumpsuit is perfect for music festivals, dance parties, and nightlife events. Made from stretchy, lightweight fabric, it offers freedom of movement and durability, making you stand out on the dance floor. Complete your rave outfit with chunky boots and vibrant accessories for an unforgettable festival experience."
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_description': 'Elevate your festival and rave look with our Vibrant Psychedelic Rave Jumpsuit, featuring bold, trippy patterns in vivid shades of purple, pink, and blue. Designed for maximum comfort and eye-catching style, this high-neck, long-sleeve jumpsuit is perfect for music festivals, dance parties, and nightlife events. Made from stretchy, lightweight fabric, it offers freedom of movement and durability, making you stand out on the dance floor. Complete your rave outfit with chunky boots and vibrant accessories for an unforgettable festival experience.'}

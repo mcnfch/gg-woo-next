@@ -1,0 +1,8 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_short_description": "Bright, bold colored festival sunglasses perfect for EDM events, outdoor parties, and rave festivals. Trendy, UV-protected shades for vibrant festival style.",
+  "seo_optimized_long_description": "<p>Stylish, colorful sunglasses ideal for EDM festivals, rave parties, and outdoor music events. Enhance your festival look with bold shades designed for a vibrant, energetic vibe.</p>"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_short_description': 'Bright, bold colored festival sunglasses perfect for EDM events, outdoor parties, and rave festivals. Trendy, UV-protected shades for vibrant festival style.', 'seo_optimized_long_description': '<p>Stylish, colorful sunglasses ideal for EDM festivals, rave parties, and outdoor music events. Enhance your festival look with bold shades designed for a vibrant, energetic vibe.</p>'}

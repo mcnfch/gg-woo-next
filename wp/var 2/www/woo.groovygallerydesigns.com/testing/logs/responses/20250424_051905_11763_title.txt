@@ -1,0 +1,7 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_title": "Vibrant Psychedelic Rave Jumpsuit for Festivals and Music Events"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_title': 'Vibrant Psychedelic Rave Jumpsuit for Festivals and Music Events'}

@@ -1,0 +1,8 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_short_description": "Futuristic cyberpunk rave jumpsuits perfect for electronic music festivals, LED light shows, and dance parties. Unique designs for bold festival and rave fashion statements.",
+  "seo_optimized_long_description": "<p>Experience next-level festival style with our futuristic cyberpunk rave jumpsuits, ideal for music festivals and dance parties. Stand out with bold, innovative designs and vibrant patterns.</p>"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_short_description': 'Futuristic cyberpunk rave jumpsuits perfect for electronic music festivals, LED light shows, and dance parties. Unique designs for bold festival and rave fashion statements.', 'seo_optimized_long_description': '<p>Experience next-level festival style with our futuristic cyberpunk rave jumpsuits, ideal for music festivals and dance parties. Stand out with bold, innovative designs and vibrant patterns.</p>'}

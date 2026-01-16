@@ -1,0 +1,8 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_short_description": "Vibrant neon body paint costume perfect for music festivals and raves, featuring psychedelic designs, eye-catching colors, and a bold style for festival-ready looks.",
+  "seo_optimized_long_description": "<p>Express your wild side with this neon rave outfit, ideal for festivals and body paint enthusiasts seeking a vivid, psychedelic look that shines under blacklights.</p>"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_short_description': 'Vibrant neon body paint costume perfect for music festivals and raves, featuring psychedelic designs, eye-catching colors, and a bold style for festival-ready looks.', 'seo_optimized_long_description': '<p>Express your wild side with this neon rave outfit, ideal for festivals and body paint enthusiasts seeking a vivid, psychedelic look that shines under blacklights.</p>'}

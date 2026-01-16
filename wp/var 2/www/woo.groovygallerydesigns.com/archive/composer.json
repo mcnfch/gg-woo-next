@@ -1,0 +1,5 @@
+{
+    "require": {
+        "jacobarriola/woographql-product-bundles": "^0.0.4"
+    }
+}

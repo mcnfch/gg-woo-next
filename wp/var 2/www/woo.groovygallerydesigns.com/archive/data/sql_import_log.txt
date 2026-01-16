@@ -1,0 +1,12 @@
+[2025-04-18 03:25:42] Starting SQL import process
+[2025-04-18 03:25:42] Creating temporary table for JSON import
+[2025-04-18 03:25:42] Inserting JSON data into temporary table
+[2025-04-18 03:25:42] Updating product posts with JSON_TABLE
+[2025-04-18 03:25:42] Updated  products
+[2025-04-18 03:25:42] Adding optimized flag to products
+[2025-04-18 03:25:42] Updating image alt texts
+[2025-04-18 03:25:50] Updated alt text for 1271 images
+[2025-04-18 03:25:50] Added 'optimized' tag to products
+[2025-04-18 03:25:50] Import completed successfully
+[2025-04-18 03:25:50] Cleared WooCommerce product caches
+[2025-04-18 03:25:50] SQL import process completed

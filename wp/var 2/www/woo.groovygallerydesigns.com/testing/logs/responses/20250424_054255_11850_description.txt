@@ -1,0 +1,8 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_short_description": "Stylish neon LED spiked sunglasses, perfect for festivals and raves. Unisex cyberpunk accessories with vibrant glow for energetic party looks.",
+  "seo_optimized_long_description": "<p>Experience the ultimate festival vibe with neon LED spiked sunglasses, designed for unisex cyberpunk fashion lovers and rave enthusiasts.</p>"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_short_description': 'Stylish neon LED spiked sunglasses, perfect for festivals and raves. Unisex cyberpunk accessories with vibrant glow for energetic party looks.', 'seo_optimized_long_description': '<p>Experience the ultimate festival vibe with neon LED spiked sunglasses, designed for unisex cyberpunk fashion lovers and rave enthusiasts.</p>'}

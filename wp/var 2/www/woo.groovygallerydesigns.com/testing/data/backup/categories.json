@@ -1,0 +1,952 @@
+{
+  "metadata": {
+    "exported_at": "2025-04-23T18:54:43.571003",
+    "total_categories": 25
+  },
+  "categories": [
+    {
+      "id": 361,
+      "name": "Accessories",
+      "slug": "accessories",
+      "parent": 0,
+      "description": "Festival Accessories | Essential Rave Gear\r\n\r\nComplete your festival look with our range of accessories. From practical bags to stylish accessories, find everything you need to enhance your festival experience.",
+      "display": "default",
+      "image": {
+        "id": 5645,
+        "date_created": "2024-12-20T03:34:13",
+        "date_created_gmt": "2024-12-20T03:34:13",
+        "date_modified": "2024-12-20T03:34:14",
+        "date_modified_gmt": "2024-12-20T03:34:14",
+        "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2024/12/1048_source_1723725947__60340.1728046622.1280.1280.jpg",
+        "name": "1048_source_1723725947__60340.1728046622.1280.1280.jpg?c=1",
+        "alt": "Vibrant psychedelic shawl featuring bold mushroom designs and intricate patterns, ideal for eclectic festival fashion."
+      },
+      "menu_order": 2,
+      "count": 48,
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/361",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories"
+          }
+        ]
+      }
+    },
+    {
+      "id": 432,
+      "name": "Custom Designs",
+      "slug": "custom-designs",
+      "parent": 0,
+      "description": "",
+      "display": "default",
+      "image": {
+        "id": 8489,
+        "date_created": "2025-01-05T07:13:43",
+        "date_created_gmt": "2025-01-05T07:13:43",
+        "date_modified": "2025-01-05T07:13:43",
+        "date_modified_gmt": "2025-01-05T07:13:43",
+        "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2024/12/muckingfuch_Rainbow_Mandelbrot_fractal.png",
+        "name": "muckingfuch_Rainbow_Mandelbrot_fractal",
+        "alt": ""
+      },
+      "menu_order": 24,
+      "count": 0,
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/432",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories"
+          }
+        ]
+      }
+    },
+    {
+      "id": 380,
+      "name": "Festival Rave Bags &amp; Backpacks",
+      "slug": "festival-rave-bags-backpacks",
+      "parent": 361,
+      "description": "Carry your essentials in style with our festival rave bags and backpacks. Durable, lightweight, and perfect for festivals, these bags complement your look while keeping your gear secure.",
+      "display": "default",
+      "image": null,
+      "menu_order": 3,
+      "count": 9,
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/380",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories"
+          }
+        ],
+        "up": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/361"
+          }
+        ]
+      }
+    },
+    {
+      "id": 386,
+      "name": "Festival Rave Blankets",
+      "slug": "festival-rave-blankets",
+      "parent": 364,
+      "description": "Festival Blankets | Cozy &amp; Colorful Comfort\n\nFind your perfect festival blanket. Soft, durable, and perfect for lounging or staying warm during night shows.",
+      "display": "default",
+      "image": null,
+      "menu_order": 21,
+      "count": 11,
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/386",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories"
+          }
+        ],
+        "up": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/364"
+          }
+        ]
+      }
+    },
+    {
+      "id": 367,
+      "name": "Festival Rave Bottoms",
+      "slug": "festival-rave-bottoms",
+      "parent": 359,
+      "description": "Festival Bottoms | Shorts, Skirts &amp; Dance Pants\n\nShop comfortable and stylish festival bottoms. From flowy dance pants to sparkly shorts, find the perfect match for your festival outfit.",
+      "display": "default",
+      "image": null,
+      "menu_order": 8,
+      "count": 18,
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/367",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories"
+          }
+        ],
+        "up": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/359"
+          }
+        ]
+      }
+    },
+    {
+      "id": 375,
+      "name": "Festival Rave Bottoms",
+      "slug": "festival-rave-bottoms-men",
+      "parent": 360,
+      "description": "Festival Bottoms | Shorts, Skirts &amp; Dance Pants\n\nShop comfortable and stylish festival bottoms. From flowy dance pants to sparkly shorts, find the perfect match for your festival outfit.",
+      "display": "default",
+      "image": null,
+      "menu_order": 16,
+      "count": 12,
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/375",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories"
+          }
+        ],
+        "up": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/360"
+          }
+        ]
+      }
+    },
+    {
+      "id": 368,
+      "name": "Festival Rave Dresses",
+      "slug": "festival-rave-dresses",
+      "parent": 359,
+      "description": "Festival Dresses | Boho &amp; Rave Style Dresses\n\nBrowse our selection of festival dresses. From bohemian maxis to rave-ready minis, find the perfect dress for your next event.",
+      "display": "default",
+      "image": null,
+      "menu_order": 9,
+      "count": 9,
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/368",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories"
+          }
+        ],
+        "up": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/359"
+          }
+        ]
+      }
+    },
+    {
+      "id": 377,
+      "name": "Festival Rave Hats",
+      "slug": "festival-rave-hats",
+      "parent": 361,
+      "description": "Festival Hats &amp; Headwear | Unique Styles\n\nShop festival hats and headwear. From bucket hats to snapbacks, protect yourself from the sun while looking fresh.",
+      "display": "default",
+      "image": null,
+      "menu_order": 4,
+      "count": 22,
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/377",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories"
+          }
+        ],
+        "up": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/361"
+          }
+        ]
+      }
+    },
+    {
+      "id": 385,
+      "name": "Festival Rave Hoodie Blankets",
+      "slug": "festival-rave-hoodie-blankets",
+      "parent": 364,
+      "description": "Hoodie Blankets | Wearable Comfort\n\nShop our hoodie blankets. The perfect combination of comfort and mobility for chilly festival nights.",
+      "display": "default",
+      "image": null,
+      "menu_order": 22,
+      "count": 12,
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/385",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories"
+          }
+        ],
+        "up": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/364"
+          }
+        ]
+      }
+    },
+    {
+      "id": 369,
+      "name": "Festival Rave Outerwear",
+      "slug": "festival-rave-outerwear",
+      "parent": 359,
+      "description": "Festival Outerwear | Jackets &amp; Hoodies\n\nBrowse festival outerwear. From lightweight jackets to cozy hoodies, stay comfortable while looking great.",
+      "display": "default",
+      "image": null,
+      "menu_order": 10,
+      "count": 4,
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/369",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories"
+          }
+        ],
+        "up": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/359"
+          }
+        ]
+      }
+    },
+    {
+      "id": 376,
+      "name": "Festival Rave Outerwear",
+      "slug": "festival-rave-outerwear-men",
+      "parent": 360,
+      "description": "Festival Outerwear | Jackets &amp; Hoodies\n\nBrowse festival outerwear. From lightweight jackets to cozy hoodies, stay comfortable while looking great.",
+      "display": "default",
+      "image": null,
+      "menu_order": 17,
+      "count": 4,
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/376",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories"
+          }
+        ],
+        "up": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/360"
+          }
+        ]
+      }
+    },
+    {
+      "id": 372,
+      "name": "Festival Rave Outfits",
+      "slug": "festival-rave-outfits",
+      "parent": 359,
+      "description": "Complete Festival Outfits | Ready-to-Wear Rave Sets\n\nFind your perfect festival outfit. From matching sets to coordinated pieces, get ready-to-wear looks for your next rave.",
+      "display": "default",
+      "image": null,
+      "menu_order": 11,
+      "count": 10,
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/372",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories"
+          }
+        ],
+        "up": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/359"
+          }
+        ]
+      }
+    },
+    {
+      "id": 378,
+      "name": "Festival Rave Pashmina",
+      "slug": "festival-rave-pashmina",
+      "parent": 361,
+      "description": "Festival Pashminas &amp; Scarves | Colorful &amp; Versatile\n\nExplore our collection of pashminas and scarves. Perfect for sun protection, warmth, or adding a pop of color to your outfit.",
+      "display": "default",
+      "image": null,
+      "menu_order": 5,
+      "count": 5,
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/378",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories"
+          }
+        ],
+        "up": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/361"
+          }
+        ]
+      }
+    },
+    {
+      "id": 379,
+      "name": "Festival Rave Sunglasses",
+      "slug": "festival-rave-sunglasses",
+      "parent": 361,
+      "description": "Festival Sunglasses | Bold &amp; Protective Eyewear\n\nBrowse festival sunglasses. From kaleidoscope lenses to classic shapes, protect your eyes while making a statement.",
+      "display": "default",
+      "image": null,
+      "menu_order": 6,
+      "count": 14,
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/379",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories"
+          }
+        ],
+        "up": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/361"
+          }
+        ]
+      }
+    },
+    {
+      "id": 370,
+      "name": "Festival Rave Swimwear",
+      "slug": "festival-rave-swimwear",
+      "parent": 359,
+      "description": "Festival Swimwear | Unique Bikinis &amp; One-Pieces\n\nExplore festival-ready swimwear. From holographic bikinis to statement one-pieces, perfect for pool parties and beach raves.",
+      "display": "default",
+      "image": null,
+      "menu_order": 12,
+      "count": 7,
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/370",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories"
+          }
+        ],
+        "up": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/359"
+          }
+        ]
+      }
+    },
+    {
+      "id": 384,
+      "name": "Festival Rave Tapestries",
+      "slug": "festival-rave-tapestries",
+      "parent": 364,
+      "description": "Festival Tapestries | Vibrant Wall Art &amp; Decor\n\nDiscover our collection of tapestries. Perfect for decorating your campsite or creating shade at festivals.",
+      "display": "default",
+      "image": null,
+      "menu_order": 23,
+      "count": 13,
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/384",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories"
+          }
+        ],
+        "up": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/364"
+          }
+        ]
+      }
+    },
+    {
+      "id": 374,
+      "name": "Festival Rave Tops",
+      "slug": "festival-rave-tops-men",
+      "parent": 360,
+      "description": "Festival Tops &amp; Rave Wear | Stylish &amp; Vibrant Designs\n\nDiscover our collection of festival tops and rave wear. From crop tops to bodysuits, find unique styles that make you stand out.",
+      "display": "default",
+      "image": null,
+      "menu_order": 18,
+      "count": 44,
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/374",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories"
+          }
+        ],
+        "up": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/360"
+          }
+        ]
+      }
+    },
+    {
+      "id": 366,
+      "name": "Festival Rave Tops",
+      "slug": "festival-rave-tops",
+      "parent": 359,
+      "description": "Festival Tops &amp; Rave Wear | Stylish &amp; Vibrant Designs\n\nDiscover our collection of festival tops and rave wear. From crop tops to bodysuits, find unique styles that make you stand out.",
+      "display": "default",
+      "image": null,
+      "menu_order": 13,
+      "count": 44,
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/366",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories"
+          }
+        ],
+        "up": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/359"
+          }
+        ]
+      }
+    },
+    {
+      "id": 364,
+      "name": "Groovy Gear",
+      "slug": "groovy-gear",
+      "parent": 0,
+      "description": "Groovy Gear | Festival Comfort Essentials\r\n\r\nStay comfortable at your next festival with our Groovy Gear collection. From cozy blankets to practical accessories, we've got your festival comfort covered.",
+      "display": "default",
+      "image": {
+        "id": 6406,
+        "date_created": "2024-12-20T03:56:54",
+        "date_created_gmt": "2024-12-20T03:56:54",
+        "date_modified": "2024-12-20T03:56:54",
+        "date_modified_gmt": "2024-12-20T03:56:54",
+        "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2024/12/1723955632-1-jmW6702KIr__91088.1728046870.1280.1280.jpg",
+        "name": "1723955632-1-jmW6702KIr__91088.1728046870.1280.1280.jpg?c=1",
+        "alt": "Vibrant psychedelic tapestry featuring colorful jellyfish and intricate patterns, perfect for boho-chic and festival decor."
+      },
+      "menu_order": 20,
+      "count": 35,
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/364",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories"
+          }
+        ]
+      }
+    },
+    {
+      "id": 360,
+      "name": "Men",
+      "slug": "men",
+      "parent": 0,
+      "description": "Men's Festival Fashion | Rave Wear &amp; Essentials\r\n\r\nDiscover our men's festival fashion collection. From comfortable rave wear to practical accessories, gear up for your next festival experience.",
+      "display": "default",
+      "image": {
+        "id": 7630,
+        "date_created": "2024-12-20T04:27:45",
+        "date_created_gmt": "2024-12-20T04:27:45",
+        "date_modified": "2024-12-20T04:27:45",
+        "date_modified_gmt": "2024-12-20T04:27:45",
+        "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2024/12/162108-4bfea204-3779-4346-9ceb-28e889972aed__02886.1728810902.1280.1280.jpg",
+        "name": "162108-4bfea204-3779-4346-9ceb-28e889972aed__02886.1728810902.1280.1280.jpg?c=1",
+        "alt": "Vibrant psychedelic shirt featuring bold geometric patterns and intricate details, perfect for festival or boho-chic styles."
+      },
+      "menu_order": 15,
+      "count": 75,
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/360",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories"
+          }
+        ]
+      }
+    },
+    {
+      "id": 373,
+      "name": "Men's Festival Rave Footwear",
+      "slug": "mens-festival-rave-footwear",
+      "parent": 360,
+      "description": "Men's Festival Footwear | Comfortable &amp; Durable\n\nShop men's festival footwear. From sturdy boots to breathable sneakers, keep your feet comfortable all festival long.",
+      "display": "default",
+      "image": null,
+      "menu_order": 19,
+      "count": 11,
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/373",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories"
+          }
+        ],
+        "up": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/360"
+          }
+        ]
+      }
+    },
+    {
+      "id": 363,
+      "name": "New Arrivals",
+      "slug": "new-arrivals",
+      "parent": 0,
+      "description": "New Festival Fashion Arrivals | Latest Rave Wear\r\n\r\nBe the first to shop our newest festival fashion arrivals. Discover the latest trends in rave wear, accessories, and festival essentials.",
+      "display": "default",
+      "image": {
+        "id": 5880,
+        "date_created": "2024-12-20T03:40:35",
+        "date_created_gmt": "2024-12-20T03:40:35",
+        "date_modified": "2024-12-20T03:40:36",
+        "date_modified_gmt": "2024-12-20T03:40:36",
+        "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2024/12/1723752480-1-1WAIpNwMu4__71002.1728046691.1280.1280.jpg",
+        "name": "1723752480-1-1WAIpNwMu4__71002.1728046691.1280.1280.jpg?c=1",
+        "alt": "Vibrant psychedelic bikini featuring bold designs, intricate patterns, and a stylish boho-chic vibe, perfect for festivals."
+      },
+      "menu_order": 1,
+      "count": 26,
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/363",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories"
+          }
+        ]
+      }
+    },
+    {
+      "id": 15,
+      "name": "Uncategorized",
+      "slug": "uncategorized",
+      "parent": 0,
+      "description": "",
+      "display": "default",
+      "image": null,
+      "menu_order": 26,
+      "count": 1,
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/15",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories"
+          }
+        ]
+      }
+    },
+    {
+      "id": 359,
+      "name": "Women",
+      "slug": "women",
+      "parent": 0,
+      "description": "Women's Festival Fashion | Rave Wear &amp; Accessories\r\n\r\nExplore our women's festival fashion collection. From stunning rave wear to essential accessories, find everything you need for your next festival adventure.",
+      "display": "default",
+      "image": {
+        "id": 10475,
+        "date_created": "2025-04-13T18:54:28",
+        "date_created_gmt": "2025-04-13T18:54:28",
+        "date_modified": "2025-04-13T18:54:28",
+        "date_modified_gmt": "2025-04-13T18:54:28",
+        "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/3199_2__55824.1728019932.1280.1280.jpg",
+        "name": "3199_2__55824.1728019932.1280.1280",
+        "alt": ""
+      },
+      "menu_order": 7,
+      "count": 109,
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/359",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories"
+          }
+        ]
+      }
+    },
+    {
+      "id": 371,
+      "name": "Women's Festival Rave Footwear",
+      "slug": "womens-festival-rave-footwear",
+      "parent": 359,
+      "description": "Women's Festival Footwear | Comfortable &amp; Stylish\n\nFind the perfect festival footwear. From platform boots to comfortable sneakers, dance all day and night in style.",
+      "display": "default",
+      "image": null,
+      "menu_order": 14,
+      "count": 13,
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/371",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories"
+          }
+        ],
+        "up": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/categories/359"
+          }
+        ]
+      }
+    }
+  ]
+}

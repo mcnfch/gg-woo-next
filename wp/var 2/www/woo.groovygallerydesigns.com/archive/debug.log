@@ -1,0 +1,162 @@
+[2025-04-01 10:33:51 UTC] [META FEED] Loaded SQL file: 3777 bytes
+[2025-04-01 10:33:51 UTC] [META FEED] Executing query: -- Get all products with their variations, categories, images, and meta data
+WITH product_meta AS (
+...
+[2025-04-01 10:33:51 UTC] [META FEED] Database error: {"query":"-- Get all products with their variations, categories, images, and meta data\nWITH product_meta AS (\n    SELECT \n        post_id,\n        MAX(CASE WHEN meta_key = '_sku' THEN meta_value END) as sku,\n        MAX(CASE WHEN meta_key = '_price' THEN meta_value END) as price,\n        MAX(CASE WHEN meta_key = '_regular_price' THEN meta_value END) as regular_price,\n        MAX(CASE WHEN meta_key = '_sale_price' THEN meta_value END) as sale_price,\n        MAX(CASE WHEN meta_key = '_stock_status' THEN meta_value END) as stock_status,\n        MAX(CASE WHEN meta_key = '_stock' THEN meta_value END) as stock_quantity,\n        MAX(CASE WHEN meta_key = '_thumbnail_id' THEN meta_value END) as thumbnail_id,\n        MAX(CASE WHEN meta_key = '_product_image_gallery' THEN meta_value END) as gallery_image_ids,\n        MAX(CASE WHEN meta_key = '_product_type' THEN meta_value END) as product_type\n    FROM wp_postmeta\n    GROUP BY post_id\n),\nproduct_categories AS (\n    SELECT \n        tr.object_id,\n        GROUP_CONCAT(DISTINCT t.name ORDER BY t.term_id SEPARATOR ' > ') as categories,\n        GROUP_CONCAT(DISTINCT t.term_id) as category_ids\n    FROM wp_term_relationships tr\n    JOIN wp_term_taxonomy tt ON tr.term_taxonomy_id = tt.term_taxonomy_id AND tt.taxonomy = 'product_cat'\n    JOIN wp_terms t ON tt.term_id = t.term_id\n    GROUP BY tr.object_id\n),\nexcluded_products AS (\n    -- Get IDs of products in the Custom Designs category\n    SELECT DISTINCT tr.object_id\n    FROM wp_term_relationships tr\n    JOIN wp_term_taxonomy tt ON tr.term_taxonomy_id = tt.term_taxonomy_id\n    JOIN wp_terms t ON tt.term_id = t.term_id\n    WHERE tt.taxonomy = 'product_cat'\n    AND t.name = 'Custom Designs'\n),\nproduct_variations AS (\n    SELECT \n        post_parent,\n        GROUP_CONCAT(\n            CONCAT(\n                'id:', v.ID,\n                ',sku:', COALESCE(vm.sku, ''),\n                ',price:', COALESCE(vm.price, ''),\n                ',stock:', COALESCE(vm.stock_status, ''),\n                ',attributes:', COALESCE(va.attributes, '')\n            )\n            SEPARATOR '","error":"You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ''' at line 47"}
+[2025-04-01 10:33:51 UTC] [META FEED] Executing query: '
+        ) as variations
+    FROM wp_posts v
+    LEFT JOIN (
+        SELECT 
+            post_id,
+ ...
+[2025-04-01 10:33:51 UTC] [META FEED] Database error: {"query":"'\n        ) as variations\n    FROM wp_posts v\n    LEFT JOIN (\n        SELECT \n            post_id,\n            MAX(CASE WHEN meta_key = '_sku' THEN meta_value END) as sku,\n            MAX(CASE WHEN meta_key = '_price' THEN meta_value END) as price,\n            MAX(CASE WHEN meta_key = '_stock_status' THEN meta_value END) as stock_status\n        FROM wp_postmeta\n        GROUP BY post_id\n    ) vm ON v.ID = vm.post_id\n    LEFT JOIN (\n        SELECT \n            post_id,\n            GROUP_CONCAT(DISTINCT CONCAT(meta_key, ':', meta_value) SEPARATOR '|') as attributes\n        FROM wp_postmeta\n        WHERE meta_key LIKE 'attribute_%'\n        GROUP BY post_id\n    ) va ON v.ID = va.post_id\n    WHERE v.post_type = 'product_variation'\n    AND v.post_status = 'publish'\n    GROUP BY post_parent\n)\n\nSELECT \n    -- Main product data\n    p.ID as product_id,\n    p.post_title as product_name,\n    p.post_content as product_description,\n    p.post_status,\n    p.post_type,\n    \n    -- Product meta\n    pm.sku,\n    pm.price,\n    pm.regular_price,\n    pm.sale_price,\n    pm.stock_status,\n    pm.stock_quantity,\n    pm.thumbnail_id,\n    pm.product_type,\n    \n    -- Categories\n    pc.categories,\n    \n    -- Featured image URL\n    (SELECT guid FROM wp_posts WHERE ID = pm.thumbnail_id) as featured_image,\n    \n    -- Product gallery\n    pm.gallery_image_ids,\n    \n    -- Variations\n    pv.variations\n\nFROM wp_posts p\nLEFT JOIN product_meta pm ON p.ID = pm.post_id\nLEFT JOIN product_categories pc ON p.ID = pc.object_id\nLEFT JOIN product_variations pv ON p.ID = pv.post_parent\n\nWHERE p.post_type = 'product'\nAND p.post_status = 'publish'\nAND p.ID NOT IN (SELECT object_id FROM excluded_products)\n\nORDER BY p.ID","error":"You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ''\n        ) as variations\n    FROM wp_posts v\n    LEFT JOIN (\n        SELECT \n  ' at line 1"}
+[2025-04-01 10:33:51 UTC] [META FEED] Retrieved products from database: 0
+[2025-04-01 10:33:51 UTC] [META FEED] Feed generation complete: {"simple_products":0,"variants":0,"total_items":0}
+[2025-04-01 10:34:35 UTC] [META FEED] Loaded SQL file: 3777 bytes
+[2025-04-01 10:34:35 UTC] [META FEED] Executing query: -- Get all products with their variations, categories, images, and meta data
+WITH product_meta AS (
+...
+[2025-04-01 10:34:36 UTC] [META FEED] Query results: {"count":223,"type":"array"}
+[2025-04-01 10:34:36 UTC] [META FEED] Retrieved products from database: 223
+[2025-04-01 10:34:36 UTC] [META FEED] Feed generation complete: {"simple_products":8,"variants":1422,"total_items":1430}
+[2025-04-01 10:35:24 UTC] [META FEED] Loaded SQL file: 3777 bytes
+[2025-04-01 10:35:24 UTC] [META FEED] Executing query: -- Get all products with their variations, categories, images, and meta data
+WITH product_meta AS (
+...
+[2025-04-01 10:35:24 UTC] [META FEED] Query results: {"count":223,"type":"array"}
+[2025-04-01 10:35:24 UTC] [META FEED] Retrieved products from database: 223
+[2025-04-01 10:35:24 UTC] [META FEED] Feed generation complete: {"simple_products":8,"variants":1422,"total_items":1430}
+[2025-04-01 10:52:14 UTC] [META FEED] Loaded SQL file: 3777 bytes
+[2025-04-01 10:52:14 UTC] [META FEED] Executing query: -- Get all products with their variations, categories, images, and meta data
+WITH product_meta AS (
+...
+[2025-04-01 10:52:14 UTC] [META FEED] Query results: {"count":223,"type":"array"}
+[2025-04-01 10:52:14 UTC] [META FEED] Retrieved products from database: 223
+[2025-04-01 10:52:14 UTC] [META FEED] Feed generation complete: {"simple_products":8,"variants":1422,"total_items":1430}
+[2025-04-01 11:51:08 UTC] [META FEED] Loaded SQL file: 3777 bytes
+[2025-04-01 11:51:08 UTC] [META FEED] Executing query: -- Get all products with their variations, categories, images, and meta data
+WITH product_meta AS (
+...
+[2025-04-01 11:51:08 UTC] [META FEED] Query results: {"count":223,"type":"array"}
+[2025-04-01 11:51:08 UTC] [META FEED] Retrieved products from database: 223
+[2025-04-01 11:51:08 UTC] [META FEED] Feed generation complete: {"simple_products":8,"variants":1422,"total_items":1430}
+[2025-04-01 12:51:23 UTC] [META FEED] Loaded SQL file: 3777 bytes
+[2025-04-01 12:51:23 UTC] [META FEED] Executing query: -- Get all products with their variations, categories, images, and meta data
+WITH product_meta AS (
+...
+[2025-04-01 12:51:23 UTC] [META FEED] Query results: {"count":223,"type":"array"}
+[2025-04-01 12:51:23 UTC] [META FEED] Retrieved products from database: 223
+[2025-04-01 12:51:23 UTC] [META FEED] Feed generation complete: {"simple_products":8,"variants":1422,"total_items":1430}
+[2025-04-01 13:51:50 UTC] [META FEED] Loaded SQL file: 3777 bytes
+[2025-04-01 13:51:50 UTC] [META FEED] Executing query: -- Get all products with their variations, categories, images, and meta data
+WITH product_meta AS (
+...
+[2025-04-01 13:51:50 UTC] [META FEED] Query results: {"count":223,"type":"array"}
+[2025-04-01 13:51:50 UTC] [META FEED] Retrieved products from database: 223
+[2025-04-01 13:51:51 UTC] [META FEED] Feed generation complete: {"simple_products":8,"variants":1422,"total_items":1430}
+[2025-04-01 14:52:48 UTC] [META FEED] Loaded SQL file: 3777 bytes
+[2025-04-01 14:52:48 UTC] [META FEED] Executing query: -- Get all products with their variations, categories, images, and meta data
+WITH product_meta AS (
+...
+[2025-04-01 14:52:48 UTC] [META FEED] Query results: {"count":223,"type":"array"}
+[2025-04-01 14:52:48 UTC] [META FEED] Retrieved products from database: 223
+[2025-04-01 14:52:48 UTC] [META FEED] Feed generation complete: {"simple_products":8,"variants":1422,"total_items":1430}
+[2025-04-01 15:52:50 UTC] [META FEED] Loaded SQL file: 3777 bytes
+[2025-04-01 15:52:50 UTC] [META FEED] Executing query: -- Get all products with their variations, categories, images, and meta data
+WITH product_meta AS (
+...
+[2025-04-01 15:52:50 UTC] [META FEED] Query results: {"count":223,"type":"array"}
+[2025-04-01 15:52:50 UTC] [META FEED] Retrieved products from database: 223
+[2025-04-01 15:52:50 UTC] [META FEED] Feed generation complete: {"simple_products":8,"variants":1422,"total_items":1430}
+[2025-04-01 16:51:28 UTC] [META FEED] Loaded SQL file: 3777 bytes
+[2025-04-01 16:51:28 UTC] [META FEED] Executing query: -- Get all products with their variations, categories, images, and meta data
+WITH product_meta AS (
+...
+[2025-04-01 16:51:28 UTC] [META FEED] Query results: {"count":223,"type":"array"}
+[2025-04-01 16:51:28 UTC] [META FEED] Retrieved products from database: 223
+[2025-04-01 16:51:28 UTC] [META FEED] Feed generation complete: {"simple_products":8,"variants":1422,"total_items":1430}
+[2025-04-01 17:52:26 UTC] [META FEED] Loaded SQL file: 4748 bytes
+[2025-04-01 17:52:26 UTC] [META FEED] Executing query: -- Get all products with their variations, categories, images, and meta data
+WITH product_meta AS (
+...
+[2025-04-01 17:52:26 UTC] [META FEED] Query results: {"count":223,"type":"array"}
+[2025-04-01 17:52:26 UTC] [META FEED] Retrieved products from database: 223
+[2025-04-01 17:52:27 UTC] [META FEED] Feed generation complete: {"simple_products":8,"variants":1488,"total_items":1496}
+[2025-04-01 18:03:26 UTC] [META FEED] Loaded SQL file: 5755 bytes
+[2025-04-01 18:03:26 UTC] [META FEED] Executing query: -- Get all products with their variations, categories, images, and meta data
+WITH product_meta AS (
+...
+[2025-04-01 18:03:26 UTC] [META FEED] Query results: {"count":223,"type":"array"}
+[2025-04-01 18:03:26 UTC] [META FEED] Retrieved products from database: 223
+[2025-04-01 18:03:26 UTC] [META FEED] Feed generation complete: {"simple_products":8,"variants":1507,"total_items":1515}
+[2025-04-01 18:04:07 UTC] [META FEED] Loaded SQL file: 5755 bytes
+[2025-04-01 18:04:07 UTC] [META FEED] Executing query: -- Get all products with their variations, categories, images, and meta data
+WITH product_meta AS (
+...
+[2025-04-01 18:04:07 UTC] [META FEED] Query results: {"count":223,"type":"array"}
+[2025-04-01 18:04:07 UTC] [META FEED] Retrieved products from database: 223
+[2025-04-01 18:04:07 UTC] [META FEED] Feed generation complete: {"simple_products":8,"variants":1507,"total_items":1515}
+[2025-04-01 18:31:55 UTC] [META FEED] Loaded SQL file: 7176 bytes
+[2025-04-01 18:31:55 UTC] [META FEED] Executing query: -- Get all products with their variations, categories, images, and meta data
+WITH product_meta AS (
+...
+[2025-04-01 18:31:55 UTC] [META FEED] Query results: {"count":223,"type":"array"}
+[2025-04-01 18:31:55 UTC] [META FEED] Retrieved products from database: 223
+[2025-04-01 18:31:55 UTC] [META FEED] Feed generation complete: {"simple_products":7,"variants":1462,"total_items":1469}
+[2025-04-01 18:32:48 UTC] [META FEED] Loaded SQL file: 7176 bytes
+[2025-04-01 18:32:48 UTC] [META FEED] Executing query: -- Get all products with their variations, categories, images, and meta data
+WITH product_meta AS (
+...
+[2025-04-01 18:32:49 UTC] [META FEED] Query results: {"count":223,"type":"array"}
+[2025-04-01 18:32:49 UTC] [META FEED] Retrieved products from database: 223
+[2025-04-01 18:32:49 UTC] [META FEED] Feed generation complete: {"simple_products":7,"variants":1462,"total_items":1469}
+[2025-04-01 18:34:41 UTC] [META FEED] Loaded SQL file: 7176 bytes
+[2025-04-01 18:34:41 UTC] [META FEED] Executing query: -- Get all products with their variations, categories, images, and meta data
+WITH product_meta AS (
+...
+[2025-04-01 18:34:41 UTC] [META FEED] Query results: {"count":223,"type":"array"}
+[2025-04-01 18:34:41 UTC] [META FEED] Retrieved products from database: 223
+[2025-04-01 18:34:41 UTC] [META FEED] Feed generation complete: {"simple_products":7,"variants":1462,"total_items":1469}
+[2025-04-01 18:38:00 UTC] [META FEED] Loaded SQL file: 7176 bytes
+[2025-04-01 18:38:00 UTC] [META FEED] Executing query: -- Get all products with their variations, categories, images, and meta data
+WITH product_meta AS (
+...
+[2025-04-01 18:38:00 UTC] [META FEED] Query results: {"count":222,"type":"array"}
+[2025-04-01 18:38:00 UTC] [META FEED] Retrieved products from database: 222
+[2025-04-01 18:38:01 UTC] [META FEED] Feed generation complete: {"simple_products":7,"variants":1453,"total_items":1460}
+[2025-04-01 18:59:37 UTC] [META FEED] Loaded SQL file: 7176 bytes
+[2025-04-01 18:59:37 UTC] [META FEED] Executing query: -- Get all products with their variations, categories, images, and meta data
+WITH product_meta AS (
+...
+[2025-04-01 18:59:37 UTC] [META FEED] Query results: {"count":222,"type":"array"}
+[2025-04-01 18:59:37 UTC] [META FEED] Retrieved products from database: 222
+[2025-04-01 18:59:37 UTC] [META FEED] Feed generation complete: {"simple_products":7,"variants":1453,"total_items":1460}
+[2025-04-01 19:03:23 UTC] [META FEED] Loaded SQL file: 7176 bytes
+[2025-04-01 19:03:23 UTC] [META FEED] Executing query: -- Get all products with their variations, categories, images, and meta data
+WITH product_meta AS (
+...
+[2025-04-01 19:03:23 UTC] [META FEED] Query results: {"count":222,"type":"array"}
+[2025-04-01 19:03:23 UTC] [META FEED] Retrieved products from database: 222
+[2025-04-01 19:03:23 UTC] [META FEED] Feed generation complete: {"simple_products":7,"variants":1453,"total_items":1460}
+[2025-04-01 19:05:02 UTC] [META FEED] Loaded SQL file: 7176 bytes
+[2025-04-01 19:05:02 UTC] [META FEED] Executing query: -- Get all products with their variations, categories, images, and meta data
+WITH product_meta AS (
+...
+[2025-04-01 19:05:02 UTC] [META FEED] Query results: {"count":222,"type":"array"}
+[2025-04-01 19:05:02 UTC] [META FEED] Retrieved products from database: 222
+[2025-04-01 19:05:02 UTC] [META FEED] Feed generation complete: {"simple_products":7,"variants":1453,"total_items":1460}
+[2025-04-01 19:19:55 UTC] [META FEED] Loaded SQL file: 7176 bytes
+[2025-04-01 19:19:55 UTC] [META FEED] Executing query: -- Get all products with their variations, categories, images, and meta data
+WITH product_meta AS (
+...
+[2025-04-01 19:19:55 UTC] [META FEED] Query results: {"count":222,"type":"array"}
+[2025-04-01 19:19:55 UTC] [META FEED] Retrieved products from database: 222
+[2025-04-01 19:19:55 UTC] [META FEED] Feed generation complete: {"simple_products":7,"variants":1453,"total_items":1460}
+[2025-04-01 20:19:38 UTC] [META FEED] Loaded SQL file: 7176 bytes
+[2025-04-01 20:19:38 UTC] [META FEED] Executing query: -- Get all products with their variations, categories, images, and meta data
+WITH product_meta AS (
+...
+[2025-04-01 20:19:39 UTC] [META FEED] Query results: {"count":222,"type":"array"}
+[2025-04-01 20:19:39 UTC] [META FEED] Retrieved products from database: 222
+[2025-04-01 20:19:39 UTC] [META FEED] Feed generation complete: {"simple_products":7,"variants":1453,"total_items":1460}

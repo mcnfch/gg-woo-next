@@ -1,0 +1,8 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_short_description": "Futuristic cyberpunk rave costume ideal for EDM festivals, techno parties, and sci-fi themed events. Shine with LED lights and modern design for an unforgettable rave experience.",
+  "seo_optimized_long_description": "<p>Experience the ultimate futuristic vibe with this cyberpunk rave costume, perfect for EDM festivals and techno parties. Featuring sleek, sci-fi-inspired design, it lights up your presence.</p>"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_short_description': 'Futuristic cyberpunk rave costume ideal for EDM festivals, techno parties, and sci-fi themed events. Shine with LED lights and modern design for an unforgettable rave experience.', 'seo_optimized_long_description': '<p>Experience the ultimate futuristic vibe with this cyberpunk rave costume, perfect for EDM festivals and techno parties. Featuring sleek, sci-fi-inspired design, it lights up your presence.</p>'}

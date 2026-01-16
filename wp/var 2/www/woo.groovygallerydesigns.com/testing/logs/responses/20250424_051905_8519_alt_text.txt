@@ -1,0 +1,5 @@
+===== RAW RESPONSE =====
+{ "seo_optimized_Alt_tag": "Electrifying LED body suit with neon glow-in-the-dark patterns for rave festivals and electronic dance parties." }
+
+===== PARSED RESULT =====
+{'seo_optimized_Alt_tag': 'Electrifying LED body suit with neon glow-in-the-dark patterns for rave festivals and electronic dance parties.'}

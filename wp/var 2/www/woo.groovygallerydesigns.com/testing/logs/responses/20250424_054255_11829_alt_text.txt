@@ -1,0 +1,5 @@
+===== RAW RESPONSE =====
+{"seo_optimized_Alt_tag": "VIVIBEE red mirror festival sunglasses with UV protection, trendy rave eyewear for outdoor music festivals and parties"}
+
+===== PARSED RESULT =====
+{'seo_optimized_Alt_tag': 'VIVIBEE red mirror festival sunglasses with UV protection, trendy rave eyewear for outdoor music festivals and parties'}

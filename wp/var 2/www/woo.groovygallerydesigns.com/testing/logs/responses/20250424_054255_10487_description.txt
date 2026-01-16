@@ -1,0 +1,8 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_short_description": "Bright, colorful heart-shaped festival sunglasses with rhinestone dangles, perfect for rave parties, concerts, and music festivals to enhance your festival look and stand out.",
+  "seo_optimized_long_description": "<p>Stylish heart-shaped sunglasses in vibrant colors with rhinestone accents, ideal for rave parties, festivals, and concerts to add sparkle to your festival attire.</p>"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_short_description': 'Bright, colorful heart-shaped festival sunglasses with rhinestone dangles, perfect for rave parties, concerts, and music festivals to enhance your festival look and stand out.', 'seo_optimized_long_description': '<p>Stylish heart-shaped sunglasses in vibrant colors with rhinestone accents, ideal for rave parties, festivals, and concerts to add sparkle to your festival attire.</p>'}

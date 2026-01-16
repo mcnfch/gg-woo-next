@@ -1,0 +1,5 @@
+===== RAW RESPONSE =====
+{"seo_optimized_Alt_tag": "Futuristic black and white geometric jumpsuit for rave festivals, nightlife events, electronic dance parties, and clubwear, perfect for festival fashion."}
+
+===== PARSED RESULT =====
+{'seo_optimized_Alt_tag': 'Futuristic black and white geometric jumpsuit for rave festivals, nightlife events, electronic dance parties, and clubwear, perfect for festival fashion.'}

@@ -1,0 +1,8 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_short_description": "Futuristic black and white geometric jumpsuit perfect for festivals, raves, and neon parties. Stand out with bold patterns and vibrant energy at your next event.",
+  "seo_optimized_long_description": "<p>Experience the ultimate in festival fashion with this futuristic geometric black and white jumpsuit, designed for neon party enthusiasts and rave lovers.</p>"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_short_description': 'Futuristic black and white geometric jumpsuit perfect for festivals, raves, and neon parties. Stand out with bold patterns and vibrant energy at your next event.', 'seo_optimized_long_description': '<p>Experience the ultimate in festival fashion with this futuristic geometric black and white jumpsuit, designed for neon party enthusiasts and rave lovers.</p>'}

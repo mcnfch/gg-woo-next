@@ -1,0 +1,1201 @@
+2025-12-06T17:07:40+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => 63c06ec732ef12028fe3db22500b785f
+            [Date] => Dec 6, 2025 @ 17:07
+            [URL] => https://dashboard.jetprintapp.com/wooapi/webhook/886/order/created
+            [Duration] => 0.44609
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/10.3.6 Hookshot (WordPress/6.9)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ggbe.groovygallerydesigns.com/
+                            [X-WC-Webhook-Topic] => order.created
+                            [X-WC-Webhook-Resource] => order
+                            [X-WC-Webhook-Event] => created
+                            [X-WC-Webhook-Signature] => 81XcXHDXgQuXhcjN4ryB0F8a97l+hZG2085TRn8xAjM=
+                            [X-WC-Webhook-ID] => 37
+                            [X-WC-Webhook-Delivery-ID] => 63c06ec732ef12028fe3db22500b785f
+                        )
+
+                )
+
+            [Body] => {\"code\":\"woocommerce_rest_invalid_shop_order_id\",\"message\":\"Invalid ID.\",\"data\":{\"status\":404}}
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [date] => Sat, 06 Dec 2025 17:07:40 GMT
+                                    [content-type] => application/json;charset=UTF-8
+                                    [server] => cloudflare
+                                    [nel] => {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+                                    [report-to] => {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=3UzX9Hzpfy1a5GlR1x%2FXbl9OPpdcERB4QyR8tSRLwZBkmHyKRRzzMw0KmdAhS60XQwZ3wnD5lRlFedKAQJID8LIvwoNIxbQLCKMGiqITjVqaYOGfgIbBXLA%3D"}]}
+                                    [vary] => Array
+                                        (
+                                            [0] => Origin
+                                            [1] => Access-Control-Request-Method
+                                            [2] => Access-Control-Request-Headers
+                                        )
+
+                                    [set-cookie] => SESSION=YjE0ZmE2ODgtM2ZiNS00N2QwLWEwZDktMTg4OTI4NDQwZTAw; Path=/; HttpOnly; SameSite=Lax
+                                    [cf-cache-status] => DYNAMIC
+                                    [content-encoding] => zstd
+                                    [cf-ray] => 9a9d617f993d9aff-ATL
+                                    [alt-svc] => h3=":443"; ma=86400
+                                )
+
+                        )
+
+                    [Body] => {"code":200,"msg":"success","requestId":"1997352250574602242"}
+                )
+
+        )
+
+)
+2025-12-06T17:07:41+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => 78ceb4668c6ef6a6e9128eaa998d8005
+            [Date] => Dec 6, 2025 @ 17:07
+            [URL] => https://www.yoycol.com/api/store/webhook/woocommerce/order?storeId=45959
+            [Duration] => 0.7925
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/10.3.6 Hookshot (WordPress/6.9)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ggbe.groovygallerydesigns.com/
+                            [X-WC-Webhook-Topic] => order.created
+                            [X-WC-Webhook-Resource] => order
+                            [X-WC-Webhook-Event] => created
+                            [X-WC-Webhook-Signature] => LQFbo2q6uJqESWrrXwQMcJ4DGamPjAMbJlB74yoAxzo=
+                            [X-WC-Webhook-ID] => 34
+                            [X-WC-Webhook-Delivery-ID] => 78ceb4668c6ef6a6e9128eaa998d8005
+                        )
+
+                )
+
+            [Body] => {\"id\":13164,\"parent_id\":0,\"status\":\"processing\",\"currency\":\"USD\",\"version\":\"10.3.6\",\"prices_include_tax\":false,\"date_created\":\"2025-12-06T17:07:18\",\"date_modified\":\"2025-12-06T17:07:25\",\"discount_total\":\"0.00\",\"discount_tax\":\"0.00\",\"shipping_total\":\"0.00\",\"shipping_tax\":\"0.00\",\"cart_tax\":\"0.00\",\"total\":\"46.09\",\"total_tax\":\"0.00\",\"customer_id\":0,\"order_key\":\"wc_order_3qNVga0M4GjDp\",\"billing\":{\"first_name\":\"Marisol\",\"last_name\":\"Moreno\",\"company\":\"\",\"address_1\":\"1500 N Indigo Dr\",\"address_2\":\"\",\"city\":\"Tucson\",\"state\":\"AZ\",\"postcode\":\"85745\",\"country\":\"US\",\"email\":\"marikatmo@gmail.com\",\"phone\":\"\"},\"shipping\":{\"first_name\":\"Marisol\",\"last_name\":\"Moreno\",\"company\":\"\",\"address_1\":\"1500 N Indigo Dr\",\"address_2\":\"\",\"city\":\"Tucson\",\"state\":\"AZ\",\"postcode\":\"85745\",\"country\":\"US\",\"phone\":\"\"},\"payment_method\":\"stripe\",\"payment_method_title\":\"Credit Card (Stripe)\",\"transaction_id\":\"\",\"customer_ip_address\":\"\",\"customer_user_agent\":\"\",\"created_via\":\"rest-api\",\"customer_note\":\"\",\"date_completed\":null,\"date_paid\":\"2025-12-06T17:07:19\",\"cart_hash\":\"\",\"number\":\"13164\",\"meta_data\":[{\"id\":2288,\"key\":\"cart_session_id\",\"value\":\"0016f98a-13e6-4f02-bf94-6845aab647d4\"},{\"id\":2286,\"key\":\"stripe_payment_intent_id\",\"value\":\"pi_3SbOwuKjv4zJvSsv1vjhMRhg\"},{\"id\":2287,\"key\":\"stripe_session_id\",\"value\":\"cs_live_b12Nhze6XDNF24Bt7KdgB4q8YpMBamsGlbPyjWPAkiCmvfMv0dN9PZxPzz\"}],\"line_items\":[{\"id\":534,\"name\":\"Colorful Strawberry-Shaped Sunglasses for Festivals and Raves - Deep Purple\",\"product_id\":10626,\"variation_id\":10631,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"10.55\",\"subtotal_tax\":\"0.00\",\"total\":\"10.55\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5326,\"key\":\"pa_lenses-color\",\"value\":\"deep-purple\",\"display_key\":\"lenses color\",\"display_value\":\"Deep Purple\"},{\"id\":5327,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5328,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5391,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256808358260295-deep-purple\",\"global_unique_id\":\"\",\"price\":10.55,\"image\":{\"id\":10724,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-Sf90afedadb184c89b375bda5acd92326x.webp\"},\"parent_name\":\"Colorful Strawberry-Shaped Sunglasses for Festivals and Raves\"},{\"id\":535,\"name\":\"420 Leaf-Shaped Festival Sunglasses - Blue\",\"product_id\":11924,\"variation_id\":11931,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"10.27\",\"subtotal_tax\":\"0.00\",\"total\":\"10.27\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5338,\"key\":\"pa_lenses-color\",\"value\":\"blue\",\"display_key\":\"lenses color\",\"display_value\":\"Blue\"},{\"id\":5339,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5340,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5392,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256804639162423-blue\",\"global_unique_id\":\"\",\"price\":10.27,\"image\":{\"id\":11958,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S6ab0a6aabea74ab3b023e5d897ab05778.webp\"},\"parent_name\":\"420 Leaf-Shaped Festival Sunglasses\"},{\"id\":536,\"name\":\"Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events - Dark Blue\",\"product_id\":10596,\"variation_id\":10615,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"5.73\",\"subtotal_tax\":\"0.00\",\"total\":\"5.73\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5350,\"key\":\"pa_lenses-color\",\"value\":\"dark-blue\",\"display_key\":\"lenses color\",\"display_value\":\"Dark Blue\"},{\"id\":5351,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5352,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5393,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256808071924257-dark-blue\",\"global_unique_id\":\"\",\"price\":5.73,\"image\":{\"id\":10705,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S9a0619e1ca5f435fb925822802d6ae74Z.webp\"},\"parent_name\":\"Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events\"},{\"id\":537,\"name\":\"Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events - Dark Purple\",\"product_id\":10596,\"variation_id\":10613,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"5.86\",\"subtotal_tax\":\"0.00\",\"total\":\"5.86\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5362,\"key\":\"pa_lenses-color\",\"value\":\"dark-purple\",\"display_key\":\"lenses color\",\"display_value\":\"Dark Purple\"},{\"id\":5363,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5364,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5394,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256808071924257-dark-purple\",\"global_unique_id\":\"\",\"price\":5.86,\"image\":{\"id\":10704,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S6621d953e7144e3cbe0652fbdae3a1b3O.webp\"},\"parent_name\":\"Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events\"},{\"id\":538,\"name\":\"Colorful Heart-Shaped Festival Sunglasses with Rhinestone Dangles for Rave Parties\",\"product_id\":10487,\"variation_id\":10495,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"5.16\",\"subtotal_tax\":\"0.00\",\"total\":\"5.16\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5374,\"key\":\"pa_lenses-color\",\"value\":\"green\",\"display_key\":\"lenses color\",\"display_value\":\"Green\"},{\"id\":5375,\"key\":\"pa_frame-color\",\"value\":\"without-case\",\"display_key\":\"frame color\",\"display_value\":\"without case\"},{\"id\":5376,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5377,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5395,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256808072094685-green-without-case\",\"global_unique_id\":\"\",\"price\":5.16,\"image\":{\"id\":10520,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S25d4288d535e4a0b940eaed2f89365d4W.webp\"},\"parent_name\":\"Colorful Heart-Shaped Festival Sunglasses with Rhinestone Dangles for Rave Parties\"},{\"id\":539,\"name\":\"Vibrant Star-Shaped Festival Sunglasses for Rave and Music Festivals\",\"product_id\":8251,\"variation_id\":8258,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"8.52\",\"subtotal_tax\":\"0.00\",\"total\":\"8.52\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5387,\"key\":\"pa_lenses-color\",\"value\":\"blue\",\"display_key\":\"lenses color\",\"display_value\":\"Blue\"},{\"id\":5388,\"key\":\"pa_frame-color\",\"value\":\"other\",\"display_key\":\"frame color\",\"display_value\":\"other\"},{\"id\":5389,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5390,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5396,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256803484237178-blue-other\",\"global_unique_id\":\"\",\"price\":8.52,\"image\":{\"id\":8289,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2024\\/12\\/kf-H157d8a91963346d9bce2f843a7f25484h.webp\"},\"parent_name\":\"Vibrant Star-Shaped Festival Sunglasses for Rave and Music Festivals\"}],\"tax_lines\":[],\"shipping_lines\":[],\"fee_lines\":[],\"coupon_lines\":[],\"refunds\":[],\"payment_url\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/order-pay\\/13164\\/?pay_for_order=true&key=wc_order_3qNVga0M4GjDp\",\"is_editable\":false,\"needs_payment\":false,\"needs_processing\":true,\"date_created_gmt\":\"2025-12-06T17:07:18\",\"date_modified_gmt\":\"2025-12-06T17:07:25\",\"date_completed_gmt\":null,\"date_paid_gmt\":\"2025-12-06T17:07:19\",\"currency_symbol\":\"$\",\"_links\":{\"self\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\\/13164\",\"targetHints\":{\"allow\":[\"GET\",\"POST\",\"PUT\",\"PATCH\",\"DELETE\"]}}],\"collection\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\"}],\"email_templates\":[{\"embeddable\":true,\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\\/13164\\/actions\\/email_templates\"}]}}
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [date] => Sat, 06 Dec 2025 17:07:41 GMT
+                                    [content-length] => 0
+                                    [set-cookie] => acw_tc=1a16d6fe17650408614047439e6e8ca38146e7a813b9ee0229fe66abc99afd;path=/;HttpOnly;Max-Age=1800
+                                    [vary] => Array
+                                        (
+                                            [0] => Origin
+                                            [1] => Access-Control-Request-Method
+                                            [2] => Access-Control-Request-Headers
+                                        )
+
+                                    [x-request-id] => b769a2d5148a49ad80e7bf4d85fee897
+                                    [x-trace-id] => 65d82630595145e6bd19df0c51147bbe
+                                    [access-control-allow-origin] => *
+                                    [access-control-allow-headers] => User-Agent,Origin,Cache-Control,Content-type,Date,Server,withCredentials,AccessToken,username,offlineticket,Authorization
+                                    [access-control-allow-credentials] => true
+                                    [access-control-allow-methods] => GET, POST, PUT, DELETE, OPTIONS, HEAD
+                                )
+
+                        )
+
+                    [Body] => 
+                )
+
+        )
+
+)
+2025-12-06T17:07:41+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => 80e6c53fe21ae6cc0d3c119c016b14cd
+            [Date] => Dec 6, 2025 @ 17:07
+            [URL] => https://ff.spreadconnect.app/fulfillment/woo-commerce/webhook/order-created?pointOfSaleId=772803
+            [Duration] => 0.30244
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/10.3.6 Hookshot (WordPress/6.9)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ggbe.groovygallerydesigns.com/
+                            [X-WC-Webhook-Topic] => order.created
+                            [X-WC-Webhook-Resource] => order
+                            [X-WC-Webhook-Event] => created
+                            [X-WC-Webhook-Signature] => qxbK/l2pNrvdbAp1lPzoSGCcN9R91dxn2/H+9cuxtpc=
+                            [X-WC-Webhook-ID] => 25
+                            [X-WC-Webhook-Delivery-ID] => 80e6c53fe21ae6cc0d3c119c016b14cd
+                        )
+
+                )
+
+            [Body] => {\"id\":13164,\"parent_id\":0,\"status\":\"processing\",\"currency\":\"USD\",\"version\":\"10.3.6\",\"prices_include_tax\":false,\"date_created\":\"2025-12-06T17:07:18\",\"date_modified\":\"2025-12-06T17:07:25\",\"discount_total\":\"0.00\",\"discount_tax\":\"0.00\",\"shipping_total\":\"0.00\",\"shipping_tax\":\"0.00\",\"cart_tax\":\"0.00\",\"total\":\"46.09\",\"total_tax\":\"0.00\",\"customer_id\":0,\"order_key\":\"wc_order_3qNVga0M4GjDp\",\"billing\":{\"first_name\":\"Marisol\",\"last_name\":\"Moreno\",\"company\":\"\",\"address_1\":\"1500 N Indigo Dr\",\"address_2\":\"\",\"city\":\"Tucson\",\"state\":\"AZ\",\"postcode\":\"85745\",\"country\":\"US\",\"email\":\"marikatmo@gmail.com\",\"phone\":\"\"},\"shipping\":{\"first_name\":\"Marisol\",\"last_name\":\"Moreno\",\"company\":\"\",\"address_1\":\"1500 N Indigo Dr\",\"address_2\":\"\",\"city\":\"Tucson\",\"state\":\"AZ\",\"postcode\":\"85745\",\"country\":\"US\",\"phone\":\"\"},\"payment_method\":\"stripe\",\"payment_method_title\":\"Credit Card (Stripe)\",\"transaction_id\":\"\",\"customer_ip_address\":\"\",\"customer_user_agent\":\"\",\"created_via\":\"rest-api\",\"customer_note\":\"\",\"date_completed\":null,\"date_paid\":\"2025-12-06T17:07:19\",\"cart_hash\":\"\",\"number\":\"13164\",\"meta_data\":[{\"id\":2288,\"key\":\"cart_session_id\",\"value\":\"0016f98a-13e6-4f02-bf94-6845aab647d4\"},{\"id\":2286,\"key\":\"stripe_payment_intent_id\",\"value\":\"pi_3SbOwuKjv4zJvSsv1vjhMRhg\"},{\"id\":2287,\"key\":\"stripe_session_id\",\"value\":\"cs_live_b12Nhze6XDNF24Bt7KdgB4q8YpMBamsGlbPyjWPAkiCmvfMv0dN9PZxPzz\"}],\"line_items\":[{\"id\":534,\"name\":\"Colorful Strawberry-Shaped Sunglasses for Festivals and Raves - Deep Purple\",\"product_id\":10626,\"variation_id\":10631,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"10.55\",\"subtotal_tax\":\"0.00\",\"total\":\"10.55\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5326,\"key\":\"pa_lenses-color\",\"value\":\"deep-purple\",\"display_key\":\"lenses color\",\"display_value\":\"Deep Purple\"},{\"id\":5327,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5328,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5391,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256808358260295-deep-purple\",\"global_unique_id\":\"\",\"price\":10.55,\"image\":{\"id\":10724,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-Sf90afedadb184c89b375bda5acd92326x.webp\"},\"parent_name\":\"Colorful Strawberry-Shaped Sunglasses for Festivals and Raves\"},{\"id\":535,\"name\":\"420 Leaf-Shaped Festival Sunglasses - Blue\",\"product_id\":11924,\"variation_id\":11931,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"10.27\",\"subtotal_tax\":\"0.00\",\"total\":\"10.27\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5338,\"key\":\"pa_lenses-color\",\"value\":\"blue\",\"display_key\":\"lenses color\",\"display_value\":\"Blue\"},{\"id\":5339,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5340,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5392,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256804639162423-blue\",\"global_unique_id\":\"\",\"price\":10.27,\"image\":{\"id\":11958,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S6ab0a6aabea74ab3b023e5d897ab05778.webp\"},\"parent_name\":\"420 Leaf-Shaped Festival Sunglasses\"},{\"id\":536,\"name\":\"Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events - Dark Blue\",\"product_id\":10596,\"variation_id\":10615,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"5.73\",\"subtotal_tax\":\"0.00\",\"total\":\"5.73\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5350,\"key\":\"pa_lenses-color\",\"value\":\"dark-blue\",\"display_key\":\"lenses color\",\"display_value\":\"Dark Blue\"},{\"id\":5351,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5352,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5393,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256808071924257-dark-blue\",\"global_unique_id\":\"\",\"price\":5.73,\"image\":{\"id\":10705,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S9a0619e1ca5f435fb925822802d6ae74Z.webp\"},\"parent_name\":\"Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events\"},{\"id\":537,\"name\":\"Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events - Dark Purple\",\"product_id\":10596,\"variation_id\":10613,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"5.86\",\"subtotal_tax\":\"0.00\",\"total\":\"5.86\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5362,\"key\":\"pa_lenses-color\",\"value\":\"dark-purple\",\"display_key\":\"lenses color\",\"display_value\":\"Dark Purple\"},{\"id\":5363,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5364,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5394,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256808071924257-dark-purple\",\"global_unique_id\":\"\",\"price\":5.86,\"image\":{\"id\":10704,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S6621d953e7144e3cbe0652fbdae3a1b3O.webp\"},\"parent_name\":\"Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events\"},{\"id\":538,\"name\":\"Colorful Heart-Shaped Festival Sunglasses with Rhinestone Dangles for Rave Parties\",\"product_id\":10487,\"variation_id\":10495,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"5.16\",\"subtotal_tax\":\"0.00\",\"total\":\"5.16\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5374,\"key\":\"pa_lenses-color\",\"value\":\"green\",\"display_key\":\"lenses color\",\"display_value\":\"Green\"},{\"id\":5375,\"key\":\"pa_frame-color\",\"value\":\"without-case\",\"display_key\":\"frame color\",\"display_value\":\"without case\"},{\"id\":5376,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5377,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5395,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256808072094685-green-without-case\",\"global_unique_id\":\"\",\"price\":5.16,\"image\":{\"id\":10520,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S25d4288d535e4a0b940eaed2f89365d4W.webp\"},\"parent_name\":\"Colorful Heart-Shaped Festival Sunglasses with Rhinestone Dangles for Rave Parties\"},{\"id\":539,\"name\":\"Vibrant Star-Shaped Festival Sunglasses for Rave and Music Festivals\",\"product_id\":8251,\"variation_id\":8258,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"8.52\",\"subtotal_tax\":\"0.00\",\"total\":\"8.52\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5387,\"key\":\"pa_lenses-color\",\"value\":\"blue\",\"display_key\":\"lenses color\",\"display_value\":\"Blue\"},{\"id\":5388,\"key\":\"pa_frame-color\",\"value\":\"other\",\"display_key\":\"frame color\",\"display_value\":\"other\"},{\"id\":5389,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5390,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5396,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256803484237178-blue-other\",\"global_unique_id\":\"\",\"price\":8.52,\"image\":{\"id\":8289,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2024\\/12\\/kf-H157d8a91963346d9bce2f843a7f25484h.webp\"},\"parent_name\":\"Vibrant Star-Shaped Festival Sunglasses for Rave and Music Festivals\"}],\"tax_lines\":[],\"shipping_lines\":[],\"fee_lines\":[],\"coupon_lines\":[],\"refunds\":[],\"payment_url\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/order-pay\\/13164\\/?pay_for_order=true&key=wc_order_3qNVga0M4GjDp\",\"is_editable\":false,\"needs_payment\":false,\"needs_processing\":true,\"date_created_gmt\":\"2025-12-06T17:07:18\",\"date_modified_gmt\":\"2025-12-06T17:07:25\",\"date_completed_gmt\":null,\"date_paid_gmt\":\"2025-12-06T17:07:19\",\"currency_symbol\":\"$\",\"_links\":{\"self\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\\/13164\",\"targetHints\":{\"allow\":[\"GET\",\"POST\",\"PUT\",\"PATCH\",\"DELETE\"]}}],\"collection\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\"}],\"email_templates\":[{\"embeddable\":true,\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\\/13164\\/actions\\/email_templates\"}]}}
+            [Response] => Array
+                (
+                    [Code] => 202
+                    [Message] => Accepted
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [content-length] => 0
+                                    [accept-ranges] => bytes
+                                    [x-frame-options] => DENY
+                                    [pragma] => no-cache
+                                    [x-content-type-options] => nosniff
+                                    [server] => haproxy
+                                    [expires] => 0
+                                    [cache-control] => no-cache, no-store, max-age=0, must-revalidate
+                                    [strict-transport-security] => max-age=31536000 ; includeSubDomains
+                                    [x-xss-protection] => 1; mode=block
+                                    [via] => 1.1 varnish, 1.1 varnish, 1.1 varnish
+                                    [date] => Sat, 06 Dec 2025 17:07:41 GMT
+                                    [x-served-by] => cache-dfw-kdal2120029-DFW, cache-dfw-kdal2120029-DFW, cache-pdk-kfty8610036-PDK
+                                    [x-cache] => MISS, MISS, MISS
+                                    [x-cache-hits] => 0, 0, 0
+                                    [x-timer] => S1765040862.732417,VS0,VE122
+                                    [vary] => Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+                                    [x-trace-id] => 49a7675b4e304f8e534eee4922ab84cd
+                                )
+
+                        )
+
+                    [Body] => 
+                )
+
+        )
+
+)
+2025-12-06T17:07:42+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => 3fbfcb510d6825a9b32c6506bc9128a8
+            [Date] => Dec 6, 2025 @ 17:07
+            [URL] => https://dashboard.jetprintapp.com/wooapi/webhook/886/order/updated
+            [Duration] => 0.33619
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/10.3.6 Hookshot (WordPress/6.9)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ggbe.groovygallerydesigns.com/
+                            [X-WC-Webhook-Topic] => order.updated
+                            [X-WC-Webhook-Resource] => order
+                            [X-WC-Webhook-Event] => updated
+                            [X-WC-Webhook-Signature] => 81XcXHDXgQuXhcjN4ryB0F8a97l+hZG2085TRn8xAjM=
+                            [X-WC-Webhook-ID] => 38
+                            [X-WC-Webhook-Delivery-ID] => 3fbfcb510d6825a9b32c6506bc9128a8
+                        )
+
+                )
+
+            [Body] => {\"code\":\"woocommerce_rest_invalid_shop_order_id\",\"message\":\"Invalid ID.\",\"data\":{\"status\":404}}
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [date] => Sat, 06 Dec 2025 17:07:42 GMT
+                                    [content-type] => application/json;charset=UTF-8
+                                    [server] => cloudflare
+                                    [report-to] => {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Q2NvHldjNGMySbPZ3%2BDAV0BDnB7QXiPFYhPSTgIYyv0Pbilh1gd07TY7jx3rSDFE4Qa9Osva0ktlIvTSU0kmSWRurDjn9rXh8ymhk9s9IBC92mqD4hl1kAg%3D"}]}
+                                    [nel] => {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+                                    [vary] => Array
+                                        (
+                                            [0] => Origin
+                                            [1] => Access-Control-Request-Method
+                                            [2] => Access-Control-Request-Headers
+                                        )
+
+                                    [set-cookie] => SESSION=YjkyYjRiYTItNWNiNy00NDdiLWE0YzAtM2U3NTcxZGZmZjI3; Path=/; HttpOnly; SameSite=Lax
+                                    [cf-cache-status] => DYNAMIC
+                                    [content-encoding] => zstd
+                                    [cf-ray] => 9a9d618b7be0b5ff-ATL
+                                    [alt-svc] => h3=":443"; ma=86400
+                                )
+
+                        )
+
+                    [Body] => {"code":200,"msg":"success","requestId":"1997352258569560066"}
+                )
+
+        )
+
+)
+2025-12-06T17:07:43+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => c5fdabc4145e2ea3238c1c018402bd62
+            [Date] => Dec 6, 2025 @ 17:07
+            [URL] => https://www.yoycol.com/api/store/webhook/woocommerce/order?storeId=45959
+            [Duration] => 0.93396
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/10.3.6 Hookshot (WordPress/6.9)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ggbe.groovygallerydesigns.com/
+                            [X-WC-Webhook-Topic] => order.updated
+                            [X-WC-Webhook-Resource] => order
+                            [X-WC-Webhook-Event] => updated
+                            [X-WC-Webhook-Signature] => LQFbo2q6uJqESWrrXwQMcJ4DGamPjAMbJlB74yoAxzo=
+                            [X-WC-Webhook-ID] => 35
+                            [X-WC-Webhook-Delivery-ID] => c5fdabc4145e2ea3238c1c018402bd62
+                        )
+
+                )
+
+            [Body] => {\"id\":13164,\"parent_id\":0,\"status\":\"processing\",\"currency\":\"USD\",\"version\":\"10.3.6\",\"prices_include_tax\":false,\"date_created\":\"2025-12-06T17:07:18\",\"date_modified\":\"2025-12-06T17:07:25\",\"discount_total\":\"0.00\",\"discount_tax\":\"0.00\",\"shipping_total\":\"0.00\",\"shipping_tax\":\"0.00\",\"cart_tax\":\"0.00\",\"total\":\"46.09\",\"total_tax\":\"0.00\",\"customer_id\":0,\"order_key\":\"wc_order_3qNVga0M4GjDp\",\"billing\":{\"first_name\":\"Marisol\",\"last_name\":\"Moreno\",\"company\":\"\",\"address_1\":\"1500 N Indigo Dr\",\"address_2\":\"\",\"city\":\"Tucson\",\"state\":\"AZ\",\"postcode\":\"85745\",\"country\":\"US\",\"email\":\"marikatmo@gmail.com\",\"phone\":\"\"},\"shipping\":{\"first_name\":\"Marisol\",\"last_name\":\"Moreno\",\"company\":\"\",\"address_1\":\"1500 N Indigo Dr\",\"address_2\":\"\",\"city\":\"Tucson\",\"state\":\"AZ\",\"postcode\":\"85745\",\"country\":\"US\",\"phone\":\"\"},\"payment_method\":\"stripe\",\"payment_method_title\":\"Credit Card (Stripe)\",\"transaction_id\":\"\",\"customer_ip_address\":\"\",\"customer_user_agent\":\"\",\"created_via\":\"rest-api\",\"customer_note\":\"\",\"date_completed\":null,\"date_paid\":\"2025-12-06T17:07:19\",\"cart_hash\":\"\",\"number\":\"13164\",\"meta_data\":[{\"id\":2288,\"key\":\"cart_session_id\",\"value\":\"0016f98a-13e6-4f02-bf94-6845aab647d4\"},{\"id\":2286,\"key\":\"stripe_payment_intent_id\",\"value\":\"pi_3SbOwuKjv4zJvSsv1vjhMRhg\"},{\"id\":2287,\"key\":\"stripe_session_id\",\"value\":\"cs_live_b12Nhze6XDNF24Bt7KdgB4q8YpMBamsGlbPyjWPAkiCmvfMv0dN9PZxPzz\"}],\"line_items\":[{\"id\":534,\"name\":\"Colorful Strawberry-Shaped Sunglasses for Festivals and Raves - Deep Purple\",\"product_id\":10626,\"variation_id\":10631,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"10.55\",\"subtotal_tax\":\"0.00\",\"total\":\"10.55\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5326,\"key\":\"pa_lenses-color\",\"value\":\"deep-purple\",\"display_key\":\"lenses color\",\"display_value\":\"Deep Purple\"},{\"id\":5327,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5328,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5391,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256808358260295-deep-purple\",\"global_unique_id\":\"\",\"price\":10.55,\"image\":{\"id\":10724,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-Sf90afedadb184c89b375bda5acd92326x.webp\"},\"parent_name\":\"Colorful Strawberry-Shaped Sunglasses for Festivals and Raves\"},{\"id\":535,\"name\":\"420 Leaf-Shaped Festival Sunglasses - Blue\",\"product_id\":11924,\"variation_id\":11931,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"10.27\",\"subtotal_tax\":\"0.00\",\"total\":\"10.27\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5338,\"key\":\"pa_lenses-color\",\"value\":\"blue\",\"display_key\":\"lenses color\",\"display_value\":\"Blue\"},{\"id\":5339,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5340,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5392,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256804639162423-blue\",\"global_unique_id\":\"\",\"price\":10.27,\"image\":{\"id\":11958,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S6ab0a6aabea74ab3b023e5d897ab05778.webp\"},\"parent_name\":\"420 Leaf-Shaped Festival Sunglasses\"},{\"id\":536,\"name\":\"Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events - Dark Blue\",\"product_id\":10596,\"variation_id\":10615,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"5.73\",\"subtotal_tax\":\"0.00\",\"total\":\"5.73\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5350,\"key\":\"pa_lenses-color\",\"value\":\"dark-blue\",\"display_key\":\"lenses color\",\"display_value\":\"Dark Blue\"},{\"id\":5351,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5352,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5393,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256808071924257-dark-blue\",\"global_unique_id\":\"\",\"price\":5.73,\"image\":{\"id\":10705,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S9a0619e1ca5f435fb925822802d6ae74Z.webp\"},\"parent_name\":\"Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events\"},{\"id\":537,\"name\":\"Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events - Dark Purple\",\"product_id\":10596,\"variation_id\":10613,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"5.86\",\"subtotal_tax\":\"0.00\",\"total\":\"5.86\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5362,\"key\":\"pa_lenses-color\",\"value\":\"dark-purple\",\"display_key\":\"lenses color\",\"display_value\":\"Dark Purple\"},{\"id\":5363,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5364,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5394,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256808071924257-dark-purple\",\"global_unique_id\":\"\",\"price\":5.86,\"image\":{\"id\":10704,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S6621d953e7144e3cbe0652fbdae3a1b3O.webp\"},\"parent_name\":\"Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events\"},{\"id\":538,\"name\":\"Colorful Heart-Shaped Festival Sunglasses with Rhinestone Dangles for Rave Parties\",\"product_id\":10487,\"variation_id\":10495,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"5.16\",\"subtotal_tax\":\"0.00\",\"total\":\"5.16\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5374,\"key\":\"pa_lenses-color\",\"value\":\"green\",\"display_key\":\"lenses color\",\"display_value\":\"Green\"},{\"id\":5375,\"key\":\"pa_frame-color\",\"value\":\"without-case\",\"display_key\":\"frame color\",\"display_value\":\"without case\"},{\"id\":5376,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5377,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5395,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256808072094685-green-without-case\",\"global_unique_id\":\"\",\"price\":5.16,\"image\":{\"id\":10520,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S25d4288d535e4a0b940eaed2f89365d4W.webp\"},\"parent_name\":\"Colorful Heart-Shaped Festival Sunglasses with Rhinestone Dangles for Rave Parties\"},{\"id\":539,\"name\":\"Vibrant Star-Shaped Festival Sunglasses for Rave and Music Festivals\",\"product_id\":8251,\"variation_id\":8258,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"8.52\",\"subtotal_tax\":\"0.00\",\"total\":\"8.52\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5387,\"key\":\"pa_lenses-color\",\"value\":\"blue\",\"display_key\":\"lenses color\",\"display_value\":\"Blue\"},{\"id\":5388,\"key\":\"pa_frame-color\",\"value\":\"other\",\"display_key\":\"frame color\",\"display_value\":\"other\"},{\"id\":5389,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5390,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5396,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256803484237178-blue-other\",\"global_unique_id\":\"\",\"price\":8.52,\"image\":{\"id\":8289,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2024\\/12\\/kf-H157d8a91963346d9bce2f843a7f25484h.webp\"},\"parent_name\":\"Vibrant Star-Shaped Festival Sunglasses for Rave and Music Festivals\"}],\"tax_lines\":[],\"shipping_lines\":[],\"fee_lines\":[],\"coupon_lines\":[],\"refunds\":[],\"payment_url\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/order-pay\\/13164\\/?pay_for_order=true&key=wc_order_3qNVga0M4GjDp\",\"is_editable\":false,\"needs_payment\":false,\"needs_processing\":true,\"date_created_gmt\":\"2025-12-06T17:07:18\",\"date_modified_gmt\":\"2025-12-06T17:07:25\",\"date_completed_gmt\":null,\"date_paid_gmt\":\"2025-12-06T17:07:19\",\"currency_symbol\":\"$\",\"_links\":{\"self\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\\/13164\",\"targetHints\":{\"allow\":[\"GET\",\"POST\",\"PUT\",\"PATCH\",\"DELETE\"]}}],\"collection\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\"}],\"email_templates\":[{\"embeddable\":true,\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\\/13164\\/actions\\/email_templates\"}]}}
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [date] => Sat, 06 Dec 2025 17:07:43 GMT
+                                    [content-length] => 0
+                                    [set-cookie] => acw_tc=1a16d6fe17650408630638576e6e8e4501072b4125d665f6b10ec5b21f3b35;path=/;HttpOnly;Max-Age=1800
+                                    [vary] => Array
+                                        (
+                                            [0] => Origin
+                                            [1] => Access-Control-Request-Method
+                                            [2] => Access-Control-Request-Headers
+                                        )
+
+                                    [x-request-id] => b74a1fe238b24b7d93400fdcdd93d0c2
+                                    [x-trace-id] => fe8b6471e1ce42d78d08aa39462deb75
+                                    [access-control-allow-origin] => *
+                                    [access-control-allow-headers] => User-Agent,Origin,Cache-Control,Content-type,Date,Server,withCredentials,AccessToken,username,offlineticket,Authorization
+                                    [access-control-allow-credentials] => true
+                                    [access-control-allow-methods] => GET, POST, PUT, DELETE, OPTIONS, HEAD
+                                )
+
+                        )
+
+                    [Body] => 
+                )
+
+        )
+
+)
+2025-12-06T17:07:43+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => 5e6b3f0222435d0d74f39e2f1c7e842d
+            [Date] => Dec 6, 2025 @ 17:07
+            [URL] => https://i.popcustoms.com/api/v1/stores/25636/webhooks/orders
+            [Duration] => 0.61423
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/10.3.6 Hookshot (WordPress/6.9)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ggbe.groovygallerydesigns.com/
+                            [X-WC-Webhook-Topic] => order.updated
+                            [X-WC-Webhook-Resource] => order
+                            [X-WC-Webhook-Event] => updated
+                            [X-WC-Webhook-Signature] => l+efJxw4f0oddTYv82RF5AdgdNuJkBDu28aPwQXbyTk=
+                            [X-WC-Webhook-ID] => 30
+                            [X-WC-Webhook-Delivery-ID] => 5e6b3f0222435d0d74f39e2f1c7e842d
+                        )
+
+                )
+
+            [Body] => {\"id\":13164,\"parent_id\":0,\"status\":\"processing\",\"currency\":\"USD\",\"version\":\"10.3.6\",\"prices_include_tax\":false,\"date_created\":\"2025-12-06T17:07:18\",\"date_modified\":\"2025-12-06T17:07:25\",\"discount_total\":\"0.00\",\"discount_tax\":\"0.00\",\"shipping_total\":\"0.00\",\"shipping_tax\":\"0.00\",\"cart_tax\":\"0.00\",\"total\":\"46.09\",\"total_tax\":\"0.00\",\"customer_id\":0,\"order_key\":\"wc_order_3qNVga0M4GjDp\",\"billing\":{\"first_name\":\"Marisol\",\"last_name\":\"Moreno\",\"company\":\"\",\"address_1\":\"1500 N Indigo Dr\",\"address_2\":\"\",\"city\":\"Tucson\",\"state\":\"AZ\",\"postcode\":\"85745\",\"country\":\"US\",\"email\":\"marikatmo@gmail.com\",\"phone\":\"\"},\"shipping\":{\"first_name\":\"Marisol\",\"last_name\":\"Moreno\",\"company\":\"\",\"address_1\":\"1500 N Indigo Dr\",\"address_2\":\"\",\"city\":\"Tucson\",\"state\":\"AZ\",\"postcode\":\"85745\",\"country\":\"US\",\"phone\":\"\"},\"payment_method\":\"stripe\",\"payment_method_title\":\"Credit Card (Stripe)\",\"transaction_id\":\"\",\"customer_ip_address\":\"\",\"customer_user_agent\":\"\",\"created_via\":\"rest-api\",\"customer_note\":\"\",\"date_completed\":null,\"date_paid\":\"2025-12-06T17:07:19\",\"cart_hash\":\"\",\"number\":\"13164\",\"meta_data\":[{\"id\":2288,\"key\":\"cart_session_id\",\"value\":\"0016f98a-13e6-4f02-bf94-6845aab647d4\"},{\"id\":2286,\"key\":\"stripe_payment_intent_id\",\"value\":\"pi_3SbOwuKjv4zJvSsv1vjhMRhg\"},{\"id\":2287,\"key\":\"stripe_session_id\",\"value\":\"cs_live_b12Nhze6XDNF24Bt7KdgB4q8YpMBamsGlbPyjWPAkiCmvfMv0dN9PZxPzz\"}],\"line_items\":[{\"id\":534,\"name\":\"Colorful Strawberry-Shaped Sunglasses for Festivals and Raves - Deep Purple\",\"product_id\":10626,\"variation_id\":10631,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"10.55\",\"subtotal_tax\":\"0.00\",\"total\":\"10.55\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5326,\"key\":\"pa_lenses-color\",\"value\":\"deep-purple\",\"display_key\":\"lenses color\",\"display_value\":\"Deep Purple\"},{\"id\":5327,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5328,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5391,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256808358260295-deep-purple\",\"global_unique_id\":\"\",\"price\":10.55,\"image\":{\"id\":10724,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-Sf90afedadb184c89b375bda5acd92326x.webp\"},\"parent_name\":\"Colorful Strawberry-Shaped Sunglasses for Festivals and Raves\"},{\"id\":535,\"name\":\"420 Leaf-Shaped Festival Sunglasses - Blue\",\"product_id\":11924,\"variation_id\":11931,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"10.27\",\"subtotal_tax\":\"0.00\",\"total\":\"10.27\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5338,\"key\":\"pa_lenses-color\",\"value\":\"blue\",\"display_key\":\"lenses color\",\"display_value\":\"Blue\"},{\"id\":5339,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5340,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5392,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256804639162423-blue\",\"global_unique_id\":\"\",\"price\":10.27,\"image\":{\"id\":11958,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S6ab0a6aabea74ab3b023e5d897ab05778.webp\"},\"parent_name\":\"420 Leaf-Shaped Festival Sunglasses\"},{\"id\":536,\"name\":\"Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events - Dark Blue\",\"product_id\":10596,\"variation_id\":10615,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"5.73\",\"subtotal_tax\":\"0.00\",\"total\":\"5.73\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5350,\"key\":\"pa_lenses-color\",\"value\":\"dark-blue\",\"display_key\":\"lenses color\",\"display_value\":\"Dark Blue\"},{\"id\":5351,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5352,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5393,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256808071924257-dark-blue\",\"global_unique_id\":\"\",\"price\":5.73,\"image\":{\"id\":10705,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S9a0619e1ca5f435fb925822802d6ae74Z.webp\"},\"parent_name\":\"Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events\"},{\"id\":537,\"name\":\"Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events - Dark Purple\",\"product_id\":10596,\"variation_id\":10613,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"5.86\",\"subtotal_tax\":\"0.00\",\"total\":\"5.86\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5362,\"key\":\"pa_lenses-color\",\"value\":\"dark-purple\",\"display_key\":\"lenses color\",\"display_value\":\"Dark Purple\"},{\"id\":5363,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5364,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5394,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256808071924257-dark-purple\",\"global_unique_id\":\"\",\"price\":5.86,\"image\":{\"id\":10704,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S6621d953e7144e3cbe0652fbdae3a1b3O.webp\"},\"parent_name\":\"Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events\"},{\"id\":538,\"name\":\"Colorful Heart-Shaped Festival Sunglasses with Rhinestone Dangles for Rave Parties\",\"product_id\":10487,\"variation_id\":10495,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"5.16\",\"subtotal_tax\":\"0.00\",\"total\":\"5.16\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5374,\"key\":\"pa_lenses-color\",\"value\":\"green\",\"display_key\":\"lenses color\",\"display_value\":\"Green\"},{\"id\":5375,\"key\":\"pa_frame-color\",\"value\":\"without-case\",\"display_key\":\"frame color\",\"display_value\":\"without case\"},{\"id\":5376,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5377,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5395,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256808072094685-green-without-case\",\"global_unique_id\":\"\",\"price\":5.16,\"image\":{\"id\":10520,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S25d4288d535e4a0b940eaed2f89365d4W.webp\"},\"parent_name\":\"Colorful Heart-Shaped Festival Sunglasses with Rhinestone Dangles for Rave Parties\"},{\"id\":539,\"name\":\"Vibrant Star-Shaped Festival Sunglasses for Rave and Music Festivals\",\"product_id\":8251,\"variation_id\":8258,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"8.52\",\"subtotal_tax\":\"0.00\",\"total\":\"8.52\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5387,\"key\":\"pa_lenses-color\",\"value\":\"blue\",\"display_key\":\"lenses color\",\"display_value\":\"Blue\"},{\"id\":5388,\"key\":\"pa_frame-color\",\"value\":\"other\",\"display_key\":\"frame color\",\"display_value\":\"other\"},{\"id\":5389,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5390,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5396,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256803484237178-blue-other\",\"global_unique_id\":\"\",\"price\":8.52,\"image\":{\"id\":8289,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2024\\/12\\/kf-H157d8a91963346d9bce2f843a7f25484h.webp\"},\"parent_name\":\"Vibrant Star-Shaped Festival Sunglasses for Rave and Music Festivals\"}],\"tax_lines\":[],\"shipping_lines\":[],\"fee_lines\":[],\"coupon_lines\":[],\"refunds\":[],\"payment_url\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/order-pay\\/13164\\/?pay_for_order=true&key=wc_order_3qNVga0M4GjDp\",\"is_editable\":false,\"needs_payment\":false,\"needs_processing\":true,\"date_created_gmt\":\"2025-12-06T17:07:18\",\"date_modified_gmt\":\"2025-12-06T17:07:25\",\"date_completed_gmt\":null,\"date_paid_gmt\":\"2025-12-06T17:07:19\",\"currency_symbol\":\"$\",\"_links\":{\"self\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\\/13164\",\"targetHints\":{\"allow\":[\"GET\",\"POST\",\"PUT\",\"PATCH\",\"DELETE\"]}}],\"collection\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\"}],\"email_templates\":[{\"embeddable\":true,\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\\/13164\\/actions\\/email_templates\"}]}}
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [server] => nginx
+                                    [content-type] => application/json
+                                    [vary] => Accept-Encoding
+                                    [cache-control] => no-cache, private
+                                    [date] => Sat, 06 Dec 2025 17:07:43 GMT
+                                    [x-execution-time] => 89ms
+                                    [access-control-allow-origin] => *
+                                    [access-control-expose-headers] => *
+                                    [x-total-execution-time] => 100ms
+                                    [x-bootstrap-time] => 9ms
+                                    [x-telescope-uuid] => a0878f5e-c5d3-466a-9470-1822227d5124
+                                    [x-robots-tag] => noindex, nofollow, nosnippet, noarchive
+                                    [strict-transport-security] => max-age=31536000; includeSubdomains; preload
+                                    [x-content-type-options] => nosniff
+                                    [x-frame-options] => Deny
+                                    [content-encoding] => gzip
+                                )
+
+                        )
+
+                    [Body] => {"data":[]}
+                )
+
+        )
+
+)
+2025-12-06T17:07:44+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => d332de909cdef74ecc786fc1ee5eaef1
+            [Date] => Dec 6, 2025 @ 17:07
+            [URL] => https://ff.spreadconnect.app/fulfillment/woo-commerce/webhook/order-updated?pointOfSaleId=772803
+            [Duration] => 0.22304
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/10.3.6 Hookshot (WordPress/6.9)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ggbe.groovygallerydesigns.com/
+                            [X-WC-Webhook-Topic] => order.updated
+                            [X-WC-Webhook-Resource] => order
+                            [X-WC-Webhook-Event] => updated
+                            [X-WC-Webhook-Signature] => qxbK/l2pNrvdbAp1lPzoSGCcN9R91dxn2/H+9cuxtpc=
+                            [X-WC-Webhook-ID] => 26
+                            [X-WC-Webhook-Delivery-ID] => d332de909cdef74ecc786fc1ee5eaef1
+                        )
+
+                )
+
+            [Body] => {\"id\":13164,\"parent_id\":0,\"status\":\"processing\",\"currency\":\"USD\",\"version\":\"10.3.6\",\"prices_include_tax\":false,\"date_created\":\"2025-12-06T17:07:18\",\"date_modified\":\"2025-12-06T17:07:25\",\"discount_total\":\"0.00\",\"discount_tax\":\"0.00\",\"shipping_total\":\"0.00\",\"shipping_tax\":\"0.00\",\"cart_tax\":\"0.00\",\"total\":\"46.09\",\"total_tax\":\"0.00\",\"customer_id\":0,\"order_key\":\"wc_order_3qNVga0M4GjDp\",\"billing\":{\"first_name\":\"Marisol\",\"last_name\":\"Moreno\",\"company\":\"\",\"address_1\":\"1500 N Indigo Dr\",\"address_2\":\"\",\"city\":\"Tucson\",\"state\":\"AZ\",\"postcode\":\"85745\",\"country\":\"US\",\"email\":\"marikatmo@gmail.com\",\"phone\":\"\"},\"shipping\":{\"first_name\":\"Marisol\",\"last_name\":\"Moreno\",\"company\":\"\",\"address_1\":\"1500 N Indigo Dr\",\"address_2\":\"\",\"city\":\"Tucson\",\"state\":\"AZ\",\"postcode\":\"85745\",\"country\":\"US\",\"phone\":\"\"},\"payment_method\":\"stripe\",\"payment_method_title\":\"Credit Card (Stripe)\",\"transaction_id\":\"\",\"customer_ip_address\":\"\",\"customer_user_agent\":\"\",\"created_via\":\"rest-api\",\"customer_note\":\"\",\"date_completed\":null,\"date_paid\":\"2025-12-06T17:07:19\",\"cart_hash\":\"\",\"number\":\"13164\",\"meta_data\":[{\"id\":2288,\"key\":\"cart_session_id\",\"value\":\"0016f98a-13e6-4f02-bf94-6845aab647d4\"},{\"id\":2286,\"key\":\"stripe_payment_intent_id\",\"value\":\"pi_3SbOwuKjv4zJvSsv1vjhMRhg\"},{\"id\":2287,\"key\":\"stripe_session_id\",\"value\":\"cs_live_b12Nhze6XDNF24Bt7KdgB4q8YpMBamsGlbPyjWPAkiCmvfMv0dN9PZxPzz\"}],\"line_items\":[{\"id\":534,\"name\":\"Colorful Strawberry-Shaped Sunglasses for Festivals and Raves - Deep Purple\",\"product_id\":10626,\"variation_id\":10631,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"10.55\",\"subtotal_tax\":\"0.00\",\"total\":\"10.55\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5326,\"key\":\"pa_lenses-color\",\"value\":\"deep-purple\",\"display_key\":\"lenses color\",\"display_value\":\"Deep Purple\"},{\"id\":5327,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5328,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5391,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256808358260295-deep-purple\",\"global_unique_id\":\"\",\"price\":10.55,\"image\":{\"id\":10724,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-Sf90afedadb184c89b375bda5acd92326x.webp\"},\"parent_name\":\"Colorful Strawberry-Shaped Sunglasses for Festivals and Raves\"},{\"id\":535,\"name\":\"420 Leaf-Shaped Festival Sunglasses - Blue\",\"product_id\":11924,\"variation_id\":11931,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"10.27\",\"subtotal_tax\":\"0.00\",\"total\":\"10.27\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5338,\"key\":\"pa_lenses-color\",\"value\":\"blue\",\"display_key\":\"lenses color\",\"display_value\":\"Blue\"},{\"id\":5339,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5340,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5392,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256804639162423-blue\",\"global_unique_id\":\"\",\"price\":10.27,\"image\":{\"id\":11958,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S6ab0a6aabea74ab3b023e5d897ab05778.webp\"},\"parent_name\":\"420 Leaf-Shaped Festival Sunglasses\"},{\"id\":536,\"name\":\"Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events - Dark Blue\",\"product_id\":10596,\"variation_id\":10615,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"5.73\",\"subtotal_tax\":\"0.00\",\"total\":\"5.73\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5350,\"key\":\"pa_lenses-color\",\"value\":\"dark-blue\",\"display_key\":\"lenses color\",\"display_value\":\"Dark Blue\"},{\"id\":5351,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5352,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5393,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256808071924257-dark-blue\",\"global_unique_id\":\"\",\"price\":5.73,\"image\":{\"id\":10705,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S9a0619e1ca5f435fb925822802d6ae74Z.webp\"},\"parent_name\":\"Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events\"},{\"id\":537,\"name\":\"Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events - Dark Purple\",\"product_id\":10596,\"variation_id\":10613,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"5.86\",\"subtotal_tax\":\"0.00\",\"total\":\"5.86\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5362,\"key\":\"pa_lenses-color\",\"value\":\"dark-purple\",\"display_key\":\"lenses color\",\"display_value\":\"Dark Purple\"},{\"id\":5363,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5364,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5394,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256808071924257-dark-purple\",\"global_unique_id\":\"\",\"price\":5.86,\"image\":{\"id\":10704,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S6621d953e7144e3cbe0652fbdae3a1b3O.webp\"},\"parent_name\":\"Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events\"},{\"id\":538,\"name\":\"Colorful Heart-Shaped Festival Sunglasses with Rhinestone Dangles for Rave Parties\",\"product_id\":10487,\"variation_id\":10495,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"5.16\",\"subtotal_tax\":\"0.00\",\"total\":\"5.16\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5374,\"key\":\"pa_lenses-color\",\"value\":\"green\",\"display_key\":\"lenses color\",\"display_value\":\"Green\"},{\"id\":5375,\"key\":\"pa_frame-color\",\"value\":\"without-case\",\"display_key\":\"frame color\",\"display_value\":\"without case\"},{\"id\":5376,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5377,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5395,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256808072094685-green-without-case\",\"global_unique_id\":\"\",\"price\":5.16,\"image\":{\"id\":10520,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S25d4288d535e4a0b940eaed2f89365d4W.webp\"},\"parent_name\":\"Colorful Heart-Shaped Festival Sunglasses with Rhinestone Dangles for Rave Parties\"},{\"id\":539,\"name\":\"Vibrant Star-Shaped Festival Sunglasses for Rave and Music Festivals\",\"product_id\":8251,\"variation_id\":8258,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"8.52\",\"subtotal_tax\":\"0.00\",\"total\":\"8.52\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5387,\"key\":\"pa_lenses-color\",\"value\":\"blue\",\"display_key\":\"lenses color\",\"display_value\":\"Blue\"},{\"id\":5388,\"key\":\"pa_frame-color\",\"value\":\"other\",\"display_key\":\"frame color\",\"display_value\":\"other\"},{\"id\":5389,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5390,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5396,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256803484237178-blue-other\",\"global_unique_id\":\"\",\"price\":8.52,\"image\":{\"id\":8289,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2024\\/12\\/kf-H157d8a91963346d9bce2f843a7f25484h.webp\"},\"parent_name\":\"Vibrant Star-Shaped Festival Sunglasses for Rave and Music Festivals\"}],\"tax_lines\":[],\"shipping_lines\":[],\"fee_lines\":[],\"coupon_lines\":[],\"refunds\":[],\"payment_url\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/order-pay\\/13164\\/?pay_for_order=true&key=wc_order_3qNVga0M4GjDp\",\"is_editable\":false,\"needs_payment\":false,\"needs_processing\":true,\"date_created_gmt\":\"2025-12-06T17:07:18\",\"date_modified_gmt\":\"2025-12-06T17:07:25\",\"date_completed_gmt\":null,\"date_paid_gmt\":\"2025-12-06T17:07:19\",\"currency_symbol\":\"$\",\"_links\":{\"self\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\\/13164\",\"targetHints\":{\"allow\":[\"GET\",\"POST\",\"PUT\",\"PATCH\",\"DELETE\"]}}],\"collection\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\"}],\"email_templates\":[{\"embeddable\":true,\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\\/13164\\/actions\\/email_templates\"}]}}
+            [Response] => Array
+                (
+                    [Code] => 202
+                    [Message] => Accepted
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [content-length] => 0
+                                    [accept-ranges] => bytes
+                                    [x-frame-options] => DENY
+                                    [pragma] => no-cache
+                                    [x-content-type-options] => nosniff
+                                    [server] => haproxy
+                                    [expires] => 0
+                                    [cache-control] => no-cache, no-store, max-age=0, must-revalidate
+                                    [strict-transport-security] => max-age=31536000 ; includeSubDomains
+                                    [x-xss-protection] => 1; mode=block
+                                    [via] => 1.1 varnish, 1.1 varnish, 1.1 varnish
+                                    [date] => Sat, 06 Dec 2025 17:07:44 GMT
+                                    [x-served-by] => cache-dfw-kdal2120072-DFW, cache-dfw-kdal2120072-DFW, cache-pdk-kfty8610028-PDK
+                                    [x-cache] => MISS, MISS, MISS
+                                    [x-cache-hits] => 0, 0, 0
+                                    [x-timer] => S1765040864.007918,VS0,VE100
+                                    [vary] => Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+                                    [x-trace-id] => d61c8eebd2715cbb31e367feacd9bb5b
+                                )
+
+                        )
+
+                    [Body] => 
+                )
+
+        )
+
+)
+2025-12-06T17:07:44+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => 6bc98c3029cc8cda70fc7e2bd69752f1
+            [Date] => Dec 6, 2025 @ 17:07
+            [URL] => https://i.popcustoms.com/api/v1/stores/24780/webhooks/orders
+            [Duration] => 0.48707
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/10.3.6 Hookshot (WordPress/6.9)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ggbe.groovygallerydesigns.com/
+                            [X-WC-Webhook-Topic] => order.updated
+                            [X-WC-Webhook-Resource] => order
+                            [X-WC-Webhook-Event] => updated
+                            [X-WC-Webhook-Signature] => up1VbhXTj2qWclCtNAIsZth80cgXBZuy5w1OVyO2MBU=
+                            [X-WC-Webhook-ID] => 10
+                            [X-WC-Webhook-Delivery-ID] => 6bc98c3029cc8cda70fc7e2bd69752f1
+                        )
+
+                )
+
+            [Body] => {\"id\":13164,\"parent_id\":0,\"status\":\"processing\",\"currency\":\"USD\",\"version\":\"10.3.6\",\"prices_include_tax\":false,\"date_created\":\"2025-12-06T17:07:18\",\"date_modified\":\"2025-12-06T17:07:25\",\"discount_total\":\"0.00\",\"discount_tax\":\"0.00\",\"shipping_total\":\"0.00\",\"shipping_tax\":\"0.00\",\"cart_tax\":\"0.00\",\"total\":\"46.09\",\"total_tax\":\"0.00\",\"customer_id\":0,\"order_key\":\"wc_order_3qNVga0M4GjDp\",\"billing\":{\"first_name\":\"Marisol\",\"last_name\":\"Moreno\",\"company\":\"\",\"address_1\":\"1500 N Indigo Dr\",\"address_2\":\"\",\"city\":\"Tucson\",\"state\":\"AZ\",\"postcode\":\"85745\",\"country\":\"US\",\"email\":\"marikatmo@gmail.com\",\"phone\":\"\"},\"shipping\":{\"first_name\":\"Marisol\",\"last_name\":\"Moreno\",\"company\":\"\",\"address_1\":\"1500 N Indigo Dr\",\"address_2\":\"\",\"city\":\"Tucson\",\"state\":\"AZ\",\"postcode\":\"85745\",\"country\":\"US\",\"phone\":\"\"},\"payment_method\":\"stripe\",\"payment_method_title\":\"Credit Card (Stripe)\",\"transaction_id\":\"\",\"customer_ip_address\":\"\",\"customer_user_agent\":\"\",\"created_via\":\"rest-api\",\"customer_note\":\"\",\"date_completed\":null,\"date_paid\":\"2025-12-06T17:07:19\",\"cart_hash\":\"\",\"number\":\"13164\",\"meta_data\":[{\"id\":2288,\"key\":\"cart_session_id\",\"value\":\"0016f98a-13e6-4f02-bf94-6845aab647d4\"},{\"id\":2286,\"key\":\"stripe_payment_intent_id\",\"value\":\"pi_3SbOwuKjv4zJvSsv1vjhMRhg\"},{\"id\":2287,\"key\":\"stripe_session_id\",\"value\":\"cs_live_b12Nhze6XDNF24Bt7KdgB4q8YpMBamsGlbPyjWPAkiCmvfMv0dN9PZxPzz\"}],\"line_items\":[{\"id\":534,\"name\":\"Colorful Strawberry-Shaped Sunglasses for Festivals and Raves - Deep Purple\",\"product_id\":10626,\"variation_id\":10631,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"10.55\",\"subtotal_tax\":\"0.00\",\"total\":\"10.55\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5326,\"key\":\"pa_lenses-color\",\"value\":\"deep-purple\",\"display_key\":\"lenses color\",\"display_value\":\"Deep Purple\"},{\"id\":5327,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5328,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5391,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256808358260295-deep-purple\",\"global_unique_id\":\"\",\"price\":10.55,\"image\":{\"id\":10724,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-Sf90afedadb184c89b375bda5acd92326x.webp\"},\"parent_name\":\"Colorful Strawberry-Shaped Sunglasses for Festivals and Raves\"},{\"id\":535,\"name\":\"420 Leaf-Shaped Festival Sunglasses - Blue\",\"product_id\":11924,\"variation_id\":11931,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"10.27\",\"subtotal_tax\":\"0.00\",\"total\":\"10.27\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5338,\"key\":\"pa_lenses-color\",\"value\":\"blue\",\"display_key\":\"lenses color\",\"display_value\":\"Blue\"},{\"id\":5339,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5340,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5392,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256804639162423-blue\",\"global_unique_id\":\"\",\"price\":10.27,\"image\":{\"id\":11958,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S6ab0a6aabea74ab3b023e5d897ab05778.webp\"},\"parent_name\":\"420 Leaf-Shaped Festival Sunglasses\"},{\"id\":536,\"name\":\"Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events - Dark Blue\",\"product_id\":10596,\"variation_id\":10615,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"5.73\",\"subtotal_tax\":\"0.00\",\"total\":\"5.73\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5350,\"key\":\"pa_lenses-color\",\"value\":\"dark-blue\",\"display_key\":\"lenses color\",\"display_value\":\"Dark Blue\"},{\"id\":5351,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5352,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5393,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256808071924257-dark-blue\",\"global_unique_id\":\"\",\"price\":5.73,\"image\":{\"id\":10705,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S9a0619e1ca5f435fb925822802d6ae74Z.webp\"},\"parent_name\":\"Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events\"},{\"id\":537,\"name\":\"Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events - Dark Purple\",\"product_id\":10596,\"variation_id\":10613,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"5.86\",\"subtotal_tax\":\"0.00\",\"total\":\"5.86\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5362,\"key\":\"pa_lenses-color\",\"value\":\"dark-purple\",\"display_key\":\"lenses color\",\"display_value\":\"Dark Purple\"},{\"id\":5363,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5364,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5394,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256808071924257-dark-purple\",\"global_unique_id\":\"\",\"price\":5.86,\"image\":{\"id\":10704,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S6621d953e7144e3cbe0652fbdae3a1b3O.webp\"},\"parent_name\":\"Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events\"},{\"id\":538,\"name\":\"Colorful Heart-Shaped Festival Sunglasses with Rhinestone Dangles for Rave Parties\",\"product_id\":10487,\"variation_id\":10495,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"5.16\",\"subtotal_tax\":\"0.00\",\"total\":\"5.16\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5374,\"key\":\"pa_lenses-color\",\"value\":\"green\",\"display_key\":\"lenses color\",\"display_value\":\"Green\"},{\"id\":5375,\"key\":\"pa_frame-color\",\"value\":\"without-case\",\"display_key\":\"frame color\",\"display_value\":\"without case\"},{\"id\":5376,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5377,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5395,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256808072094685-green-without-case\",\"global_unique_id\":\"\",\"price\":5.16,\"image\":{\"id\":10520,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S25d4288d535e4a0b940eaed2f89365d4W.webp\"},\"parent_name\":\"Colorful Heart-Shaped Festival Sunglasses with Rhinestone Dangles for Rave Parties\"},{\"id\":539,\"name\":\"Vibrant Star-Shaped Festival Sunglasses for Rave and Music Festivals\",\"product_id\":8251,\"variation_id\":8258,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"8.52\",\"subtotal_tax\":\"0.00\",\"total\":\"8.52\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5387,\"key\":\"pa_lenses-color\",\"value\":\"blue\",\"display_key\":\"lenses color\",\"display_value\":\"Blue\"},{\"id\":5388,\"key\":\"pa_frame-color\",\"value\":\"other\",\"display_key\":\"frame color\",\"display_value\":\"other\"},{\"id\":5389,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5390,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5396,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256803484237178-blue-other\",\"global_unique_id\":\"\",\"price\":8.52,\"image\":{\"id\":8289,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2024\\/12\\/kf-H157d8a91963346d9bce2f843a7f25484h.webp\"},\"parent_name\":\"Vibrant Star-Shaped Festival Sunglasses for Rave and Music Festivals\"}],\"tax_lines\":[],\"shipping_lines\":[],\"fee_lines\":[],\"coupon_lines\":[],\"refunds\":[],\"payment_url\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/order-pay\\/13164\\/?pay_for_order=true&key=wc_order_3qNVga0M4GjDp\",\"is_editable\":false,\"needs_payment\":false,\"needs_processing\":true,\"date_created_gmt\":\"2025-12-06T17:07:18\",\"date_modified_gmt\":\"2025-12-06T17:07:25\",\"date_completed_gmt\":null,\"date_paid_gmt\":\"2025-12-06T17:07:19\",\"currency_symbol\":\"$\",\"_links\":{\"self\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\\/13164\",\"targetHints\":{\"allow\":[\"GET\",\"POST\",\"PUT\",\"PATCH\",\"DELETE\"]}}],\"collection\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\"}],\"email_templates\":[{\"embeddable\":true,\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\\/13164\\/actions\\/email_templates\"}]}}
+            [Response] => Array
+                (
+                    [Code] => 302
+                    [Message] => Found
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [server] => nginx
+                                    [content-type] => text/html; charset=utf-8
+                                    [cache-control] => no-cache, private
+                                    [date] => Sat, 06 Dec 2025 17:07:44 GMT
+                                    [location] => https://i.popcustoms.com
+                                    [access-control-allow-origin] => *
+                                    [access-control-expose-headers] => *
+                                    [x-total-execution-time] => 28ms
+                                    [x-bootstrap-time] => 17ms
+                                    [x-telescope-uuid] => a0878f5f-f77d-43f7-80ca-043a4b60fd70
+                                    [x-robots-tag] => noindex, nofollow, nosnippet, noarchive
+                                    [strict-transport-security] => max-age=31536000; includeSubdomains; preload
+                                    [x-content-type-options] => nosniff
+                                    [x-frame-options] => Deny
+                                )
+
+                        )
+
+                    [Body] => <!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="refresh" content="0;url='https://i.popcustoms.com'" />
+
+        <title>Redirecting to https://i.popcustoms.com</title>
+    </head>
+    <body>
+        Redirecting to <a href="https://i.popcustoms.com">https://i.popcustoms.com</a>.
+    </body>
+</html>
+                )
+
+        )
+
+)
+2025-12-06T17:07:45+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => cb45fc92b4fa0f7e6c1d4b1b8bc891c4
+            [Date] => Dec 6, 2025 @ 17:07
+            [URL] => https://i.popcustoms.com/api/v1/stores/24085/webhooks/orders
+            [Duration] => 0.45529
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/10.3.6 Hookshot (WordPress/6.9)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ggbe.groovygallerydesigns.com/
+                            [X-WC-Webhook-Topic] => order.updated
+                            [X-WC-Webhook-Resource] => order
+                            [X-WC-Webhook-Event] => updated
+                            [X-WC-Webhook-Signature] => dCadU1lM6691q+9i4LzTvR/1gi5yp6FqbudPLs/XgR0=
+                            [X-WC-Webhook-ID] => 3
+                            [X-WC-Webhook-Delivery-ID] => cb45fc92b4fa0f7e6c1d4b1b8bc891c4
+                        )
+
+                )
+
+            [Body] => {\"id\":13164,\"parent_id\":0,\"status\":\"processing\",\"currency\":\"USD\",\"version\":\"10.3.6\",\"prices_include_tax\":false,\"date_created\":\"2025-12-06T17:07:18\",\"date_modified\":\"2025-12-06T17:07:25\",\"discount_total\":\"0.00\",\"discount_tax\":\"0.00\",\"shipping_total\":\"0.00\",\"shipping_tax\":\"0.00\",\"cart_tax\":\"0.00\",\"total\":\"46.09\",\"total_tax\":\"0.00\",\"customer_id\":0,\"order_key\":\"wc_order_3qNVga0M4GjDp\",\"billing\":{\"first_name\":\"Marisol\",\"last_name\":\"Moreno\",\"company\":\"\",\"address_1\":\"1500 N Indigo Dr\",\"address_2\":\"\",\"city\":\"Tucson\",\"state\":\"AZ\",\"postcode\":\"85745\",\"country\":\"US\",\"email\":\"marikatmo@gmail.com\",\"phone\":\"\"},\"shipping\":{\"first_name\":\"Marisol\",\"last_name\":\"Moreno\",\"company\":\"\",\"address_1\":\"1500 N Indigo Dr\",\"address_2\":\"\",\"city\":\"Tucson\",\"state\":\"AZ\",\"postcode\":\"85745\",\"country\":\"US\",\"phone\":\"\"},\"payment_method\":\"stripe\",\"payment_method_title\":\"Credit Card (Stripe)\",\"transaction_id\":\"\",\"customer_ip_address\":\"\",\"customer_user_agent\":\"\",\"created_via\":\"rest-api\",\"customer_note\":\"\",\"date_completed\":null,\"date_paid\":\"2025-12-06T17:07:19\",\"cart_hash\":\"\",\"number\":\"13164\",\"meta_data\":[{\"id\":2288,\"key\":\"cart_session_id\",\"value\":\"0016f98a-13e6-4f02-bf94-6845aab647d4\"},{\"id\":2286,\"key\":\"stripe_payment_intent_id\",\"value\":\"pi_3SbOwuKjv4zJvSsv1vjhMRhg\"},{\"id\":2287,\"key\":\"stripe_session_id\",\"value\":\"cs_live_b12Nhze6XDNF24Bt7KdgB4q8YpMBamsGlbPyjWPAkiCmvfMv0dN9PZxPzz\"}],\"line_items\":[{\"id\":534,\"name\":\"Colorful Strawberry-Shaped Sunglasses for Festivals and Raves - Deep Purple\",\"product_id\":10626,\"variation_id\":10631,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"10.55\",\"subtotal_tax\":\"0.00\",\"total\":\"10.55\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5326,\"key\":\"pa_lenses-color\",\"value\":\"deep-purple\",\"display_key\":\"lenses color\",\"display_value\":\"Deep Purple\"},{\"id\":5327,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5328,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5391,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256808358260295-deep-purple\",\"global_unique_id\":\"\",\"price\":10.55,\"image\":{\"id\":10724,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-Sf90afedadb184c89b375bda5acd92326x.webp\"},\"parent_name\":\"Colorful Strawberry-Shaped Sunglasses for Festivals and Raves\"},{\"id\":535,\"name\":\"420 Leaf-Shaped Festival Sunglasses - Blue\",\"product_id\":11924,\"variation_id\":11931,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"10.27\",\"subtotal_tax\":\"0.00\",\"total\":\"10.27\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5338,\"key\":\"pa_lenses-color\",\"value\":\"blue\",\"display_key\":\"lenses color\",\"display_value\":\"Blue\"},{\"id\":5339,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5340,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5392,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256804639162423-blue\",\"global_unique_id\":\"\",\"price\":10.27,\"image\":{\"id\":11958,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S6ab0a6aabea74ab3b023e5d897ab05778.webp\"},\"parent_name\":\"420 Leaf-Shaped Festival Sunglasses\"},{\"id\":536,\"name\":\"Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events - Dark Blue\",\"product_id\":10596,\"variation_id\":10615,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"5.73\",\"subtotal_tax\":\"0.00\",\"total\":\"5.73\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5350,\"key\":\"pa_lenses-color\",\"value\":\"dark-blue\",\"display_key\":\"lenses color\",\"display_value\":\"Dark Blue\"},{\"id\":5351,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5352,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5393,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256808071924257-dark-blue\",\"global_unique_id\":\"\",\"price\":5.73,\"image\":{\"id\":10705,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S9a0619e1ca5f435fb925822802d6ae74Z.webp\"},\"parent_name\":\"Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events\"},{\"id\":537,\"name\":\"Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events - Dark Purple\",\"product_id\":10596,\"variation_id\":10613,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"5.86\",\"subtotal_tax\":\"0.00\",\"total\":\"5.86\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5362,\"key\":\"pa_lenses-color\",\"value\":\"dark-purple\",\"display_key\":\"lenses color\",\"display_value\":\"Dark Purple\"},{\"id\":5363,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5364,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5394,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256808071924257-dark-purple\",\"global_unique_id\":\"\",\"price\":5.86,\"image\":{\"id\":10704,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S6621d953e7144e3cbe0652fbdae3a1b3O.webp\"},\"parent_name\":\"Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events\"},{\"id\":538,\"name\":\"Colorful Heart-Shaped Festival Sunglasses with Rhinestone Dangles for Rave Parties\",\"product_id\":10487,\"variation_id\":10495,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"5.16\",\"subtotal_tax\":\"0.00\",\"total\":\"5.16\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5374,\"key\":\"pa_lenses-color\",\"value\":\"green\",\"display_key\":\"lenses color\",\"display_value\":\"Green\"},{\"id\":5375,\"key\":\"pa_frame-color\",\"value\":\"without-case\",\"display_key\":\"frame color\",\"display_value\":\"without case\"},{\"id\":5376,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5377,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5395,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256808072094685-green-without-case\",\"global_unique_id\":\"\",\"price\":5.16,\"image\":{\"id\":10520,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S25d4288d535e4a0b940eaed2f89365d4W.webp\"},\"parent_name\":\"Colorful Heart-Shaped Festival Sunglasses with Rhinestone Dangles for Rave Parties\"},{\"id\":539,\"name\":\"Vibrant Star-Shaped Festival Sunglasses for Rave and Music Festivals\",\"product_id\":8251,\"variation_id\":8258,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"8.52\",\"subtotal_tax\":\"0.00\",\"total\":\"8.52\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5387,\"key\":\"pa_lenses-color\",\"value\":\"blue\",\"display_key\":\"lenses color\",\"display_value\":\"Blue\"},{\"id\":5388,\"key\":\"pa_frame-color\",\"value\":\"other\",\"display_key\":\"frame color\",\"display_value\":\"other\"},{\"id\":5389,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5390,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5396,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256803484237178-blue-other\",\"global_unique_id\":\"\",\"price\":8.52,\"image\":{\"id\":8289,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2024\\/12\\/kf-H157d8a91963346d9bce2f843a7f25484h.webp\"},\"parent_name\":\"Vibrant Star-Shaped Festival Sunglasses for Rave and Music Festivals\"}],\"tax_lines\":[],\"shipping_lines\":[],\"fee_lines\":[],\"coupon_lines\":[],\"refunds\":[],\"payment_url\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/order-pay\\/13164\\/?pay_for_order=true&key=wc_order_3qNVga0M4GjDp\",\"is_editable\":false,\"needs_payment\":false,\"needs_processing\":true,\"date_created_gmt\":\"2025-12-06T17:07:18\",\"date_modified_gmt\":\"2025-12-06T17:07:25\",\"date_completed_gmt\":null,\"date_paid_gmt\":\"2025-12-06T17:07:19\",\"currency_symbol\":\"$\",\"_links\":{\"self\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\\/13164\",\"targetHints\":{\"allow\":[\"GET\",\"POST\",\"PUT\",\"PATCH\",\"DELETE\"]}}],\"collection\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\"}],\"email_templates\":[{\"embeddable\":true,\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\\/13164\\/actions\\/email_templates\"}]}}
+            [Response] => Array
+                (
+                    [Code] => 302
+                    [Message] => Found
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [server] => nginx
+                                    [content-type] => text/html; charset=utf-8
+                                    [cache-control] => no-cache, private
+                                    [date] => Sat, 06 Dec 2025 17:07:45 GMT
+                                    [location] => https://i.popcustoms.com
+                                    [access-control-allow-origin] => *
+                                    [access-control-expose-headers] => *
+                                    [x-total-execution-time] => 12ms
+                                    [x-bootstrap-time] => 7ms
+                                    [x-telescope-uuid] => a0878f60-b6d8-4e62-a7cf-f8e439c2ca6c
+                                    [x-robots-tag] => noindex, nofollow, nosnippet, noarchive
+                                    [strict-transport-security] => max-age=31536000; includeSubdomains; preload
+                                    [x-content-type-options] => nosniff
+                                    [x-frame-options] => Deny
+                                )
+
+                        )
+
+                    [Body] => <!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="refresh" content="0;url='https://i.popcustoms.com'" />
+
+        <title>Redirecting to https://i.popcustoms.com</title>
+    </head>
+    <body>
+        Redirecting to <a href="https://i.popcustoms.com">https://i.popcustoms.com</a>.
+    </body>
+</html>
+                )
+
+        )
+
+)
+2025-12-06T17:07:45+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => 1da468569982009de0144eefa7a7ebe3
+            [Date] => Dec 6, 2025 @ 17:07
+            [URL] => https://i.popcustoms.com/api/v1/stores/23938/webhooks/orders
+            [Duration] => 0.51961
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/10.3.6 Hookshot (WordPress/6.9)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ggbe.groovygallerydesigns.com/
+                            [X-WC-Webhook-Topic] => order.updated
+                            [X-WC-Webhook-Resource] => order
+                            [X-WC-Webhook-Event] => updated
+                            [X-WC-Webhook-Signature] => GWCmnGm3YmlSoYZH9ZCY/sx8xFPJrVkViNZi0aIrr/M=
+                            [X-WC-Webhook-ID] => 1
+                            [X-WC-Webhook-Delivery-ID] => 1da468569982009de0144eefa7a7ebe3
+                        )
+
+                )
+
+            [Body] => {\"id\":13164,\"parent_id\":0,\"status\":\"processing\",\"currency\":\"USD\",\"version\":\"10.3.6\",\"prices_include_tax\":false,\"date_created\":\"2025-12-06T17:07:18\",\"date_modified\":\"2025-12-06T17:07:25\",\"discount_total\":\"0.00\",\"discount_tax\":\"0.00\",\"shipping_total\":\"0.00\",\"shipping_tax\":\"0.00\",\"cart_tax\":\"0.00\",\"total\":\"46.09\",\"total_tax\":\"0.00\",\"customer_id\":0,\"order_key\":\"wc_order_3qNVga0M4GjDp\",\"billing\":{\"first_name\":\"Marisol\",\"last_name\":\"Moreno\",\"company\":\"\",\"address_1\":\"1500 N Indigo Dr\",\"address_2\":\"\",\"city\":\"Tucson\",\"state\":\"AZ\",\"postcode\":\"85745\",\"country\":\"US\",\"email\":\"marikatmo@gmail.com\",\"phone\":\"\"},\"shipping\":{\"first_name\":\"Marisol\",\"last_name\":\"Moreno\",\"company\":\"\",\"address_1\":\"1500 N Indigo Dr\",\"address_2\":\"\",\"city\":\"Tucson\",\"state\":\"AZ\",\"postcode\":\"85745\",\"country\":\"US\",\"phone\":\"\"},\"payment_method\":\"stripe\",\"payment_method_title\":\"Credit Card (Stripe)\",\"transaction_id\":\"\",\"customer_ip_address\":\"\",\"customer_user_agent\":\"\",\"created_via\":\"rest-api\",\"customer_note\":\"\",\"date_completed\":null,\"date_paid\":\"2025-12-06T17:07:19\",\"cart_hash\":\"\",\"number\":\"13164\",\"meta_data\":[{\"id\":2288,\"key\":\"cart_session_id\",\"value\":\"0016f98a-13e6-4f02-bf94-6845aab647d4\"},{\"id\":2286,\"key\":\"stripe_payment_intent_id\",\"value\":\"pi_3SbOwuKjv4zJvSsv1vjhMRhg\"},{\"id\":2287,\"key\":\"stripe_session_id\",\"value\":\"cs_live_b12Nhze6XDNF24Bt7KdgB4q8YpMBamsGlbPyjWPAkiCmvfMv0dN9PZxPzz\"}],\"line_items\":[{\"id\":534,\"name\":\"Colorful Strawberry-Shaped Sunglasses for Festivals and Raves - Deep Purple\",\"product_id\":10626,\"variation_id\":10631,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"10.55\",\"subtotal_tax\":\"0.00\",\"total\":\"10.55\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5326,\"key\":\"pa_lenses-color\",\"value\":\"deep-purple\",\"display_key\":\"lenses color\",\"display_value\":\"Deep Purple\"},{\"id\":5327,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5328,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5391,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256808358260295-deep-purple\",\"global_unique_id\":\"\",\"price\":10.55,\"image\":{\"id\":10724,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-Sf90afedadb184c89b375bda5acd92326x.webp\"},\"parent_name\":\"Colorful Strawberry-Shaped Sunglasses for Festivals and Raves\"},{\"id\":535,\"name\":\"420 Leaf-Shaped Festival Sunglasses - Blue\",\"product_id\":11924,\"variation_id\":11931,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"10.27\",\"subtotal_tax\":\"0.00\",\"total\":\"10.27\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5338,\"key\":\"pa_lenses-color\",\"value\":\"blue\",\"display_key\":\"lenses color\",\"display_value\":\"Blue\"},{\"id\":5339,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5340,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5392,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256804639162423-blue\",\"global_unique_id\":\"\",\"price\":10.27,\"image\":{\"id\":11958,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S6ab0a6aabea74ab3b023e5d897ab05778.webp\"},\"parent_name\":\"420 Leaf-Shaped Festival Sunglasses\"},{\"id\":536,\"name\":\"Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events - Dark Blue\",\"product_id\":10596,\"variation_id\":10615,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"5.73\",\"subtotal_tax\":\"0.00\",\"total\":\"5.73\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5350,\"key\":\"pa_lenses-color\",\"value\":\"dark-blue\",\"display_key\":\"lenses color\",\"display_value\":\"Dark Blue\"},{\"id\":5351,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5352,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5393,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256808071924257-dark-blue\",\"global_unique_id\":\"\",\"price\":5.73,\"image\":{\"id\":10705,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S9a0619e1ca5f435fb925822802d6ae74Z.webp\"},\"parent_name\":\"Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events\"},{\"id\":537,\"name\":\"Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events - Dark Purple\",\"product_id\":10596,\"variation_id\":10613,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"5.86\",\"subtotal_tax\":\"0.00\",\"total\":\"5.86\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5362,\"key\":\"pa_lenses-color\",\"value\":\"dark-purple\",\"display_key\":\"lenses color\",\"display_value\":\"Dark Purple\"},{\"id\":5363,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5364,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5394,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256808071924257-dark-purple\",\"global_unique_id\":\"\",\"price\":5.86,\"image\":{\"id\":10704,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S6621d953e7144e3cbe0652fbdae3a1b3O.webp\"},\"parent_name\":\"Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events\"},{\"id\":538,\"name\":\"Colorful Heart-Shaped Festival Sunglasses with Rhinestone Dangles for Rave Parties\",\"product_id\":10487,\"variation_id\":10495,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"5.16\",\"subtotal_tax\":\"0.00\",\"total\":\"5.16\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5374,\"key\":\"pa_lenses-color\",\"value\":\"green\",\"display_key\":\"lenses color\",\"display_value\":\"Green\"},{\"id\":5375,\"key\":\"pa_frame-color\",\"value\":\"without-case\",\"display_key\":\"frame color\",\"display_value\":\"without case\"},{\"id\":5376,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5377,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5395,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256808072094685-green-without-case\",\"global_unique_id\":\"\",\"price\":5.16,\"image\":{\"id\":10520,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S25d4288d535e4a0b940eaed2f89365d4W.webp\"},\"parent_name\":\"Colorful Heart-Shaped Festival Sunglasses with Rhinestone Dangles for Rave Parties\"},{\"id\":539,\"name\":\"Vibrant Star-Shaped Festival Sunglasses for Rave and Music Festivals\",\"product_id\":8251,\"variation_id\":8258,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"8.52\",\"subtotal_tax\":\"0.00\",\"total\":\"8.52\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5387,\"key\":\"pa_lenses-color\",\"value\":\"blue\",\"display_key\":\"lenses color\",\"display_value\":\"Blue\"},{\"id\":5388,\"key\":\"pa_frame-color\",\"value\":\"other\",\"display_key\":\"frame color\",\"display_value\":\"other\"},{\"id\":5389,\"key\":\"_vi_wad_aliexpress_order_item_status\",\"value\":\"pending\",\"display_key\":\"_vi_wad_aliexpress_order_item_status\",\"display_value\":\"pending\"},{\"id\":5390,\"key\":\"_vi_wad_aliexpress_order_id\",\"value\":\"\",\"display_key\":\"_vi_wad_aliexpress_order_id\",\"display_value\":\"\"},{\"id\":5396,\"key\":\"_reduced_stock\",\"value\":\"1\",\"display_key\":\"_reduced_stock\",\"display_value\":\"1\"}],\"sku\":\"3256803484237178-blue-other\",\"global_unique_id\":\"\",\"price\":8.52,\"image\":{\"id\":8289,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2024\\/12\\/kf-H157d8a91963346d9bce2f843a7f25484h.webp\"},\"parent_name\":\"Vibrant Star-Shaped Festival Sunglasses for Rave and Music Festivals\"}],\"tax_lines\":[],\"shipping_lines\":[],\"fee_lines\":[],\"coupon_lines\":[],\"refunds\":[],\"payment_url\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/order-pay\\/13164\\/?pay_for_order=true&key=wc_order_3qNVga0M4GjDp\",\"is_editable\":false,\"needs_payment\":false,\"needs_processing\":true,\"date_created_gmt\":\"2025-12-06T17:07:18\",\"date_modified_gmt\":\"2025-12-06T17:07:25\",\"date_completed_gmt\":null,\"date_paid_gmt\":\"2025-12-06T17:07:19\",\"currency_symbol\":\"$\",\"_links\":{\"self\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\\/13164\",\"targetHints\":{\"allow\":[\"GET\",\"POST\",\"PUT\",\"PATCH\",\"DELETE\"]}}],\"collection\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\"}],\"email_templates\":[{\"embeddable\":true,\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\\/13164\\/actions\\/email_templates\"}]}}
+            [Response] => Array
+                (
+                    [Code] => 302
+                    [Message] => Found
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [server] => nginx
+                                    [content-type] => text/html; charset=utf-8
+                                    [cache-control] => no-cache, private
+                                    [date] => Sat, 06 Dec 2025 17:07:45 GMT
+                                    [location] => https://i.popcustoms.com
+                                    [access-control-allow-origin] => *
+                                    [access-control-expose-headers] => *
+                                    [x-total-execution-time] => 12ms
+                                    [x-bootstrap-time] => 7ms
+                                    [x-telescope-uuid] => a0878f61-90fc-429e-95a4-17a4ef23eec8
+                                    [x-robots-tag] => noindex, nofollow, nosnippet, noarchive
+                                    [strict-transport-security] => max-age=31536000; includeSubdomains; preload
+                                    [x-content-type-options] => nosniff
+                                    [x-frame-options] => Deny
+                                )
+
+                        )
+
+                    [Body] => <!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="refresh" content="0;url='https://i.popcustoms.com'" />
+
+        <title>Redirecting to https://i.popcustoms.com</title>
+    </head>
+    <body>
+        Redirecting to <a href="https://i.popcustoms.com">https://i.popcustoms.com</a>.
+    </body>
+</html>
+                )
+
+        )
+
+)
+2025-12-06T17:07:46+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => d10f8f5e1e55bc583a77ee0359c32818
+            [Date] => Dec 6, 2025 @ 17:07
+            [URL] => https://www.yoycol.com/api/store/webhook/woocommerce/product?storeId=45959
+            [Duration] => 0.9753
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/10.3.6 Hookshot (WordPress/6.9)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ggbe.groovygallerydesigns.com/
+                            [X-WC-Webhook-Topic] => product.updated
+                            [X-WC-Webhook-Resource] => product
+                            [X-WC-Webhook-Event] => updated
+                            [X-WC-Webhook-Signature] => UGWOOOcx/WSNF9BeoFtqHnAXl/ntM5rNaWyk96973Mw=
+                            [X-WC-Webhook-ID] => 33
+                            [X-WC-Webhook-Delivery-ID] => d10f8f5e1e55bc583a77ee0359c32818
+                        )
+
+                )
+
+            [Body] => {\"id\":10631,\"name\":\"Colorful Strawberry-Shaped Sunglasses for Festivals and Raves - Deep Purple\",\"slug\":\"unique-rave-festival-christmas-decorations-strawberry-sunglasses-sun-glasses-eyewear-deep-purple\",\"permalink\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/product\\/colorful-strawberry-shaped-sunglasses-for-festivals-and-raves\\/?attribute_pa_lenses-color=deep-purple\",\"date_created\":\"2025-04-14T02:18:02\",\"date_created_gmt\":\"2025-04-14T02:18:02\",\"date_modified\":\"2025-12-06T17:07:19\",\"date_modified_gmt\":\"2025-12-06T17:07:19\",\"type\":\"variation\",\"status\":\"publish\",\"featured\":false,\"catalog_visibility\":\"visible\",\"description\":\"\",\"short_description\":\"\",\"sku\":\"3256808358260295-deep-purple\",\"price\":\"10.55\",\"regular_price\":\"10.55\",\"sale_price\":\"\",\"date_on_sale_from\":null,\"date_on_sale_from_gmt\":null,\"date_on_sale_to\":null,\"date_on_sale_to_gmt\":null,\"on_sale\":false,\"purchasable\":true,\"total_sales\":\"0\",\"virtual\":false,\"downloadable\":false,\"downloads\":[],\"download_limit\":-1,\"download_expiry\":-1,\"external_url\":\"\",\"button_text\":\"\",\"tax_status\":\"taxable\",\"tax_class\":\"\",\"manage_stock\":true,\"stock_quantity\":998,\"backorders\":\"no\",\"backorders_allowed\":false,\"backordered\":false,\"low_stock_amount\":null,\"sold_individually\":false,\"weight\":\"\",\"dimensions\":{\"length\":\"\",\"width\":\"\",\"height\":\"\"},\"shipping_required\":true,\"shipping_taxable\":true,\"shipping_class\":\"\",\"shipping_class_id\":0,\"reviews_allowed\":false,\"average_rating\":\"0.00\",\"rating_count\":0,\"upsell_ids\":[],\"cross_sell_ids\":[],\"parent_id\":10626,\"purchase_note\":\"\",\"categories\":[],\"brands\":[],\"tags\":[],\"images\":[{\"id\":10724,\"date_created\":\"2025-04-14T02:18:29\",\"date_created_gmt\":\"2025-04-14T02:18:29\",\"date_modified\":\"2025-04-14T02:18:29\",\"date_modified_gmt\":\"2025-04-14T02:18:29\",\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-Sf90afedadb184c89b375bda5acd92326x.webp\",\"name\":\"kf-Sf90afedadb184c89b375bda5acd92326x\",\"alt\":\"\",\"srcset\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-Sf90afedadb184c89b375bda5acd92326x.webp 1000w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-Sf90afedadb184c89b375bda5acd92326x-300x300.webp 300w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-Sf90afedadb184c89b375bda5acd92326x-150x150.webp 150w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-Sf90afedadb184c89b375bda5acd92326x-768x768.webp 768w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-Sf90afedadb184c89b375bda5acd92326x-324x324.webp 324w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-Sf90afedadb184c89b375bda5acd92326x-416x416.webp 416w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-Sf90afedadb184c89b375bda5acd92326x-100x100.webp 100w\",\"sizes\":\"(max-width: 1000px) 100vw, 1000px\",\"thumbnail\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-Sf90afedadb184c89b375bda5acd92326x-324x324.webp\"}],\"attributes\":[{\"id\":2,\"name\":\"lenses color\",\"slug\":\"pa_lenses-color\",\"option\":\"Deep Purple\"}],\"default_attributes\":[],\"variations\":[],\"grouped_products\":[],\"menu_order\":2,\"price_html\":\"<span class=\\\"woocommerce-Price-amount amount\\\"><bdi><span class=\\\"woocommerce-Price-currencySymbol\\\">&#36;<\\/span>10.55<\\/bdi><\\/span>\",\"related_ids\":[],\"meta_data\":[{\"id\":148220,\"key\":\"_vi_wad_aliexpress_variation_id\",\"value\":\"12000045643574710\"},{\"id\":148221,\"key\":\"_vi_wad_aliexpress_variation_attr\",\"value\":\"73:193#Deep Purple\"},{\"id\":174696,\"key\":\"_wc_gla_synced_at\",\"value\":\"1765040851\"},{\"id\":174697,\"key\":\"_wc_gla_sync_status\",\"value\":\"synced\"},{\"id\":174698,\"key\":\"_wc_gla_google_ids\",\"value\":{\"US\":\"online:en:US:gla_10631\"}},{\"id\":267280,\"key\":\"_wc_gla_mc_status\",\"value\":\"approved\"}],\"stock_status\":\"instock\",\"has_options\":false,\"post_password\":\"\",\"global_unique_id\":\"\",\"google_listings_and_ads__channel_visibility\":{\"is_visible\":true,\"channel_visibility\":\"sync-and-show\",\"sync_status\":\"synced\",\"issues\":[]},\"_links\":{\"self\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/products\\/10631\",\"targetHints\":{\"allow\":[\"GET\",\"POST\",\"PUT\",\"PATCH\",\"DELETE\"]}}],\"collection\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/products\"}],\"up\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/products\\/10626\"}]}}
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [date] => Sat, 06 Dec 2025 17:07:46 GMT
+                                    [content-type] => application/json;charset=UTF-8
+                                    [set-cookie] => acw_tc=1a16d6fe17650408665852147e6eba7863e116a0319442f87644815a34c985;path=/;HttpOnly;Max-Age=1800
+                                    [vary] => Array
+                                        (
+                                            [0] => Origin
+                                            [1] => Access-Control-Request-Method
+                                            [2] => Access-Control-Request-Headers
+                                        )
+
+                                    [x-request-id] => c6c55a0052244641a04a51adbcbdde2b
+                                    [x-trace-id] => e6720d40e9fa40cbacd00bfbf7287dee
+                                    [access-control-allow-origin] => *
+                                    [access-control-allow-headers] => User-Agent,Origin,Cache-Control,Content-type,Date,Server,withCredentials,AccessToken,username,offlineticket,Authorization
+                                    [access-control-allow-credentials] => true
+                                    [access-control-allow-methods] => GET, POST, PUT, DELETE, OPTIONS, HEAD
+                                )
+
+                        )
+
+                    [Body] => {"code":"100000","data":null,"msg":"success"}
+                )
+
+        )
+
+)
+2025-12-06T17:07:47+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => 018fbb9f1bd18e1c84fc5e4ab0d2edc8
+            [Date] => Dec 6, 2025 @ 17:07
+            [URL] => https://www.yoycol.com/api/store/webhook/woocommerce/product?storeId=45959
+            [Duration] => 0.91458
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/10.3.6 Hookshot (WordPress/6.9)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ggbe.groovygallerydesigns.com/
+                            [X-WC-Webhook-Topic] => product.updated
+                            [X-WC-Webhook-Resource] => product
+                            [X-WC-Webhook-Event] => updated
+                            [X-WC-Webhook-Signature] => N9UW9ZHcYWq9L3KATLwEWrjcqetVYv7i+buK/vXFFBY=
+                            [X-WC-Webhook-ID] => 33
+                            [X-WC-Webhook-Delivery-ID] => 018fbb9f1bd18e1c84fc5e4ab0d2edc8
+                        )
+
+                )
+
+            [Body] => {\"id\":11931,\"name\":\"420 Leaf-Shaped Festival Sunglasses - Blue\",\"slug\":\"leaf-shaped-festival-sunglasses-blue\",\"permalink\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/product\\/420-leaf-shaped-festival-sunglasses\\/?attribute_pa_lenses-color=blue\",\"date_created\":\"2025-04-24T06:07:38\",\"date_created_gmt\":\"2025-04-24T06:07:38\",\"date_modified\":\"2025-12-06T17:07:22\",\"date_modified_gmt\":\"2025-12-06T17:07:22\",\"type\":\"variation\",\"status\":\"publish\",\"featured\":false,\"catalog_visibility\":\"visible\",\"description\":\"\",\"short_description\":\"\",\"sku\":\"3256804639162423-blue\",\"price\":\"10.27\",\"regular_price\":\"10.27\",\"sale_price\":\"\",\"date_on_sale_from\":null,\"date_on_sale_from_gmt\":null,\"date_on_sale_to\":null,\"date_on_sale_to_gmt\":null,\"on_sale\":false,\"purchasable\":true,\"total_sales\":\"0\",\"virtual\":false,\"downloadable\":false,\"downloads\":[],\"download_limit\":-1,\"download_expiry\":-1,\"external_url\":\"\",\"button_text\":\"\",\"tax_status\":\"taxable\",\"tax_class\":\"\",\"manage_stock\":true,\"stock_quantity\":996,\"backorders\":\"no\",\"backorders_allowed\":false,\"backordered\":false,\"low_stock_amount\":null,\"sold_individually\":false,\"weight\":\"\",\"dimensions\":{\"length\":\"\",\"width\":\"\",\"height\":\"\"},\"shipping_required\":true,\"shipping_taxable\":true,\"shipping_class\":\"\",\"shipping_class_id\":0,\"reviews_allowed\":false,\"average_rating\":\"0.00\",\"rating_count\":0,\"upsell_ids\":[],\"cross_sell_ids\":[],\"parent_id\":11924,\"purchase_note\":\"\",\"categories\":[],\"brands\":[],\"tags\":[],\"images\":[{\"id\":11958,\"date_created\":\"2025-04-24T06:07:46\",\"date_created_gmt\":\"2025-04-24T06:07:46\",\"date_modified\":\"2025-04-24T06:07:46\",\"date_modified_gmt\":\"2025-04-24T06:07:46\",\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S6ab0a6aabea74ab3b023e5d897ab05778.webp\",\"name\":\"kf-S6ab0a6aabea74ab3b023e5d897ab05778\",\"alt\":\"\",\"srcset\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S6ab0a6aabea74ab3b023e5d897ab05778.webp 1000w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S6ab0a6aabea74ab3b023e5d897ab05778-300x300.webp 300w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S6ab0a6aabea74ab3b023e5d897ab05778-150x150.webp 150w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S6ab0a6aabea74ab3b023e5d897ab05778-768x768.webp 768w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S6ab0a6aabea74ab3b023e5d897ab05778-324x324.webp 324w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S6ab0a6aabea74ab3b023e5d897ab05778-416x416.webp 416w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S6ab0a6aabea74ab3b023e5d897ab05778-100x100.webp 100w\",\"sizes\":\"(max-width: 1000px) 100vw, 1000px\",\"thumbnail\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S6ab0a6aabea74ab3b023e5d897ab05778-324x324.webp\"}],\"attributes\":[{\"id\":2,\"name\":\"lenses color\",\"slug\":\"pa_lenses-color\",\"option\":\"Blue\"}],\"default_attributes\":[],\"variations\":[],\"grouped_products\":[],\"menu_order\":6,\"price_html\":\"<span class=\\\"woocommerce-Price-amount amount\\\"><bdi><span class=\\\"woocommerce-Price-currencySymbol\\\">&#36;<\\/span>10.27<\\/bdi><\\/span>\",\"related_ids\":[],\"meta_data\":[{\"id\":169161,\"key\":\"_vi_wad_aliexpress_variation_id\",\"value\":\"12000030628131443\"},{\"id\":169162,\"key\":\"_vi_wad_aliexpress_variation_attr\",\"value\":\"73:193#Blue\"},{\"id\":176371,\"key\":\"_wc_gla_synced_at\",\"value\":\"1765040852\"},{\"id\":176372,\"key\":\"_wc_gla_sync_status\",\"value\":\"synced\"},{\"id\":176373,\"key\":\"_wc_gla_google_ids\",\"value\":{\"US\":\"online:en:US:gla_11931\"}},{\"id\":267822,\"key\":\"_wc_gla_mc_status\",\"value\":\"approved\"}],\"stock_status\":\"instock\",\"has_options\":false,\"post_password\":\"\",\"global_unique_id\":\"\",\"google_listings_and_ads__channel_visibility\":{\"is_visible\":true,\"channel_visibility\":\"sync-and-show\",\"sync_status\":\"synced\",\"issues\":[]},\"_links\":{\"self\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/products\\/11931\",\"targetHints\":{\"allow\":[\"GET\",\"POST\",\"PUT\",\"PATCH\",\"DELETE\"]}}],\"collection\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/products\"}],\"up\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/products\\/11924\"}]}}
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [date] => Sat, 06 Dec 2025 17:07:47 GMT
+                                    [content-type] => application/json;charset=UTF-8
+                                    [set-cookie] => acw_tc=1a16d6fe17650408675224004e6e88475cab69e5cf70d61ca368bb59568aef;path=/;HttpOnly;Max-Age=1800
+                                    [vary] => Array
+                                        (
+                                            [0] => Origin
+                                            [1] => Access-Control-Request-Method
+                                            [2] => Access-Control-Request-Headers
+                                        )
+
+                                    [x-request-id] => d80e6e62f1fa4ee2838c4d57dbe81904
+                                    [x-trace-id] => b865b97532304e0eba41c19a79e0b9a3
+                                    [access-control-allow-origin] => *
+                                    [access-control-allow-headers] => User-Agent,Origin,Cache-Control,Content-type,Date,Server,withCredentials,AccessToken,username,offlineticket,Authorization
+                                    [access-control-allow-credentials] => true
+                                    [access-control-allow-methods] => GET, POST, PUT, DELETE, OPTIONS, HEAD
+                                )
+
+                        )
+
+                    [Body] => {"code":"100000","data":null,"msg":"success"}
+                )
+
+        )
+
+)
+2025-12-06T17:07:48+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => 3a1fc06be7ec35742c04e301da7ddb52
+            [Date] => Dec 6, 2025 @ 17:07
+            [URL] => https://www.yoycol.com/api/store/webhook/woocommerce/product?storeId=45959
+            [Duration] => 0.91645
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/10.3.6 Hookshot (WordPress/6.9)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ggbe.groovygallerydesigns.com/
+                            [X-WC-Webhook-Topic] => product.updated
+                            [X-WC-Webhook-Resource] => product
+                            [X-WC-Webhook-Event] => updated
+                            [X-WC-Webhook-Signature] => TnIO5Rak9dOZaPslc4qM1wT8xHOT0PwJJ82OQo2STEs=
+                            [X-WC-Webhook-ID] => 33
+                            [X-WC-Webhook-Delivery-ID] => 3a1fc06be7ec35742c04e301da7ddb52
+                        )
+
+                )
+
+            [Body] => {\"id\":10615,\"name\":\"Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events - Dark Blue\",\"slug\":\"vintage-triangle-diamond-shaped-sunglasses-for-women-men-rimless-sun-glasses-retro-rave-party-halloween-eyeglasses-dark-blue\",\"permalink\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/product\\/vibrant-festival-and-rave-sunglasses-bold-colored-shades-for-edm-events\\/?attribute_pa_lenses-color=dark-blue\",\"date_created\":\"2025-04-14T02:17:56\",\"date_created_gmt\":\"2025-04-14T02:17:56\",\"date_modified\":\"2025-12-06T17:07:22\",\"date_modified_gmt\":\"2025-12-06T17:07:22\",\"type\":\"variation\",\"status\":\"publish\",\"featured\":false,\"catalog_visibility\":\"visible\",\"description\":\"\",\"short_description\":\"\",\"sku\":\"3256808071924257-dark-blue\",\"price\":\"5.73\",\"regular_price\":\"5.73\",\"sale_price\":\"\",\"date_on_sale_from\":null,\"date_on_sale_from_gmt\":null,\"date_on_sale_to\":null,\"date_on_sale_to_gmt\":null,\"on_sale\":false,\"purchasable\":true,\"total_sales\":\"0\",\"virtual\":false,\"downloadable\":false,\"downloads\":[],\"download_limit\":-1,\"download_expiry\":-1,\"external_url\":\"\",\"button_text\":\"\",\"tax_status\":\"taxable\",\"tax_class\":\"\",\"manage_stock\":true,\"stock_quantity\":9998,\"backorders\":\"no\",\"backorders_allowed\":false,\"backordered\":false,\"low_stock_amount\":null,\"sold_individually\":false,\"weight\":\"\",\"dimensions\":{\"length\":\"\",\"width\":\"\",\"height\":\"\"},\"shipping_required\":true,\"shipping_taxable\":true,\"shipping_class\":\"\",\"shipping_class_id\":0,\"reviews_allowed\":false,\"average_rating\":\"0.00\",\"rating_count\":0,\"upsell_ids\":[],\"cross_sell_ids\":[],\"parent_id\":10596,\"purchase_note\":\"\",\"categories\":[],\"brands\":[],\"tags\":[],\"images\":[{\"id\":10705,\"date_created\":\"2025-04-14T02:18:26\",\"date_created_gmt\":\"2025-04-14T02:18:26\",\"date_modified\":\"2025-04-14T02:18:26\",\"date_modified_gmt\":\"2025-04-14T02:18:26\",\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S9a0619e1ca5f435fb925822802d6ae74Z.webp\",\"name\":\"kf-S9a0619e1ca5f435fb925822802d6ae74Z\",\"alt\":\"\",\"srcset\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S9a0619e1ca5f435fb925822802d6ae74Z.webp 1000w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S9a0619e1ca5f435fb925822802d6ae74Z-300x300.webp 300w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S9a0619e1ca5f435fb925822802d6ae74Z-150x150.webp 150w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S9a0619e1ca5f435fb925822802d6ae74Z-768x768.webp 768w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S9a0619e1ca5f435fb925822802d6ae74Z-324x324.webp 324w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S9a0619e1ca5f435fb925822802d6ae74Z-416x416.webp 416w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S9a0619e1ca5f435fb925822802d6ae74Z-100x100.webp 100w\",\"sizes\":\"(max-width: 1000px) 100vw, 1000px\",\"thumbnail\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S9a0619e1ca5f435fb925822802d6ae74Z-324x324.webp\"}],\"attributes\":[{\"id\":2,\"name\":\"lenses color\",\"slug\":\"pa_lenses-color\",\"option\":\"Dark Blue\"}],\"default_attributes\":[],\"variations\":[],\"grouped_products\":[],\"menu_order\":10,\"price_html\":\"<span class=\\\"woocommerce-Price-amount amount\\\"><bdi><span class=\\\"woocommerce-Price-currencySymbol\\\">&#36;<\\/span>5.73<\\/bdi><\\/span>\",\"related_ids\":[],\"meta_data\":[{\"id\":148024,\"key\":\"_vi_wad_aliexpress_variation_id\",\"value\":\"12000044394481586\"},{\"id\":148025,\"key\":\"_vi_wad_aliexpress_variation_attr\",\"value\":\"73:29#Dark Blue\"},{\"id\":174674,\"key\":\"_wc_gla_synced_at\",\"value\":\"1765040853\"},{\"id\":174675,\"key\":\"_wc_gla_sync_status\",\"value\":\"synced\"},{\"id\":174676,\"key\":\"_wc_gla_google_ids\",\"value\":{\"US\":\"online:en:US:gla_10615\"}},{\"id\":267274,\"key\":\"_wc_gla_mc_status\",\"value\":\"approved\"}],\"stock_status\":\"instock\",\"has_options\":false,\"post_password\":\"\",\"global_unique_id\":\"\",\"google_listings_and_ads__channel_visibility\":{\"is_visible\":true,\"channel_visibility\":\"sync-and-show\",\"sync_status\":\"synced\",\"issues\":[]},\"_links\":{\"self\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/products\\/10615\",\"targetHints\":{\"allow\":[\"GET\",\"POST\",\"PUT\",\"PATCH\",\"DELETE\"]}}],\"collection\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/products\"}],\"up\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/products\\/10596\"}]}}
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [date] => Sat, 06 Dec 2025 17:07:48 GMT
+                                    [content-type] => application/json;charset=UTF-8
+                                    [set-cookie] => acw_tc=1a16d6fe17650408684788137e6e9c295b90f9a6887a28156b4e4ecbb0b11e;path=/;HttpOnly;Max-Age=1800
+                                    [vary] => Array
+                                        (
+                                            [0] => Origin
+                                            [1] => Access-Control-Request-Method
+                                            [2] => Access-Control-Request-Headers
+                                        )
+
+                                    [x-request-id] => e4eeb574d1794627a27024b6eb82cb5c
+                                    [x-trace-id] => 2a56c7783443484d80aa92e139853220
+                                    [access-control-allow-origin] => *
+                                    [access-control-allow-headers] => User-Agent,Origin,Cache-Control,Content-type,Date,Server,withCredentials,AccessToken,username,offlineticket,Authorization
+                                    [access-control-allow-credentials] => true
+                                    [access-control-allow-methods] => GET, POST, PUT, DELETE, OPTIONS, HEAD
+                                )
+
+                        )
+
+                    [Body] => {"code":"100000","data":null,"msg":"success"}
+                )
+
+        )
+
+)
+2025-12-06T17:07:49+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => e2c21340b918593c18b40cbe6093964c
+            [Date] => Dec 6, 2025 @ 17:07
+            [URL] => https://www.yoycol.com/api/store/webhook/woocommerce/product?storeId=45959
+            [Duration] => 0.887
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/10.3.6 Hookshot (WordPress/6.9)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ggbe.groovygallerydesigns.com/
+                            [X-WC-Webhook-Topic] => product.updated
+                            [X-WC-Webhook-Resource] => product
+                            [X-WC-Webhook-Event] => updated
+                            [X-WC-Webhook-Signature] => xEkCxccFXt3ssEb23QRqz576ksQJ/b/Qb902EhQHHEk=
+                            [X-WC-Webhook-ID] => 33
+                            [X-WC-Webhook-Delivery-ID] => e2c21340b918593c18b40cbe6093964c
+                        )
+
+                )
+
+            [Body] => {\"id\":10613,\"name\":\"Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events - Dark Purple\",\"slug\":\"vintage-triangle-diamond-shaped-sunglasses-for-women-men-rimless-sun-glasses-retro-rave-party-halloween-eyeglasses-dark-purple\",\"permalink\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/product\\/vibrant-festival-and-rave-sunglasses-bold-colored-shades-for-edm-events\\/?attribute_pa_lenses-color=dark-purple\",\"date_created\":\"2025-04-14T02:17:55\",\"date_created_gmt\":\"2025-04-14T02:17:55\",\"date_modified\":\"2025-12-06T17:07:22\",\"date_modified_gmt\":\"2025-12-06T17:07:22\",\"type\":\"variation\",\"status\":\"publish\",\"featured\":false,\"catalog_visibility\":\"visible\",\"description\":\"\",\"short_description\":\"\",\"sku\":\"3256808071924257-dark-purple\",\"price\":\"5.86\",\"regular_price\":\"5.86\",\"sale_price\":\"\",\"date_on_sale_from\":null,\"date_on_sale_from_gmt\":null,\"date_on_sale_to\":null,\"date_on_sale_to_gmt\":null,\"on_sale\":false,\"purchasable\":true,\"total_sales\":\"0\",\"virtual\":false,\"downloadable\":false,\"downloads\":[],\"download_limit\":-1,\"download_expiry\":-1,\"external_url\":\"\",\"button_text\":\"\",\"tax_status\":\"taxable\",\"tax_class\":\"\",\"manage_stock\":true,\"stock_quantity\":998,\"backorders\":\"no\",\"backorders_allowed\":false,\"backordered\":false,\"low_stock_amount\":null,\"sold_individually\":false,\"weight\":\"\",\"dimensions\":{\"length\":\"\",\"width\":\"\",\"height\":\"\"},\"shipping_required\":true,\"shipping_taxable\":true,\"shipping_class\":\"\",\"shipping_class_id\":0,\"reviews_allowed\":false,\"average_rating\":\"0.00\",\"rating_count\":0,\"upsell_ids\":[],\"cross_sell_ids\":[],\"parent_id\":10596,\"purchase_note\":\"\",\"categories\":[],\"brands\":[],\"tags\":[],\"images\":[{\"id\":10704,\"date_created\":\"2025-04-14T02:18:25\",\"date_created_gmt\":\"2025-04-14T02:18:25\",\"date_modified\":\"2025-04-14T02:18:25\",\"date_modified_gmt\":\"2025-04-14T02:18:25\",\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S6621d953e7144e3cbe0652fbdae3a1b3O.webp\",\"name\":\"kf-S6621d953e7144e3cbe0652fbdae3a1b3O\",\"alt\":\"\",\"srcset\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S6621d953e7144e3cbe0652fbdae3a1b3O.webp 1000w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S6621d953e7144e3cbe0652fbdae3a1b3O-300x300.webp 300w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S6621d953e7144e3cbe0652fbdae3a1b3O-150x150.webp 150w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S6621d953e7144e3cbe0652fbdae3a1b3O-768x768.webp 768w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S6621d953e7144e3cbe0652fbdae3a1b3O-324x324.webp 324w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S6621d953e7144e3cbe0652fbdae3a1b3O-416x416.webp 416w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S6621d953e7144e3cbe0652fbdae3a1b3O-100x100.webp 100w\",\"sizes\":\"(max-width: 1000px) 100vw, 1000px\",\"thumbnail\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S6621d953e7144e3cbe0652fbdae3a1b3O-324x324.webp\"}],\"attributes\":[{\"id\":2,\"name\":\"lenses color\",\"slug\":\"pa_lenses-color\",\"option\":\"Dark Purple\"}],\"default_attributes\":[],\"variations\":[],\"grouped_products\":[],\"menu_order\":9,\"price_html\":\"<span class=\\\"woocommerce-Price-amount amount\\\"><bdi><span class=\\\"woocommerce-Price-currencySymbol\\\">&#36;<\\/span>5.86<\\/bdi><\\/span>\",\"related_ids\":[],\"meta_data\":[{\"id\":148000,\"key\":\"_vi_wad_aliexpress_variation_id\",\"value\":\"12000044394481585\"},{\"id\":148001,\"key\":\"_vi_wad_aliexpress_variation_attr\",\"value\":\"73:496#Dark Purple\"},{\"id\":174671,\"key\":\"_wc_gla_synced_at\",\"value\":\"1765040854\"},{\"id\":174672,\"key\":\"_wc_gla_sync_status\",\"value\":\"synced\"},{\"id\":174673,\"key\":\"_wc_gla_google_ids\",\"value\":{\"US\":\"online:en:US:gla_10613\"}},{\"id\":267273,\"key\":\"_wc_gla_mc_status\",\"value\":\"approved\"}],\"stock_status\":\"instock\",\"has_options\":false,\"post_password\":\"\",\"global_unique_id\":\"\",\"google_listings_and_ads__channel_visibility\":{\"is_visible\":true,\"channel_visibility\":\"sync-and-show\",\"sync_status\":\"synced\",\"issues\":[]},\"_links\":{\"self\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/products\\/10613\",\"targetHints\":{\"allow\":[\"GET\",\"POST\",\"PUT\",\"PATCH\",\"DELETE\"]}}],\"collection\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/products\"}],\"up\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/products\\/10596\"}]}}
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [date] => Sat, 06 Dec 2025 17:07:49 GMT
+                                    [content-type] => application/json;charset=UTF-8
+                                    [set-cookie] => acw_tc=1a16d6fe17650408694035934e6ebecd0cb5865b03551db394503cf02b2825;path=/;HttpOnly;Max-Age=1800
+                                    [vary] => Array
+                                        (
+                                            [0] => Origin
+                                            [1] => Access-Control-Request-Method
+                                            [2] => Access-Control-Request-Headers
+                                        )
+
+                                    [x-request-id] => 2c7299ce58684237811c35f6bcd288fd
+                                    [x-trace-id] => 44ffb61f540643a48ff79da82a09ebd3
+                                    [access-control-allow-origin] => *
+                                    [access-control-allow-headers] => User-Agent,Origin,Cache-Control,Content-type,Date,Server,withCredentials,AccessToken,username,offlineticket,Authorization
+                                    [access-control-allow-credentials] => true
+                                    [access-control-allow-methods] => GET, POST, PUT, DELETE, OPTIONS, HEAD
+                                )
+
+                        )
+
+                    [Body] => {"code":"100000","data":null,"msg":"success"}
+                )
+
+        )
+
+)
+2025-12-06T17:07:50+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => c044db7a0c3f0820594dc78dcfc35670
+            [Date] => Dec 6, 2025 @ 17:07
+            [URL] => https://www.yoycol.com/api/store/webhook/woocommerce/product?storeId=45959
+            [Duration] => 1.13536
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/10.3.6 Hookshot (WordPress/6.9)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ggbe.groovygallerydesigns.com/
+                            [X-WC-Webhook-Topic] => product.updated
+                            [X-WC-Webhook-Resource] => product
+                            [X-WC-Webhook-Event] => updated
+                            [X-WC-Webhook-Signature] => y6mDYmAAeuTaZdZwcOSP6+ruxBfOeujzt0FijWc/eM8=
+                            [X-WC-Webhook-ID] => 33
+                            [X-WC-Webhook-Delivery-ID] => c044db7a0c3f0820594dc78dcfc35670
+                        )
+
+                )
+
+            [Body] => {\"id\":10495,\"name\":\"Colorful Heart-Shaped Festival Sunglasses with Rhinestone Dangles for Rave Parties\",\"slug\":\"kammpt-1-2-pairs-heart-shaped-sunglasses-with-rhinestones-women-fashion-rimless-rave-shades-trendy-original-design-sun-glasses-7\",\"permalink\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/product\\/colorful-heart-shaped-festival-sunglasses-with-rhinestone-dangles-for-rave-parties\\/?attribute_pa_lenses-color=green&attribute_pa_frame-color=without-case\",\"date_created\":\"2025-04-14T02:17:08\",\"date_created_gmt\":\"2025-04-14T02:17:08\",\"date_modified\":\"2025-12-06T17:07:22\",\"date_modified_gmt\":\"2025-12-06T17:07:22\",\"type\":\"variation\",\"status\":\"publish\",\"featured\":false,\"catalog_visibility\":\"visible\",\"description\":\"\",\"short_description\":\"\",\"sku\":\"3256808072094685-green-without-case\",\"price\":\"5.16\",\"regular_price\":\"5.16\",\"sale_price\":\"\",\"date_on_sale_from\":null,\"date_on_sale_from_gmt\":null,\"date_on_sale_to\":null,\"date_on_sale_to_gmt\":null,\"on_sale\":false,\"purchasable\":true,\"total_sales\":\"0\",\"virtual\":false,\"downloadable\":false,\"downloads\":[],\"download_limit\":-1,\"download_expiry\":-1,\"external_url\":\"\",\"button_text\":\"\",\"tax_status\":\"taxable\",\"tax_class\":\"\",\"manage_stock\":true,\"stock_quantity\":16,\"backorders\":\"no\",\"backorders_allowed\":false,\"backordered\":false,\"low_stock_amount\":null,\"sold_individually\":false,\"weight\":\"\",\"dimensions\":{\"length\":\"\",\"width\":\"\",\"height\":\"\"},\"shipping_required\":true,\"shipping_taxable\":true,\"shipping_class\":\"\",\"shipping_class_id\":0,\"reviews_allowed\":false,\"average_rating\":\"0.00\",\"rating_count\":0,\"upsell_ids\":[],\"cross_sell_ids\":[],\"parent_id\":10487,\"purchase_note\":\"\",\"categories\":[],\"brands\":[],\"tags\":[],\"images\":[{\"id\":10520,\"date_created\":\"2025-04-14T02:17:17\",\"date_created_gmt\":\"2025-04-14T02:17:17\",\"date_modified\":\"2025-04-14T02:17:17\",\"date_modified_gmt\":\"2025-04-14T02:17:17\",\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S25d4288d535e4a0b940eaed2f89365d4W.webp\",\"name\":\"kf-S25d4288d535e4a0b940eaed2f89365d4W\",\"alt\":\"\",\"srcset\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S25d4288d535e4a0b940eaed2f89365d4W.webp 800w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S25d4288d535e4a0b940eaed2f89365d4W-300x300.webp 300w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S25d4288d535e4a0b940eaed2f89365d4W-150x150.webp 150w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S25d4288d535e4a0b940eaed2f89365d4W-768x768.webp 768w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S25d4288d535e4a0b940eaed2f89365d4W-324x324.webp 324w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S25d4288d535e4a0b940eaed2f89365d4W-416x416.webp 416w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S25d4288d535e4a0b940eaed2f89365d4W-100x100.webp 100w\",\"sizes\":\"(max-width: 800px) 100vw, 800px\",\"thumbnail\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/kf-S25d4288d535e4a0b940eaed2f89365d4W-324x324.webp\"}],\"attributes\":[{\"id\":2,\"name\":\"lenses color\",\"slug\":\"pa_lenses-color\",\"option\":\"Green\"},{\"id\":3,\"name\":\"frame color\",\"slug\":\"pa_frame-color\",\"option\":\"without case\"}],\"default_attributes\":[],\"variations\":[],\"grouped_products\":[],\"menu_order\":7,\"price_html\":\"<span class=\\\"woocommerce-Price-amount amount\\\"><bdi><span class=\\\"woocommerce-Price-currencySymbol\\\">&#36;<\\/span>5.16<\\/bdi><\\/span>\",\"related_ids\":[],\"meta_data\":[{\"id\":146231,\"key\":\"_vi_wad_aliexpress_variation_id\",\"value\":\"12000044396004643\"},{\"id\":146232,\"key\":\"_vi_wad_aliexpress_variation_attr\",\"value\":\"73:496#green;71:100009342#without case\"},{\"id\":174463,\"key\":\"_wc_gla_synced_at\",\"value\":\"1765040855\"},{\"id\":174464,\"key\":\"_wc_gla_sync_status\",\"value\":\"synced\"},{\"id\":174465,\"key\":\"_wc_gla_google_ids\",\"value\":{\"US\":\"online:en:US:gla_10495\"}},{\"id\":267209,\"key\":\"_wc_gla_mc_status\",\"value\":\"approved\"}],\"stock_status\":\"instock\",\"has_options\":false,\"post_password\":\"\",\"global_unique_id\":\"\",\"google_listings_and_ads__channel_visibility\":{\"is_visible\":true,\"channel_visibility\":\"sync-and-show\",\"sync_status\":\"synced\",\"issues\":[]},\"_links\":{\"self\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/products\\/10495\",\"targetHints\":{\"allow\":[\"GET\",\"POST\",\"PUT\",\"PATCH\",\"DELETE\"]}}],\"collection\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/products\"}],\"up\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/products\\/10487\"}]}}
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [date] => Sat, 06 Dec 2025 17:07:50 GMT
+                                    [content-type] => application/json;charset=UTF-8
+                                    [set-cookie] => acw_tc=1a16d6fe17650408706198561e6ecf71a7c79dd5f37f0afb23872e663ccb11;path=/;HttpOnly;Max-Age=1800
+                                    [vary] => Array
+                                        (
+                                            [0] => Origin
+                                            [1] => Access-Control-Request-Method
+                                            [2] => Access-Control-Request-Headers
+                                        )
+
+                                    [x-request-id] => 8ffc828a226d499a84da4a353112318f
+                                    [x-trace-id] => 9fc4c42778724443aa7a86d4430c3ff7
+                                    [access-control-allow-origin] => *
+                                    [access-control-allow-headers] => User-Agent,Origin,Cache-Control,Content-type,Date,Server,withCredentials,AccessToken,username,offlineticket,Authorization
+                                    [access-control-allow-credentials] => true
+                                    [access-control-allow-methods] => GET, POST, PUT, DELETE, OPTIONS, HEAD
+                                )
+
+                        )
+
+                    [Body] => {"code":"100000","data":null,"msg":"success"}
+                )
+
+        )
+
+)
+2025-12-06T17:07:51+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => 004532c33ac1873436d713a25925fc4b
+            [Date] => Dec 6, 2025 @ 17:07
+            [URL] => https://www.yoycol.com/api/store/webhook/woocommerce/product?storeId=45959
+            [Duration] => 0.84479
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/10.3.6 Hookshot (WordPress/6.9)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ggbe.groovygallerydesigns.com/
+                            [X-WC-Webhook-Topic] => product.updated
+                            [X-WC-Webhook-Resource] => product
+                            [X-WC-Webhook-Event] => updated
+                            [X-WC-Webhook-Signature] => 7bdjZBTY9K6QqUtdCpaQsjO2Y5SJdhy/Otn/soxc1/4=
+                            [X-WC-Webhook-ID] => 33
+                            [X-WC-Webhook-Delivery-ID] => 004532c33ac1873436d713a25925fc4b
+                        )
+
+                )
+
+            [Body] => {\"id\":8258,\"name\":\"Vibrant Star-Shaped Festival Sunglasses for Rave and Music Festivals\",\"slug\":\"star-shape-sun-glasses-funny-pentagram-eyewear-eyeglasses-christmas-decoration-party-glasses-rimless-sunglasses-driver-goggles-6\",\"permalink\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/product\\/vibrant-star-shaped-festival-sunglasses-for-rave-and-music-festivals\\/?attribute_pa_lenses-color=blue&attribute_pa_frame-color=other\",\"date_created\":\"2024-12-21T05:48:03\",\"date_created_gmt\":\"2024-12-21T05:48:03\",\"date_modified\":\"2025-12-06T17:07:23\",\"date_modified_gmt\":\"2025-12-06T17:07:23\",\"type\":\"variation\",\"status\":\"publish\",\"featured\":false,\"catalog_visibility\":\"visible\",\"description\":\"\",\"short_description\":\"\",\"sku\":\"3256803484237178-blue-other\",\"price\":\"8.52\",\"regular_price\":\"8.52\",\"sale_price\":\"\",\"date_on_sale_from\":null,\"date_on_sale_from_gmt\":null,\"date_on_sale_to\":null,\"date_on_sale_to_gmt\":null,\"on_sale\":false,\"purchasable\":true,\"total_sales\":\"0\",\"virtual\":false,\"downloadable\":false,\"downloads\":[],\"download_limit\":-1,\"download_expiry\":-1,\"external_url\":\"\",\"button_text\":\"\",\"tax_status\":\"taxable\",\"tax_class\":\"\",\"manage_stock\":true,\"stock_quantity\":23,\"backorders\":\"no\",\"backorders_allowed\":false,\"backordered\":false,\"low_stock_amount\":null,\"sold_individually\":false,\"weight\":\"\",\"dimensions\":{\"length\":\"\",\"width\":\"\",\"height\":\"\"},\"shipping_required\":true,\"shipping_taxable\":true,\"shipping_class\":\"\",\"shipping_class_id\":0,\"reviews_allowed\":false,\"average_rating\":\"0.00\",\"rating_count\":0,\"upsell_ids\":[],\"cross_sell_ids\":[],\"parent_id\":8251,\"purchase_note\":\"\",\"categories\":[],\"brands\":[],\"tags\":[],\"images\":[{\"id\":8289,\"date_created\":\"2024-12-21T05:48:10\",\"date_created_gmt\":\"2024-12-21T05:48:10\",\"date_modified\":\"2024-12-21T05:48:10\",\"date_modified_gmt\":\"2024-12-21T05:48:10\",\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2024\\/12\\/kf-H157d8a91963346d9bce2f843a7f25484h.webp\",\"name\":\"kf-H157d8a91963346d9bce2f843a7f25484h\",\"alt\":\"\",\"srcset\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2024\\/12\\/kf-H157d8a91963346d9bce2f843a7f25484h.webp 1000w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2024\\/12\\/kf-H157d8a91963346d9bce2f843a7f25484h-324x324.webp 324w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2024\\/12\\/kf-H157d8a91963346d9bce2f843a7f25484h-100x100.webp 100w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2024\\/12\\/kf-H157d8a91963346d9bce2f843a7f25484h-416x416.webp 416w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2024\\/12\\/kf-H157d8a91963346d9bce2f843a7f25484h-300x300.webp 300w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2024\\/12\\/kf-H157d8a91963346d9bce2f843a7f25484h-150x150.webp 150w, https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2024\\/12\\/kf-H157d8a91963346d9bce2f843a7f25484h-768x768.webp 768w\",\"sizes\":\"(max-width: 1000px) 100vw, 1000px\",\"thumbnail\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2024\\/12\\/kf-H157d8a91963346d9bce2f843a7f25484h-324x324.webp\"}],\"attributes\":[{\"id\":2,\"name\":\"lenses color\",\"slug\":\"pa_lenses-color\",\"option\":\"Blue\"},{\"id\":3,\"name\":\"frame color\",\"slug\":\"pa_frame-color\",\"option\":\"other\"}],\"default_attributes\":[],\"variations\":[],\"grouped_products\":[],\"menu_order\":6,\"price_html\":\"<span class=\\\"woocommerce-Price-amount amount\\\"><bdi><span class=\\\"woocommerce-Price-currencySymbol\\\">&#36;<\\/span>8.52<\\/bdi><\\/span>\",\"related_ids\":[],\"meta_data\":[{\"id\":115598,\"key\":\"_vi_wad_aliexpress_variation_id\",\"value\":\"12000026733774349\"},{\"id\":115599,\"key\":\"_vi_wad_aliexpress_variation_attr\",\"value\":\"73:366#blue;71:100009342\"},{\"id\":174183,\"key\":\"_wc_gla_synced_at\",\"value\":\"1765040856\"},{\"id\":174184,\"key\":\"_wc_gla_sync_status\",\"value\":\"synced\"},{\"id\":174185,\"key\":\"_wc_gla_google_ids\",\"value\":{\"US\":\"online:en:US:gla_8258\"}},{\"id\":269604,\"key\":\"_wc_gla_mc_status\",\"value\":\"approved\"}],\"stock_status\":\"instock\",\"has_options\":false,\"post_password\":\"\",\"global_unique_id\":\"\",\"google_listings_and_ads__channel_visibility\":{\"is_visible\":true,\"channel_visibility\":\"sync-and-show\",\"sync_status\":\"synced\",\"issues\":[]},\"_links\":{\"self\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/products\\/8258\",\"targetHints\":{\"allow\":[\"GET\",\"POST\",\"PUT\",\"PATCH\",\"DELETE\"]}}],\"collection\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/products\"}],\"up\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/products\\/8251\"}]}}
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [date] => Sat, 06 Dec 2025 17:07:51 GMT
+                                    [content-type] => application/json;charset=UTF-8
+                                    [set-cookie] => acw_tc=1a16d6fe17650408714986328e6e9345bd98c255cf2b5074ec2fbbeb56a6b5;path=/;HttpOnly;Max-Age=1800
+                                    [vary] => Array
+                                        (
+                                            [0] => Origin
+                                            [1] => Access-Control-Request-Method
+                                            [2] => Access-Control-Request-Headers
+                                        )
+
+                                    [x-request-id] => f4d823dabce445b182d32c193d13102a
+                                    [x-trace-id] => 6434e97c55de481aa2a13f0f829f4617
+                                    [access-control-allow-origin] => *
+                                    [access-control-allow-headers] => User-Agent,Origin,Cache-Control,Content-type,Date,Server,withCredentials,AccessToken,username,offlineticket,Authorization
+                                    [access-control-allow-credentials] => true
+                                    [access-control-allow-methods] => GET, POST, PUT, DELETE, OPTIONS, HEAD
+                                )
+
+                        )
+
+                    [Body] => {"code":"100000","data":null,"msg":"success"}
+                )
+
+        )
+
+)
+2025-12-06T17:07:52+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => 3a532c4ee3a3958cc0832ffd30a205c8
+            [Date] => Dec 6, 2025 @ 17:07
+            [URL] => https://api-prod.printify.com/v1/callbacks/woo/orders/created/21320925
+            [Duration] => 1.12553
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/10.3.6 Hookshot (WordPress/6.9)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ggbe.groovygallerydesigns.com/
+                            [X-WC-Webhook-Topic] => action.woocommerce_order_status_processing
+                            [X-WC-Webhook-Resource] => action
+                            [X-WC-Webhook-Event] => woocommerce_order_status_processing
+                            [X-WC-Webhook-Signature] => F/qyDVMC/Mki4k+VYtf8sypyRh5SK76qUCQsE2OktzM=
+                            [X-WC-Webhook-ID] => 29
+                            [X-WC-Webhook-Delivery-ID] => 3a532c4ee3a3958cc0832ffd30a205c8
+                        )
+
+                )
+
+            [Body] => {\"action\":\"woocommerce_order_status_processing\",\"arg\":13164}
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [date] => Sat, 06 Dec 2025 17:07:52 GMT
+                                    [content-type] => application/json
+                                    [cf-ray] => 9a9d61c85ddde58e-ATL
+                                    [access-control-allow-origin] => *
+                                    [access-control-expose-headers] => X-AB-Test-Token, X-Total-Count, X-Ipqs-Request-Id, X-Pfy-Currency
+                                    [cache-control] => no-cache, private
+                                    [content-encoding] => gzip
+                                    [x-ab-test-token] => 57cbb349-ded3-48ae-a570-1d7f15b0876f
+                                    [x-content-type-options] => nosniff
+                                    [x-dns-prefetch-control] => off
+                                    [x-pfy-correlation-id] => e80ece0e-b000-4aee-abbb-9ad883b1c59a
+                                    [x-ratelimit-limit] => 4000
+                                    [x-ratelimit-remaining] => 3999
+                                    [x-xss-protection] => 1; mode=block
+                                    [vary] => accept-encoding
+                                    [cf-cache-status] => DYNAMIC
+                                    [set-cookie] => __cf_bm=vS9JhVfHEv8tj2sZ5uILvw6TBrrYnlojrKz.R4iIyT8-1765040872-1.0.1.1-qT8ubT3RYmctJXo4P6zeMBYUI_ijr91MQ0rt.EShko84c..5roqviiyWytEWr6UrAao1u16..oYmzGpRrg.O0FNBzWqSxdWimA95PeZHVs4; path=/; expires=Sat, 06-Dec-25 17:37:52 GMT; domain=.printify.com; HttpOnly; Secure; SameSite=None
+                                    [server] => cloudflare
+                                    [alt-svc] => h3=":443"; ma=86400
+                                )
+
+                        )
+
+                    [Body] => {"error":"OrderDoesNotContainPrintifyItemsException"}
+                )
+
+        )
+
+)
+2025-12-06T17:07:53+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => 1d46310c3c67a95332655eaa343d5743
+            [Date] => Dec 6, 2025 @ 17:07
+            [URL] => https://api-prod.printify.com/v1/callbacks/woo/orders/created/20535997
+            [Duration] => 0.28429
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/10.3.6 Hookshot (WordPress/6.9)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ggbe.groovygallerydesigns.com/
+                            [X-WC-Webhook-Topic] => action.woocommerce_order_status_processing
+                            [X-WC-Webhook-Resource] => action
+                            [X-WC-Webhook-Event] => woocommerce_order_status_processing
+                            [X-WC-Webhook-Signature] => Gj38r1+zOL45IbnwPPtVnh77Z/WxJgVXRj6/fshXpCE=
+                            [X-WC-Webhook-ID] => 14
+                            [X-WC-Webhook-Delivery-ID] => 1d46310c3c67a95332655eaa343d5743
+                        )
+
+                )
+
+            [Body] => {\"action\":\"woocommerce_order_status_processing\",\"arg\":13164}
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [date] => Sat, 06 Dec 2025 17:07:53 GMT
+                                    [content-type] => application/json
+                                    [cf-ray] => 9a9d61cf9b1f53d0-ATL
+                                    [access-control-allow-origin] => *
+                                    [access-control-expose-headers] => X-AB-Test-Token, X-Total-Count, X-Ipqs-Request-Id, X-Pfy-Currency
+                                    [cache-control] => no-cache, private
+                                    [content-encoding] => gzip
+                                    [x-ab-test-token] => 39eaeb83-2d89-42d2-94dd-7f3c3fee322b
+                                    [x-content-type-options] => nosniff
+                                    [x-dns-prefetch-control] => off
+                                    [x-pfy-correlation-id] => cfeadd2e-b575-4e05-a028-be9c393e4a9d
+                                    [x-ratelimit-limit] => 4000
+                                    [x-ratelimit-remaining] => 3998
+                                    [x-xss-protection] => 1; mode=block
+                                    [cf-cache-status] => DYNAMIC
+                                    [vary] => accept-encoding
+                                    [set-cookie] => __cf_bm=k4bkT4KWAhwxant43yLRz0hYmK3ZRriljXVpOLP1dho-1765040873-1.0.1.1-oJxzlTJCUCvaN_JGPmHIz8WKdHGxx118TCMOZrQyJmsiwDhVQCFGYB_uq2k0DC1.VUUyq3JEKPUZAMQgvfDPTkOFEkaFA5U0PmlfYE2eVWQ; path=/; expires=Sat, 06-Dec-25 17:37:53 GMT; domain=.printify.com; HttpOnly; Secure; SameSite=None
+                                    [server] => cloudflare
+                                    [alt-svc] => h3=":443"; ma=86400
+                                )
+
+                        )
+
+                    [Body] => {"error":"ShopNotSetException"}
+                )
+
+        )
+
+)
+2025-12-06T17:07:54+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => 0fa91be632a7626cf56ec6913120d53e
+            [Date] => Dec 6, 2025 @ 17:07
+            [URL] => https://api-prod.printify.com/v1/callbacks/woo/orders/created/19372693
+            [Duration] => 0.87915
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/10.3.6 Hookshot (WordPress/6.9)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ggbe.groovygallerydesigns.com/
+                            [X-WC-Webhook-Topic] => action.woocommerce_order_status_processing
+                            [X-WC-Webhook-Resource] => action
+                            [X-WC-Webhook-Event] => woocommerce_order_status_processing
+                            [X-WC-Webhook-Signature] => ntK1rcf//QinwuPSvO5iIb2WJVvNcJeKTW7Lpgq7pbA=
+                            [X-WC-Webhook-ID] => 2
+                            [X-WC-Webhook-Delivery-ID] => 0fa91be632a7626cf56ec6913120d53e
+                        )
+
+                )
+
+            [Body] => {\"action\":\"woocommerce_order_status_processing\",\"arg\":13164}
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [date] => Sat, 06 Dec 2025 17:07:54 GMT
+                                    [content-type] => application/json
+                                    [cf-ray] => 9a9d61d198dd53ba-ATL
+                                    [access-control-allow-origin] => *
+                                    [access-control-expose-headers] => X-AB-Test-Token, X-Total-Count, X-Ipqs-Request-Id, X-Pfy-Currency
+                                    [cache-control] => no-cache, private
+                                    [content-encoding] => gzip
+                                    [x-ab-test-token] => 960f9b0e-05cc-4833-b52d-3fc6d6a4c5d0
+                                    [x-content-type-options] => nosniff
+                                    [x-dns-prefetch-control] => off
+                                    [x-pfy-correlation-id] => 10b1070b-901b-4e2f-b492-6a0f3b511118
+                                    [x-ratelimit-limit] => 4000
+                                    [x-ratelimit-remaining] => 3997
+                                    [x-xss-protection] => 1; mode=block
+                                    [cf-cache-status] => DYNAMIC
+                                    [vary] => accept-encoding
+                                    [set-cookie] => __cf_bm=UucX_2fGPOtRROc9ttk3MMkakeXpL6FzwC5MbNfGdT8-1765040874-1.0.1.1-zqOJBJ9OfUPn8KJhEn_obvajo4lkq2YQJZUq8rIfsLaVLCIGme7f.VTxW_CyeWS9a3AvcMyjySZZRxPmL.StG5qcbYRvWKHsoJTzDKzasqw; path=/; expires=Sat, 06-Dec-25 17:37:54 GMT; domain=.printify.com; HttpOnly; Secure; SameSite=None
+                                    [server] => cloudflare
+                                    [alt-svc] => h3=":443"; ma=86400
+                                )
+
+                        )
+
+                    [Body] => {"error":"ShopNotSetException"}
+                )
+
+        )
+
+)

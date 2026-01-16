@@ -1,0 +1,5 @@
+===== RAW RESPONSE =====
+{"seo_optimized_Alt_tag": "Vibrant psychedelic rave jumpsuit with pink and purple patterns, perfect for festivals, raves, music events, and dance parties."}
+
+===== PARSED RESULT =====
+{'seo_optimized_Alt_tag': 'Vibrant psychedelic rave jumpsuit with pink and purple patterns, perfect for festivals, raves, music events, and dance parties.'}

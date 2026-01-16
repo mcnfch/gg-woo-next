@@ -1,0 +1,7 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_description": "Elevate your festival and rave experience with this futuristic black and white geometric bodysuit. Designed for bold party enthusiasts, this striking outfit features a sleek, form-fitting silhouette with eye-catching, symmetrical patterns that create a visually stunning effect under vibrant festival lights. Perfect for music festivals, dance parties, and rave events, this high-quality, comfortable jumpsuit combines style and performance. Make a statement and stand out in any crowd with this edgy, fashion-forward rave costume that embodies modern rave culture and futuristic aesthetics."
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_description': 'Elevate your festival and rave experience with this futuristic black and white geometric bodysuit. Designed for bold party enthusiasts, this striking outfit features a sleek, form-fitting silhouette with eye-catching, symmetrical patterns that create a visually stunning effect under vibrant festival lights. Perfect for music festivals, dance parties, and rave events, this high-quality, comfortable jumpsuit combines style and performance. Make a statement and stand out in any crowd with this edgy, fashion-forward rave costume that embodies modern rave culture and futuristic aesthetics.'}

@@ -1,0 +1,7 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_description": "Experience the ultimate futuristic cyber rave costume perfect for EDM music festivals, nightclubs, and nightlife events. This neon-lit, sci-fi inspired bodysuit features vibrant LED accents, reflecting the energetic and avant-garde style of modern electronic dance music culture. Stand out in the crowd with this eye-catching, high-tech outfit designed for rave enthusiasts and festival goers seeking a bold, cyberpunk aesthetic. Ideal for rave, electronic music festivals, and nightlife parties, this costume combines innovative fashion with thrilling visual effects for a memorable festival experience."
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_description': 'Experience the ultimate futuristic cyber rave costume perfect for EDM music festivals, nightclubs, and nightlife events. This neon-lit, sci-fi inspired bodysuit features vibrant LED accents, reflecting the energetic and avant-garde style of modern electronic dance music culture. Stand out in the crowd with this eye-catching, high-tech outfit designed for rave enthusiasts and festival goers seeking a bold, cyberpunk aesthetic. Ideal for rave, electronic music festivals, and nightlife parties, this costume combines innovative fashion with thrilling visual effects for a memorable festival experience.'}

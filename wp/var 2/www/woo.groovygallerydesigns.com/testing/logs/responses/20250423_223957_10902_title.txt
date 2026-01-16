@@ -1,0 +1,7 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_title": "Futuristic Cyber Rave Costume - Neon Cyberpunk Festival Outfit for Electronic Dance Music Events"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_title': 'Futuristic Cyber Rave Costume - Neon Cyberpunk Festival Outfit for Electronic Dance Music Events'}

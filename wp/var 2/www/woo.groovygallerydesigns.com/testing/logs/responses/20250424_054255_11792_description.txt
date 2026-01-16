@@ -1,0 +1,8 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_short_description": "Vibrant flame-shaped sunglasses perfect for festivals and raves, designed to enhance your party style with bold, colorful, and eye-catching accessories for music festivals and nightlife events.",
+  "seo_optimized_long_description": "<p>Stand out at festivals and raves with these <strong>unique flame-shaped sunglasses</strong>, adding fiery style and vibrant color to your party look for unforgettable nights.</p>"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_short_description': 'Vibrant flame-shaped sunglasses perfect for festivals and raves, designed to enhance your party style with bold, colorful, and eye-catching accessories for music festivals and nightlife events.', 'seo_optimized_long_description': '<p>Stand out at festivals and raves with these <strong>unique flame-shaped sunglasses</strong>, adding fiery style and vibrant color to your party look for unforgettable nights.</p>'}

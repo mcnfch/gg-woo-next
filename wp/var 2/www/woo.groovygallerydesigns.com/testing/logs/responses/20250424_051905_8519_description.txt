@@ -1,0 +1,8 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_short_description": "Electrifying LED body suit perfect for rave festivals, featuring luminous, glow-in-the-dark patterns. Make a bold fashion statement at any dance event or electronic music festival.",
+  "seo_optimized_long_description": "<p>Stand out with this luminous LED bodysuit, ideal for rave festivals, featuring vibrant glow patterns. Perfect for dancing and celebrations under neon lights or strobe effects.</p>"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_short_description': 'Electrifying LED body suit perfect for rave festivals, featuring luminous, glow-in-the-dark patterns. Make a bold fashion statement at any dance event or electronic music festival.', 'seo_optimized_long_description': '<p>Stand out with this luminous LED bodysuit, ideal for rave festivals, featuring vibrant glow patterns. Perfect for dancing and celebrations under neon lights or strobe effects.</p>'}

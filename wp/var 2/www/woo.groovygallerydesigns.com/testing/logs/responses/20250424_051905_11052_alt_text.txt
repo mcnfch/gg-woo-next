@@ -1,0 +1,7 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_Alt_tag": "Vibrant neon zebra print festival bodysuits for men and women, perfect for rave parties, music festivals, unisex party wear, bold electric colors"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_Alt_tag': 'Vibrant neon zebra print festival bodysuits for men and women, perfect for rave parties, music festivals, unisex party wear, bold electric colors'}

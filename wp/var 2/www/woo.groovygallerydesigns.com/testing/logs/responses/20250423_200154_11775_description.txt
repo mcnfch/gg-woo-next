@@ -1,0 +1,7 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_description": "Elevate your festival and rave fashion with this eye-catching tribal geometric patterned jumpsuit. Designed for music festivals, nightclubs, and energetic rave events, this body-hugging outfit features bold black and white optical illusions and intricate tribal motifs that guarantee you stand out in any crowd. Perfect for dancing all night long, its comfortable yet stylish fit makes it ideal for festival attendees seeking a unique and vibrant look. Embrace the nightlife with this striking, body-con jumpsuit that combines tribal artistry with modern rave aesthetics."
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_description': 'Elevate your festival and rave fashion with this eye-catching tribal geometric patterned jumpsuit. Designed for music festivals, nightclubs, and energetic rave events, this body-hugging outfit features bold black and white optical illusions and intricate tribal motifs that guarantee you stand out in any crowd. Perfect for dancing all night long, its comfortable yet stylish fit makes it ideal for festival attendees seeking a unique and vibrant look. Embrace the nightlife with this striking, body-con jumpsuit that combines tribal artistry with modern rave aesthetics.'}

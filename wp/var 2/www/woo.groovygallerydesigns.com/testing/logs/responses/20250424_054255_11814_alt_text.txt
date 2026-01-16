@@ -1,0 +1,5 @@
+===== RAW RESPONSE =====
+{"seo_optimized_Alt_tag": "Trendy colorful round sunglasses for festival and rave parties, vibrant accessory with eye-catching design and UV protection"}
+
+===== PARSED RESULT =====
+{'seo_optimized_Alt_tag': 'Trendy colorful round sunglasses for festival and rave parties, vibrant accessory with eye-catching design and UV protection'}

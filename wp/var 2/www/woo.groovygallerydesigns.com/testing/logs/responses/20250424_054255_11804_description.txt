@@ -1,0 +1,8 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_short_description": "Unique cloud-shaped festival sunglasses with teardrop dangles, perfect for rave, music festivals, and concerts. Bold, stylish eyewear for a standout festival look.",
+  "seo_optimized_long_description": "<p>Explore vibrant cloud-shaped festival sunglasses with teardrop dangles, ideal for rave, music festivals, and parties. Elevate your festival style with these eye-catching accessories.</p>"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_short_description': 'Unique cloud-shaped festival sunglasses with teardrop dangles, perfect for rave, music festivals, and concerts. Bold, stylish eyewear for a standout festival look.', 'seo_optimized_long_description': '<p>Explore vibrant cloud-shaped festival sunglasses with teardrop dangles, ideal for rave, music festivals, and parties. Elevate your festival style with these eye-catching accessories.</p>'}

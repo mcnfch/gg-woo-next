@@ -1,0 +1,5 @@
+===== RAW RESPONSE =====
+{"seo_optimized_Alt_tag": "Neon psychedelic festival rave body paint costume with platform boots, vibrant colorful attire for festivals and parties"}
+
+===== PARSED RESULT =====
+{'seo_optimized_Alt_tag': 'Neon psychedelic festival rave body paint costume with platform boots, vibrant colorful attire for festivals and parties'}

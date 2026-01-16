@@ -1,0 +1,37 @@
+{
+    "plugin_table": [],
+    "options_table": [
+        {
+            "option_id": 191415,
+            "option_name": "yoycol_salt",
+            "option_value": "727b0245-e042-47ab-a9da-24a54122999a",
+            "autoload": "auto"
+        },
+        {
+            "option_id": 191416,
+            "option_name": "yoycol_domain",
+            "option_value": "https://woo.groovygallerydesigns.com",
+            "autoload": "auto"
+        },
+        {
+            "option_id": 192282,
+            "option_name": "yoycol_access_token",
+            "option_value": "2wfL72vod9SiFoSN+qOzaryauWS4olY7wZhgcWCGEojUyb2ex3LxL81antT/ao+YYLCqUjMhjWyrEDnYPcJv/oO/dZcLCCBFH3tt/8TbO2x8hk9vtNGwPW9REXwxeVDr",
+            "autoload": "auto"
+        },
+        {
+            "option_id": 192283,
+            "option_name": "yoycol_store_id",
+            "option_value": "43885",
+            "autoload": "auto"
+        },
+        {
+            "option_id": 205051,
+            "option_name": "yoycol_access_key",
+            "option_value": "371c332679082532fcdb3e02a55abe24",
+            "autoload": "auto"
+        }
+    ],
+    "postmeta_table": [],
+    "active_plugins": "a:25:{i:0;s:47:\"bp-custom-order-status-for-woocommerce/main.php\";i:1;s:47:\"exmage-wp-image-links/exmage-wp-image-links.php\";i:2;s:53:\"facebook-for-woocommerce/facebook-for-woocommerce.php\";i:3;s:49:\"ggd-jwt-token-modifier/ggd-jwt-token-modifier.php\";i:4;s:51:\"google-listings-and-ads/google-listings-and-ads.php\";i:5;s:47:\"jwt-authentication-for-wp-rest-api/jwt-auth.php\";i:6;s:50:\"official-facebook-pixel/facebook-for-wordpress.php\";i:7;s:56:\"order-status-control-for-woocommerce/bv-order-status.php\";i:8;s:48:\"popcustoms-integration-for-woocommerce/index.php\";i:9;s:37:\"printify-for-woocommerce/printify.php\";i:10;s:91:\"product-variations-swatches-for-woocommerce/product-variations-swatches-for-woocommerce.php\";i:11;s:49:\"wc-quick-primary-image/wc-quick-primary-image.php\";i:12;s:35:\"woo-alidropship/woo-alidropship.php\";i:13;s:41:\"woo-update-manager/woo-update-manager.php\";i:14;s:59:\"woocommerce-legacy-rest-api/woocommerce-legacy-rest-api.php\";i:15;s:27:\"woocommerce/woocommerce.php\";i:16;s:57:\"woographql-product-bundles/woographql-product-bundles.php\";i:17;s:39:\"wp-graphql-cors-2.1/wp-graphql-cors.php\";i:18;s:63:\"wp-graphql-jwt-authentication/wp-graphql-jwt-authentication.php\";i:19;s:49:\"wp-graphql-woocommerce/wp-graphql-woocommerce.php\";i:20;s:25:\"wp-graphql/wp-graphql.php\";i:21;s:29:\"wp-mail-smtp/wp_mail_smtp.php\";i:22;s:45:\"wp-rest-api-v2-menus/wp-rest-api-v2-menus.php\";i:23;s:59:\"wt-woocommerce-related-products/custom-related-products.php\";i:24;s:49:\"yoycol-print-on-demand/yoycol-for-woocommerce.php\";}"
+}

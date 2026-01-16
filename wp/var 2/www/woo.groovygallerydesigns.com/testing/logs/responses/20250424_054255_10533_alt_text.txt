@@ -1,0 +1,5 @@
+===== RAW RESPONSE =====
+{ "seo_optimized_Alt_tag": "Colorful neon LED glasses with glowing frames, perfect for festivals and raves, featuring vibrant light-up sunglasses for party fun." }
+
+===== PARSED RESULT =====
+{'seo_optimized_Alt_tag': 'Colorful neon LED glasses with glowing frames, perfect for festivals and raves, featuring vibrant light-up sunglasses for party fun.'}

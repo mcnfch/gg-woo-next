@@ -1,0 +1,8 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_short_description": "Vibrant round sunglasses perfect for festivals and rave parties, adding colorful flair to your festival accessories with trendy, eye-catching design.",
+  "seo_optimized_long_description": "<p>Upgrade your festival look with these trendy, colorful round sunglasses, ideal for rave parties, music festivals, and outdoor events.</p>"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_short_description': 'Vibrant round sunglasses perfect for festivals and rave parties, adding colorful flair to your festival accessories with trendy, eye-catching design.', 'seo_optimized_long_description': '<p>Upgrade your festival look with these trendy, colorful round sunglasses, ideal for rave parties, music festivals, and outdoor events.</p>'}

@@ -1,0 +1,80 @@
+{
+  "wp_posts": {
+    "columns": [
+      {"name": "ID", "type": "bigint", "key": "PRI", "nullable": false},
+      {"name": "post_author", "type": "bigint", "nullable": false},
+      {"name": "post_date", "type": "datetime", "nullable": false},
+      {"name": "post_date_gmt", "type": "datetime", "nullable": false},
+      {"name": "post_content", "type": "longtext", "nullable": false},
+      {"name": "post_title", "type": "text", "nullable": false},
+      {"name": "post_excerpt", "type": "text", "nullable": false},
+      {"name": "post_status", "type": "varchar(20)", "nullable": false},
+      {"name": "comment_status", "type": "varchar(20)", "nullable": false},
+      {"name": "ping_status", "type": "varchar(20)", "nullable": false},
+      {"name": "post_password", "type": "varchar(255)", "nullable": false},
+      {"name": "post_name", "type": "varchar(200)", "nullable": false},
+      {"name": "to_ping", "type": "text", "nullable": false},
+      {"name": "pinged", "type": "text", "nullable": false},
+      {"name": "post_modified", "type": "datetime", "nullable": false},
+      {"name": "post_modified_gmt", "type": "datetime", "nullable": false},
+      {"name": "post_content_filtered", "type": "longtext", "nullable": false},
+      {"name": "post_parent", "type": "bigint", "nullable": false},
+      {"name": "guid", "type": "varchar(255)", "nullable": false},
+      {"name": "menu_order", "type": "int", "nullable": false},
+      {"name": "post_type", "type": "varchar(20)", "nullable": false},
+      {"name": "post_mime_type", "type": "varchar(100)", "nullable": false},
+      {"name": "comment_count", "type": "bigint", "nullable": false}
+    ]
+  },
+  "wp_postmeta": {
+    "columns": [
+      {"name": "meta_id", "type": "bigint", "key": "PRI", "nullable": false},
+      {"name": "post_id", "type": "bigint", "key": "MUL", "nullable": false},
+      {"name": "meta_key", "type": "varchar(255)", "key": "MUL", "nullable": true},
+      {"name": "meta_value", "type": "longtext", "nullable": true}
+    ]
+  },
+  "wp_wc_product_meta_lookup": {
+    "columns": [
+      {"name": "product_id", "type": "bigint", "key": "PRI", "nullable": false},
+      {"name": "sku", "type": "varchar(100)", "key": "UNI", "nullable": true},
+      {"name": "virtual", "type": "tinyint", "nullable": false},
+      {"name": "downloadable", "type": "tinyint", "nullable": false},
+      {"name": "min_price", "type": "decimal(19,4)", "key": "MUL", "nullable": true},
+      {"name": "max_price", "type": "decimal(19,4)", "nullable": true},
+      {"name": "onsale", "type": "tinyint", "nullable": false},
+      {"name": "stock_quantity", "type": "double", "nullable": true},
+      {"name": "stock_status", "type": "varchar(100)", "key": "MUL", "nullable": false},
+      {"name": "rating_count", "type": "bigint", "nullable": false},
+      {"name": "average_rating", "type": "decimal(3,2)", "nullable": false},
+      {"name": "total_sales", "type": "bigint", "nullable": false},
+      {"name": "tax_status", "type": "varchar(100)", "nullable": false},
+      {"name": "tax_class", "type": "varchar(100)", "nullable": false}
+    ]
+  },
+  "wp_terms": {
+    "columns": [
+      {"name": "term_id", "type": "bigint", "key": "PRI", "nullable": false},
+      {"name": "name", "type": "varchar(200)", "key": "MUL", "nullable": false},
+      {"name": "slug", "type": "varchar(200)", "nullable": false},
+      {"name": "term_group", "type": "bigint", "nullable": false}
+    ]
+  },
+  "wp_term_relationships": {
+    "columns": [
+      {"name": "object_id", "type": "bigint", "key": "PRI", "nullable": false},
+      {"name": "term_taxonomy_id", "type": "bigint", "key": "PRI", "nullable": false},
+      {"name": "term_order", "type": "int", "nullable": false}
+    ]
+  },
+  "wp_term_taxonomy": {
+    "columns": [
+      {"name": "term_taxonomy_id", "type": "bigint", "key": "PRI", "nullable": false},
+      {"name": "term_id", "type": "bigint", "key": "MUL", "nullable": false},
+      {"name": "taxonomy", "type": "varchar(32)", "key": "MUL", "nullable": false},
+      {"name": "description", "type": "longtext", "nullable": false},
+      {"name": "parent", "type": "bigint", "nullable": false},
+      {"name": "count", "type": "bigint", "nullable": false}
+    ]
+  }
+}

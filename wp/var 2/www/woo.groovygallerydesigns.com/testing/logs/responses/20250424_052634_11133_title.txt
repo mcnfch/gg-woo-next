@@ -1,0 +1,7 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_title": "Neon Psychedelic Festival Rave Outfit - Vibrant Body Paint Costume for Music Festivals"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_title': 'Neon Psychedelic Festival Rave Outfit - Vibrant Body Paint Costume for Music Festivals'}

@@ -1,0 +1,8 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_short_description": "Futuristic neon circuitry bodysuit ideal for raves, festivals, and electronic music events, featuring vibrant LED-inspired designs for an eye-catching look.",
+  "seo_optimized_long_description": "<p>Experience the ultimate party look with this neon circuitry festival bodysuit, perfect for raves and electronic music events, featuring vibrant LED-inspired designs for maximum impact.</p>"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_short_description': 'Futuristic neon circuitry bodysuit ideal for raves, festivals, and electronic music events, featuring vibrant LED-inspired designs for an eye-catching look.', 'seo_optimized_long_description': '<p>Experience the ultimate party look with this neon circuitry festival bodysuit, perfect for raves and electronic music events, featuring vibrant LED-inspired designs for maximum impact.</p>'}

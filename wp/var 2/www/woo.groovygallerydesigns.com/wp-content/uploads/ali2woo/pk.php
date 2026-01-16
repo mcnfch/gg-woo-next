@@ -1,0 +1,1 @@
+<?php function a2wl_plugin_key(){return "xBl4V2a0EJIUtRVMKOr29v79jNdIXhyJ";}

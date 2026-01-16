@@ -1,0 +1,53 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "dd65b113c690b9c7ab0a95626127e6a4",
+    "packages": [
+        {
+            "name": "jacobarriola/woographql-product-bundles",
+            "version": "0.0.4",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/jacobarriola/woographql-product-bundles.git",
+                "reference": "9f518bbb5e6b7d22df275d816db1c58202de3d50"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/jacobarriola/woographql-product-bundles/zipball/9f518bbb5e6b7d22df275d816db1c58202de3d50",
+                "reference": "9f518bbb5e6b7d22df275d816db1c58202de3d50",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=7.1.0"
+            },
+            "type": "wordpress-plugin",
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "Jacob Arriola"
+                }
+            ],
+            "description": "Add WooCommerce Product Bundles support to the WPGraphQL schema.",
+            "support": {
+                "issues": "https://github.com/jacobarriola/woographql-product-bundles/issues",
+                "source": "https://github.com/jacobarriola/woographql-product-bundles/tree/0.0.4"
+            },
+            "time": "2021-04-24T00:46:00+00:00"
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": [],
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": [],
+    "platform-dev": [],
+    "plugin-api-version": "2.6.0"
+}

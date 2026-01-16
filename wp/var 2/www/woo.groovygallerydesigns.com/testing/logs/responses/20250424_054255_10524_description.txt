@@ -1,0 +1,8 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_short_description": "Bright, colorful snowflake-shaped sunglasses perfect for winter festivals and raves, making a bold style statement while protecting your eyes and enhancing your festival experience.",
+  "seo_optimized_long_description": "<p>Enjoy winter festivals and raves with these vibrant, snowflake-shaped sunglasses designed to add flair to your festival attire and ensure eye protection in style.</p>"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_short_description': 'Bright, colorful snowflake-shaped sunglasses perfect for winter festivals and raves, making a bold style statement while protecting your eyes and enhancing your festival experience.', 'seo_optimized_long_description': '<p>Enjoy winter festivals and raves with these vibrant, snowflake-shaped sunglasses designed to add flair to your festival attire and ensure eye protection in style.</p>'}

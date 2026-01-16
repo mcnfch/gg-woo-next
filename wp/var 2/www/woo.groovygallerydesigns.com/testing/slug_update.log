@@ -1,0 +1,55 @@
+2025-04-23 20:10:41,542 - INFO - Starting slug and permalink update process
+2025-04-23 20:10:41,545 - INFO - Created backup at /var/www/woo.groovygallerydesigns.com/testing/data/festival-rave-outfits-optimized-backup.json
+2025-04-23 20:10:41,545 - INFO - Found 10 products to process
+2025-04-23 20:10:41,545 - INFO - Product ID: 11775
+2025-04-23 20:10:41,545 - INFO -   Original slug: black-white-irregular-cyber-art-stripe-jumpsuit-holiday-party-cosplay-costume-halloween-shows-women-bodysuit-performance-zentai
+2025-04-23 20:10:41,545 - INFO -   New slug: tribal-geometric-patterned-rave-jumpsuit-for-festivals-and-nightlife
+2025-04-23 20:10:41,545 - INFO -   Original permalink: https://ggbe.groovygallerydesigns.com/product/black-white-irregular-cyber-art-stripe-jumpsuit-holiday-party-cosplay-costume-halloween-shows-women-bodysuit-performance-zentai/
+2025-04-23 20:10:41,545 - INFO -   New permalink: https://ggbe.groovygallerydesigns.com/product/tribal-geometric-patterned-rave-jumpsuit-for-festivals-and-nightlife/
+2025-04-23 20:10:41,545 - INFO - Product ID: 11763
+2025-04-23 20:10:41,545 - INFO -   Original slug: youre-my-secret-multicolour-printing-holiday-women-jumpsuit-halloween-bodysuits-cosplay-costumes-role-playing-dress-up-outfit
+2025-04-23 20:10:41,545 - INFO -   New slug: vibrant-psychedelic-rave-jumpsuit-for-festival-parties
+2025-04-23 20:10:41,545 - INFO -   Original permalink: https://ggbe.groovygallerydesigns.com/product/youre-my-secret-multicolour-printing-holiday-women-jumpsuit-halloween-bodysuits-cosplay-costumes-role-playing-dress-up-outfit/
+2025-04-23 20:10:41,545 - INFO -   New permalink: https://ggbe.groovygallerydesigns.com/product/vibrant-psychedelic-rave-jumpsuit-for-festival-parties/
+2025-04-23 20:10:41,545 - INFO - Product ID: 11725
+2025-04-23 20:10:41,545 - INFO -   Original slug: vip-fashion-women-buzzsaw-costume-sexy-jumpsuit-elegant-sporty-party-bodysuits-art-festival-catsuit-performance-show-zentai-suit
+2025-04-23 20:10:41,545 - INFO -   New slug: futuristic-black-and-white-geometric-rave-outfit-for-festival-and-party-enthusiasts
+2025-04-23 20:10:41,545 - INFO -   Original permalink: https://ggbe.groovygallerydesigns.com/product/vip-fashion-women-buzzsaw-costume-sexy-jumpsuit-elegant-sporty-party-bodysuits-art-festival-catsuit-performance-show-zentai-suit/
+2025-04-23 20:10:41,545 - INFO -   New permalink: https://ggbe.groovygallerydesigns.com/product/futuristic-black-and-white-geometric-rave-outfit-for-festival-and-party-enthusiasts/
+2025-04-23 20:10:41,545 - INFO - Product ID: 11709
+2025-04-23 20:10:41,545 - INFO -   Original slug: youre-my-secret-robot-punk-jumpsuit-catsuit-halloween-cosplay-costumes-for-women-carnival-party-long-sleeve-bodysuit-outfit
+2025-04-23 20:10:41,545 - INFO -   New slug: futuristic-cyber-bodywear-for-rave-festival-enthusiasts
+2025-04-23 20:10:41,545 - INFO -   Original permalink: https://ggbe.groovygallerydesigns.com/product/youre-my-secret-robot-punk-jumpsuit-catsuit-halloween-cosplay-costumes-for-women-carnival-party-long-sleeve-bodysuit-outfit/
+2025-04-23 20:10:41,545 - INFO -   New permalink: https://ggbe.groovygallerydesigns.com/product/futuristic-cyber-bodywear-for-rave-festival-enthusiasts/
+2025-04-23 20:10:41,545 - INFO - Product ID: 11675
+2025-04-23 20:10:41,545 - INFO -   Original slug: vip-fashion-female-halloween-costume-for-women-cosplay-robot-printed-costumes-jumpsuit-skull-carnival-costume-bodysuit-rompers
+2025-04-23 20:10:41,545 - INFO -   New slug: futuristic-cyber-skeleton-jumpsuits-for-rave-festivals-and-burning-man-events
+2025-04-23 20:10:41,545 - INFO -   Original permalink: https://ggbe.groovygallerydesigns.com/product/vip-fashion-female-halloween-costume-for-women-cosplay-robot-printed-costumes-jumpsuit-skull-carnival-costume-bodysuit-rompers/
+2025-04-23 20:10:41,545 - INFO -   New permalink: https://ggbe.groovygallerydesigns.com/product/futuristic-cyber-skeleton-jumpsuits-for-rave-festivals-and-burning-man-events/
+2025-04-23 20:10:41,545 - INFO - Product ID: 11133
+2025-04-23 20:10:41,545 - INFO -   Original slug: colorful-3d-printing-women-holiday-party-cyber-punk-rainbow-jumpsuit-onesie-halloween-cosplay-costume-elastic-bodysuit-romper
+2025-04-23 20:10:41,545 - INFO -   New slug: vibrant-neon-psychedelic-festival-rave-body-paint-outfit-for-nightlife-events
+2025-04-23 20:10:41,545 - INFO -   Original permalink: https://ggbe.groovygallerydesigns.com/product/colorful-3d-printing-women-holiday-party-cyber-punk-rainbow-jumpsuit-onesie-halloween-cosplay-costume-elastic-bodysuit-romper/
+2025-04-23 20:10:41,545 - INFO -   New permalink: https://ggbe.groovygallerydesigns.com/product/vibrant-neon-psychedelic-festival-rave-body-paint-outfit-for-nightlife-events/
+2025-04-23 20:10:41,545 - INFO - Product ID: 11052
+2025-04-23 20:10:41,545 - INFO -   Original slug: women-art-irregular-lines-jumpsuit-cyber-punk-bodysuit-halloween-holiday-party-cosplay-costume-performance-romper-zentai-suit
+2025-04-23 20:10:41,546 - INFO -   New slug: vibrant-neon-zebra-print-rave-jumpsuits-for-festival-fashion
+2025-04-23 20:10:41,546 - INFO -   Original permalink: https://ggbe.groovygallerydesigns.com/product/women-art-irregular-lines-jumpsuit-cyber-punk-bodysuit-halloween-holiday-party-cosplay-costume-performance-romper-zentai-suit/
+2025-04-23 20:10:41,546 - INFO -   New permalink: https://ggbe.groovygallerydesigns.com/product/vibrant-neon-zebra-print-rave-jumpsuits-for-festival-fashion/
+2025-04-23 20:10:41,546 - INFO - Product ID: 10965
+2025-04-23 20:10:41,546 - INFO -   Original slug: colorful-3d-printing-cyberpunk-rainbow-jumpsuit-halloween-holiday-party-cosplay-costume-elastic-bodysuits-rompers-women-zentai
+2025-04-23 20:10:41,546 - INFO -   New slug: futuristic-neon-rave-bodysuit-ultimate-festival-wear-with-bold-led-design
+2025-04-23 20:10:41,546 - INFO -   Original permalink: https://ggbe.groovygallerydesigns.com/product/colorful-3d-printing-cyberpunk-rainbow-jumpsuit-halloween-holiday-party-cosplay-costume-elastic-bodysuits-rompers-women-zentai/
+2025-04-23 20:10:41,546 - INFO -   New permalink: https://ggbe.groovygallerydesigns.com/product/futuristic-neon-rave-bodysuit-ultimate-festival-wear-with-bold-led-design/
+2025-04-23 20:10:41,546 - INFO - Product ID: 10902
+2025-04-23 20:10:41,546 - INFO -   Original slug: 2024-3d-digital-color-printed-bodysuit-caitsuit-adult-anime-character-cosplay-jumpsuits-aerial-yoga-performance-stage-costumes
+2025-04-23 20:10:41,546 - INFO -   New slug: futuristic-cyber-rave-costume-for-edm-music-festivals-nightlife-events
+2025-04-23 20:10:41,546 - INFO -   Original permalink: https://ggbe.groovygallerydesigns.com/product/2024-3d-digital-color-printed-bodysuit-caitsuit-adult-anime-character-cosplay-jumpsuits-aerial-yoga-performance-stage-costumes/
+2025-04-23 20:10:41,546 - INFO -   New permalink: https://ggbe.groovygallerydesigns.com/product/futuristic-cyber-rave-costume-for-edm-music-festivals-nightlife-events/
+2025-04-23 20:10:41,546 - INFO - Product ID: 8519
+2025-04-23 20:10:41,546 - INFO -   Original slug: halloween-party-art-print-jumpsuit-women-sexy-psychedelic-bodysuit-festival-masquerade-zentai-suit-unique-morphsuit-rave-outfits
+2025-04-23 20:10:41,546 - INFO -   New slug: glow-in-the-dark-neon-bodycon-jumpsuit-for-rave-and-festival-parties
+2025-04-23 20:10:41,546 - INFO -   Original permalink: https://ggbe.groovygallerydesigns.com/product/halloween-party-art-print-jumpsuit-women-sexy-psychedelic-bodysuit-festival-masquerade-zentai-suit-unique-morphsuit-rave-outfits/
+2025-04-23 20:10:41,546 - INFO -   New permalink: https://ggbe.groovygallerydesigns.com/product/glow-in-the-dark-neon-bodycon-jumpsuit-for-rave-and-festival-parties/
+2025-04-23 20:10:41,546 - INFO - Updated 10 products
+2025-04-23 20:10:41,548 - INFO - Update complete. Saved to /var/www/woo.groovygallerydesigns.com/testing/data/festival-rave-outfits-optimized-with-slugs.json

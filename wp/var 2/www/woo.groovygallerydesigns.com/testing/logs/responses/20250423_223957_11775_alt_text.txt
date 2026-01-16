@@ -1,0 +1,5 @@
+===== RAW RESPONSE =====
+{"seo_optimized_Alt_tag": "Woman in black and white optical illusion geometric body paint rave costume at desert festival with clear blue sky"}
+
+===== PARSED RESULT =====
+{'seo_optimized_Alt_tag': 'Woman in black and white optical illusion geometric body paint rave costume at desert festival with clear blue sky'}

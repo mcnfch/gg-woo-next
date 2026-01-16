@@ -1,0 +1,8 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_short_description": "Futuristic cyberpunk rave costume ideal for festivals and nightclub events, featuring cutting-edge design, LED accents, and high-quality materials for an immersive nightlife experience.",
+  "seo_optimized_long_description": "<p>Discover the perfect cyberpunk rave costume designed for festivals and nightclubs, blending futuristic style with dynamic LED details and tech-inspired aesthetics for an unforgettable party look.</p>"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_short_description': 'Futuristic cyberpunk rave costume ideal for festivals and nightclub events, featuring cutting-edge design, LED accents, and high-quality materials for an immersive nightlife experience.', 'seo_optimized_long_description': '<p>Discover the perfect cyberpunk rave costume designed for festivals and nightclubs, blending futuristic style with dynamic LED details and tech-inspired aesthetics for an unforgettable party look.</p>'}

@@ -1,0 +1,8 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_short_description": "Futuristic black and white jumpsuit for rave festivals, perfect for music lovers seeking bold, stylish festival attire with a modern, edgy design.",
+  "seo_optimized_long_description": "<p>Experience the ultimate festival vibe with this futuristic black and white jumpsuit, ideal for rave and music festivals that demand eye-catching style.</p>"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_short_description': 'Futuristic black and white jumpsuit for rave festivals, perfect for music lovers seeking bold, stylish festival attire with a modern, edgy design.', 'seo_optimized_long_description': '<p>Experience the ultimate festival vibe with this futuristic black and white jumpsuit, ideal for rave and music festivals that demand eye-catching style.</p>'}

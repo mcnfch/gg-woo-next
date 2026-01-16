@@ -1,0 +1,5 @@
+===== RAW RESPONSE =====
+{ "seo_optimized_Alt_tag": "Unique Batman logo sunglasses with vibrant yellow lenses, perfect for festivals and rave parties, edgy party accessory." }
+
+===== PARSED RESULT =====
+{'seo_optimized_Alt_tag': 'Unique Batman logo sunglasses with vibrant yellow lenses, perfect for festivals and rave parties, edgy party accessory.'}

@@ -1,0 +1,62 @@
+2025-12-03T03:00:02+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 11850): ["Accessories","Accessories > Festival Rave Sunglasses"].
+2025-12-03T03:00:02+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 11850): ["Accessories","Accessories > Festival Rave Sunglasses"].
+2025-12-03T03:00:02+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 11850): ["Accessories","Accessories > Festival Rave Sunglasses"].
+2025-12-03T03:00:02+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 11850): ["Accessories","Accessories > Festival Rave Sunglasses"].
+2025-12-03T03:00:02+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 11850): ["Accessories","Accessories > Festival Rave Sunglasses"].
+2025-12-03T03:00:02+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 11850): ["Accessories","Accessories > Festival Rave Sunglasses"].
+2025-12-03T03:00:02+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 11850): ["Accessories","Accessories > Festival Rave Sunglasses"].
+2025-12-03T03:00:02+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 11850): ["Accessories","Accessories > Festival Rave Sunglasses"].
+2025-12-03T03:00:02+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 11850): ["Accessories","Accessories > Festival Rave Sunglasses"].
+2025-12-03T03:00:02+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 11850): ["Accessories","Accessories > Festival Rave Sunglasses"].
+2025-12-03T03:00:02+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 11850): ["Accessories","Accessories > Festival Rave Sunglasses"].
+2025-12-03T03:00:02+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 11850): ["Accessories","Accessories > Festival Rave Sunglasses"].
+2025-12-03T03:00:02+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 11850): ["Accessories","Accessories > Festival Rave Sunglasses"].
+2025-12-03T03:00:02+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 11850): ["Accessories","Accessories > Festival Rave Sunglasses"].
+2025-12-03T03:00:02+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 11850): ["Accessories","Accessories > Festival Rave Sunglasses"].
+2025-12-03T03:00:02+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 11850): ["Accessories","Accessories > Festival Rave Sunglasses"].
+2025-12-03T03:00:02+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 11850): ["Accessories","Accessories > Festival Rave Sunglasses"].
+2025-12-03T03:00:02+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 11850): ["Accessories","Accessories > Festival Rave Sunglasses"].
+2025-12-03T03:00:02+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 11850): ["Accessories","Accessories > Festival Rave Sunglasses"].
+2025-12-03T03:00:02+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 11850): ["Accessories","Accessories > Festival Rave Sunglasses"].
+2025-12-03T03:00:02+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 11850): ["Accessories","Accessories > Festival Rave Sunglasses"].
+2025-12-03T03:00:02+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\WCProductAdapter::map_product_categories Product category (ID: 11850): ["Accessories","Accessories > Festival Rave Sunglasses"].
+2025-12-03T03:00:04+00:00 DEBUG Automattic\WooCommerce\GoogleListingsAndAds\Product\ProductSyncer::update_by_batch_requests Submitted 22 products:
+[{"woocommerce_id":11854,"google_id":"online:en:US:gla_11854"},{"woocommerce_id":11856,"google_id":"online:en:US:gla_11856"},{"woocommerce_id":11857,"google_id":"online:en:US:gla_11857"},{"woocommerce_id":11859,"google_id":"online:en:US:gla_11859"},{"woocommerce_id":11860,"google_id":"online:en:US:gla_11860"},{"woocommerce_id":11862,"google_id":"online:en:US:gla_11862"},{"woocommerce_id":11863,"google_id":"online:en:US:gla_11863"},{"woocommerce_id":11865,"google_id":"online:en:US:gla_11865"},{"woocommerce_id":11866,"google_id":"online:en:US:gla_11866"},{"woocommerce_id":11868,"google_id":"online:en:US:gla_11868"},{"woocommerce_id":11869,"google_id":"online:en:US:gla_11869"},{"woocommerce_id":11854,"google_id":"online:en:US:gla_11854"},{"woocommerce_id":11856,"google_id":"online:en:US:gla_11856"},{"woocommerce_id":11857,"google_id":"online:en:US:gla_11857"},{"woocommerce_id":11859,"google_id":"online:en:US:gla_11859"},{"woocommerce_id":11860,"google_id":"online:en:US:gla_11860"},{"woocommerce_id":11862,"google_id":"online:en:US:gla_11862"},{"woocommerce_id":11863,"google_id":"online:en:US:gla_11863"},{"woocommerce_id":11865,"google_id":"online:en:US:gla_11865"},{"woocommerce_id":11866,"google_id":"online:en:US:gla_11866"},{"woocommerce_id":11868,"google_id":"online:en:US:gla_11868"},{"woocommerce_id":11869,"google_id":"online:en:US:gla_11869"}]
+2025-12-03T09:24:07+00:00 ERROR Automattic\WooCommerce\GoogleListingsAndAds\Notes\NoteInitializer::add_notes {
+    "message": "The caller does not have permission",
+    "code": 7,
+    "status": "PERMISSION_DENIED",
+    "details": [
+        {
+            "@type": "type.googleapis.com\/google.ads.googleads.v20.errors.GoogleAdsFailure",
+            "errors": [
+                {
+                    "errorCode": {
+                        "authorizationError": "CUSTOMER_NOT_ENABLED"
+                    },
+                    "message": "The customer account can't be accessed because it is not yet enabled or has been deactivated."
+                }
+            ],
+            "requestId": "QH-BrhC7rT410Zj-2nDt_A"
+        }
+    ]
+}
+2025-12-03T10:29:25+00:00 ERROR Automattic\WooCommerce\GoogleListingsAndAds\API\Google\AdsCampaign::get_campaigns {
+    "message": "The caller does not have permission",
+    "code": 7,
+    "status": "PERMISSION_DENIED",
+    "details": [
+        {
+            "@type": "type.googleapis.com\/google.ads.googleads.v20.errors.GoogleAdsFailure",
+            "errors": [
+                {
+                    "errorCode": {
+                        "authorizationError": "CUSTOMER_NOT_ENABLED"
+                    },
+                    "message": "The customer account can't be accessed because it is not yet enabled or has been deactivated."
+                }
+            ],
+            "requestId": "-uZKvpNHa4Hzem7pcFNg-A"
+        }
+    ]
+}

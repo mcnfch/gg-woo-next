@@ -1,0 +1,8 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_short_description": "Vibrant neon LED glasses perfect for festivals and raves, featuring colorful glow-up frames for an electrifying party experience.",
+  "seo_optimized_long_description": "<p>Experience the ultimate festival accessory with neon LED glasses that glow in vibrant colors, creating a stunning visual impact at raves and parties.</p> <p>Light-up frames enhance your style while ensuring you stand out in any crowd.</p>"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_short_description': 'Vibrant neon LED glasses perfect for festivals and raves, featuring colorful glow-up frames for an electrifying party experience.', 'seo_optimized_long_description': '<p>Experience the ultimate festival accessory with neon LED glasses that glow in vibrant colors, creating a stunning visual impact at raves and parties.</p> <p>Light-up frames enhance your style while ensuring you stand out in any crowd.</p>'}

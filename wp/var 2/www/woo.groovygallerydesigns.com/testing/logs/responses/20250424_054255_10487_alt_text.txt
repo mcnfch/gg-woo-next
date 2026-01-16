@@ -1,0 +1,7 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_Alt_tag": "Colorful heart-shaped festival sunglasses with rhinestone dangles, perfect for rave parties, music festivals, and concerts."
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_Alt_tag': 'Colorful heart-shaped festival sunglasses with rhinestone dangles, perfect for rave parties, music festivals, and concerts.'}

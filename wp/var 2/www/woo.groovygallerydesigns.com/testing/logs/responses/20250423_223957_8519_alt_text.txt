@@ -1,0 +1,7 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_Alt_tag": "Neon glow body suit for rave festivals with luminous, stretchy material, full-body coverage, and glowing designs for festival fashion"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_Alt_tag': 'Neon glow body suit for rave festivals with luminous, stretchy material, full-body coverage, and glowing designs for festival fashion'}

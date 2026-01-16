@@ -1,0 +1,7 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_Alt_tag": "Colorful festival sunglasses with bold red and yellow tinted lenses, UV-protected trendy shades for rave festivals and EDM events"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_Alt_tag': 'Colorful festival sunglasses with bold red and yellow tinted lenses, UV-protected trendy shades for rave festivals and EDM events'}

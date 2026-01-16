@@ -1,0 +1,8 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_short_description": "Bold black and white geometric rave jumpsuit ideal for festivals, EDM events, and parties. Eye-catching design perfect for standing out on the dance floor.",
+  "seo_optimized_long_description": "<p>Experience the ultimate festival look with this striking black and white geometric rave jumpsuit, perfect for EDM events and parties. Elevate your style and dance vibe today!</p>"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_short_description': 'Bold black and white geometric rave jumpsuit ideal for festivals, EDM events, and parties. Eye-catching design perfect for standing out on the dance floor.', 'seo_optimized_long_description': '<p>Experience the ultimate festival look with this striking black and white geometric rave jumpsuit, perfect for EDM events and parties. Elevate your style and dance vibe today!</p>'}

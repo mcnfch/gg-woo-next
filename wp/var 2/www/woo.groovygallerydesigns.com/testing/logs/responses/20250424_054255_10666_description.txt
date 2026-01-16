@@ -1,0 +1,8 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_short_description": "Unique Batman logo sunglasses perfect for festivals and raves, featuring bold design and vibrant yellow lenses for an edgy party look.",
+  "seo_optimized_long_description": "<p>Stand out at festivals and raves with these <strong>Batman logo sunglasses</strong>, combining <em>stylish design</em> and <em>bright yellow lenses</em> for an eye-catching appearance.</p>"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_short_description': 'Unique Batman logo sunglasses perfect for festivals and raves, featuring bold design and vibrant yellow lenses for an edgy party look.', 'seo_optimized_long_description': '<p>Stand out at festivals and raves with these <strong>Batman logo sunglasses</strong>, combining <em>stylish design</em> and <em>bright yellow lenses</em> for an eye-catching appearance.</p>'}

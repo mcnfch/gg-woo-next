@@ -1,0 +1,5 @@
+===== RAW RESPONSE =====
+{ "seo_optimized_title": "Futuristic Festival Bodysuit with Neon Circuitry Design - Perfect for Raves and Electronic Music Events" }
+
+===== PARSED RESULT =====
+{'seo_optimized_title': 'Futuristic Festival Bodysuit with Neon Circuitry Design - Perfect for Raves and Electronic Music Events'}

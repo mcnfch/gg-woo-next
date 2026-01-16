@@ -1,0 +1,5 @@
+===== RAW RESPONSE =====
+{"seo_optimized_title": "VIVIBEE Red Mirror Festival and Rave Sunglasses - Ultra Cool UV Protection Eyewear"}
+
+===== PARSED RESULT =====
+{'seo_optimized_title': 'VIVIBEE Red Mirror Festival and Rave Sunglasses - Ultra Cool UV Protection Eyewear'}

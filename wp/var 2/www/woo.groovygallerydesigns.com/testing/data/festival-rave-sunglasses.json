@@ -1,0 +1,3374 @@
+{
+  "metadata": {
+    "exported_at": "2025-04-23T19:04:27.494111",
+    "category_id": 379,
+    "category_name": "Festival Rave Sunglasses",
+    "total_products": 14
+  },
+  "products": [
+    {
+      "id": 11850,
+      "name": "Neon LED Spiked Festival Rave Sunglasses - Unisex Cyberpunk Party Accessories",
+      "slug": "neon-led-spiked-festival-rave-sunglasses-unisex-cyberpunk-party-accessories",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/neon-led-spiked-festival-rave-sunglasses-unisex-cyberpunk-party-accessories/",
+      "date_created": "2025-04-22T21:46:12",
+      "date_created_gmt": "2025-04-22T21:46:12",
+      "date_modified": "2025-04-23T18:44:29",
+      "date_modified_gmt": "2025-04-23T18:44:29",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<p>Experience the ultimate festival vibe with neon LED spiked sunglasses, designed for unisex cyberpunk fashion lovers and rave enthusiasts.</p>",
+      "short_description": "<p>Stylish neon LED spiked sunglasses, perfect for festivals and raves. Unisex cyberpunk accessories with vibrant glow for energetic party looks.</p>",
+      "sku": "3256807149079593",
+      "price": "14.95",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 361,
+          "name": "Accessories",
+          "slug": "accessories"
+        },
+        {
+          "id": 379,
+          "name": "Festival Rave Sunglasses",
+          "slug": "festival-rave-sunglasses"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 11853,
+          "date_created": "2025-04-22T21:46:13",
+          "date_created_gmt": "2025-04-22T21:46:13",
+          "date_modified": "2025-04-22T21:46:13",
+          "date_modified_gmt": "2025-04-22T21:46:13",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Scf36e6dbeb704d5cb187fb0f423475c8R.webp",
+          "name": "kf-Scf36e6dbeb704d5cb187fb0f423475c8R",
+          "alt": "Neon LED spiked festival rave sunglasses with vibrant glow, cyberpunk accessories for parties, festivals, and raves, unisex design"
+        },
+        {
+          "id": 11908,
+          "date_created": "2025-04-22T21:46:37",
+          "date_created_gmt": "2025-04-22T21:46:37",
+          "date_modified": "2025-04-22T21:46:37",
+          "date_modified_gmt": "2025-04-22T21:46:37",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S509dfebac0ad4c14830bc0402f82b7cdb.webp",
+          "name": "kf-S509dfebac0ad4c14830bc0402f82b7cdb",
+          "alt": "Neon LED spiked festival rave sunglasses with vibrant glow, cyberpunk accessories for parties, festivals, and raves, unisex design"
+        },
+        {
+          "id": 11909,
+          "date_created": "2025-04-22T21:46:37",
+          "date_created_gmt": "2025-04-22T21:46:37",
+          "date_modified": "2025-04-22T21:46:37",
+          "date_modified_gmt": "2025-04-22T21:46:37",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S6ded7e2cc4e442adba79374233db2c9dB.webp",
+          "name": "kf-S6ded7e2cc4e442adba79374233db2c9dB",
+          "alt": "Neon LED spiked festival rave sunglasses with vibrant glow, cyberpunk accessories for parties, festivals, and raves, unisex design"
+        },
+        {
+          "id": 11910,
+          "date_created": "2025-04-22T21:46:38",
+          "date_created_gmt": "2025-04-22T21:46:38",
+          "date_modified": "2025-04-22T21:46:38",
+          "date_modified_gmt": "2025-04-22T21:46:38",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sddb417454ce841238116aff94d1223bdw.webp",
+          "name": "kf-Sddb417454ce841238116aff94d1223bdw",
+          "alt": "Neon LED spiked festival rave sunglasses with vibrant glow, cyberpunk accessories for parties, festivals, and raves, unisex design"
+        },
+        {
+          "id": 11911,
+          "date_created": "2025-04-22T21:46:38",
+          "date_created_gmt": "2025-04-22T21:46:38",
+          "date_modified": "2025-04-22T21:46:38",
+          "date_modified_gmt": "2025-04-22T21:46:38",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sfcd52df2a7934b169a042b48ffeccb3a8.webp",
+          "name": "kf-Sfcd52df2a7934b169a042b48ffeccb3a8",
+          "alt": "Neon LED spiked festival rave sunglasses with vibrant glow, cyberpunk accessories for parties, festivals, and raves, unisex design"
+        },
+        {
+          "id": 11912,
+          "date_created": "2025-04-22T21:46:39",
+          "date_created_gmt": "2025-04-22T21:46:39",
+          "date_modified": "2025-04-22T21:46:39",
+          "date_modified_gmt": "2025-04-22T21:46:39",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S8fcd471abcbb486a94e83681a0d862a8k.webp",
+          "name": "kf-S8fcd471abcbb486a94e83681a0d862a8k",
+          "alt": "Neon LED spiked festival rave sunglasses with vibrant glow, cyberpunk accessories for parties, festivals, and raves, unisex design"
+        }
+      ],
+      "attributes": [
+        {
+          "id": 2,
+          "name": "lenses color",
+          "slug": "pa_lenses-color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "glasses with light",
+            "glasses with light-10",
+            "glasses with light-1052",
+            "glasses with light-173",
+            "glasses with light-193",
+            "glasses with light-350850",
+            "glasses with light-350853",
+            "glasses with light-366",
+            "glasses with light-496",
+            "glasses with light-691",
+            "only glasses"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        11854,
+        11856,
+        11857,
+        11859,
+        11860,
+        11862,
+        11863,
+        11865,
+        11866,
+        11868,
+        11869
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>14.95</bdi></span> &ndash; <span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>27.91</bdi></span>",
+      "related_ids": [
+        4792,
+        4725,
+        5656,
+        5798,
+        4784
+      ],
+      "meta_data": [
+        {
+          "id": 168337,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256807149079593"
+        },
+        {
+          "key": "_seo_optimized",
+          "value": "yes"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/11850",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 11829,
+      "name": "VIVIBEE Red Mirror Festival and Rave Sunglasses - Ultra Cool UV Protection Eyewear",
+      "slug": "vivibee-red-mirror-festival-and-rave-sunglasses-ultra-cool-uv-protection-eyewear",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/vivibee-red-mirror-festival-and-rave-sunglasses-ultra-cool-uv-protection-eyewear/",
+      "date_created": "2025-04-22T21:46:06",
+      "date_created_gmt": "2025-04-22T21:46:06",
+      "date_modified": "2025-04-23T18:44:29",
+      "date_modified_gmt": "2025-04-23T18:44:29",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<p>Discover the VIVIBEE Red Mirror Festival and Rave Sunglasses, ideal for music festivals and raves. These ultra-cool, UV-protective eyewear combine style and functionality for outdoor fun.</p>",
+      "short_description": "<p>Stylish VIVIBEE red mirror festival sunglasses with UV protection, perfect for rave and music festivals, offering ultra-cool, trendy eyewear with UV protection for outdoor events.</p>",
+      "sku": "2251832800217754",
+      "price": "13.8",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 361,
+          "name": "Accessories",
+          "slug": "accessories"
+        },
+        {
+          "id": 379,
+          "name": "Festival Rave Sunglasses",
+          "slug": "festival-rave-sunglasses"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 11831,
+          "date_created": "2025-04-22T21:46:07",
+          "date_created_gmt": "2025-04-22T21:46:07",
+          "date_modified": "2025-04-22T21:46:07",
+          "date_modified_gmt": "2025-04-22T21:46:07",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-H2ffb36e6d4434f7eadcc7a3e6df449adh.webp",
+          "name": "kf-H2ffb36e6d4434f7eadcc7a3e6df449adh",
+          "alt": "VIVIBEE red mirror festival sunglasses with UV protection, trendy rave eyewear for outdoor music festivals and parties"
+        },
+        {
+          "id": 11893,
+          "date_created": "2025-04-22T21:46:30",
+          "date_created_gmt": "2025-04-22T21:46:30",
+          "date_modified": "2025-04-22T21:46:30",
+          "date_modified_gmt": "2025-04-22T21:46:30",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-HTB1Jxz9NFYqK1RjSZLeq6zXppXaH.webp",
+          "name": "kf-HTB1Jxz9NFYqK1RjSZLeq6zXppXaH",
+          "alt": "VIVIBEE red mirror festival sunglasses with UV protection, trendy rave eyewear for outdoor music festivals and parties"
+        },
+        {
+          "id": 11894,
+          "date_created": "2025-04-22T21:46:30",
+          "date_created_gmt": "2025-04-22T21:46:30",
+          "date_modified": "2025-04-22T21:46:30",
+          "date_modified_gmt": "2025-04-22T21:46:30",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-HTB11__7NSzqK1RjSZFjq6zlCFXar.webp",
+          "name": "kf-HTB11__7NSzqK1RjSZFjq6zlCFXar",
+          "alt": "VIVIBEE red mirror festival sunglasses with UV protection, trendy rave eyewear for outdoor music festivals and parties"
+        },
+        {
+          "id": 11895,
+          "date_created": "2025-04-22T21:46:31",
+          "date_created_gmt": "2025-04-22T21:46:31",
+          "date_modified": "2025-04-22T21:46:31",
+          "date_modified_gmt": "2025-04-22T21:46:31",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-HTB1sBAaNFzqK1RjSZFCq6zbxVXaX.webp",
+          "name": "kf-HTB1sBAaNFzqK1RjSZFCq6zbxVXaX",
+          "alt": "VIVIBEE red mirror festival sunglasses with UV protection, trendy rave eyewear for outdoor music festivals and parties"
+        },
+        {
+          "id": 11896,
+          "date_created": "2025-04-22T21:46:31",
+          "date_created_gmt": "2025-04-22T21:46:31",
+          "date_modified": "2025-04-22T21:46:31",
+          "date_modified_gmt": "2025-04-22T21:46:31",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-HTB1fXP7NH2pK1RjSZFsq6yNlXXa8.webp",
+          "name": "kf-HTB1fXP7NH2pK1RjSZFsq6yNlXXa8",
+          "alt": "VIVIBEE red mirror festival sunglasses with UV protection, trendy rave eyewear for outdoor music festivals and parties"
+        },
+        {
+          "id": 11897,
+          "date_created": "2025-04-22T21:46:32",
+          "date_created_gmt": "2025-04-22T21:46:32",
+          "date_modified": "2025-04-22T21:46:32",
+          "date_modified_gmt": "2025-04-22T21:46:32",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Hcf60979711c54d419e5e276c5c4bc2a1x.webp",
+          "name": "kf-Hcf60979711c54d419e5e276c5c4bc2a1x",
+          "alt": "VIVIBEE red mirror festival sunglasses with UV protection, trendy rave eyewear for outdoor music festivals and parties"
+        }
+      ],
+      "attributes": [
+        {
+          "id": 2,
+          "name": "lenses color",
+          "slug": "pa_lenses-color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "1 Black Black",
+            "10 Gold Red",
+            "2 Black Red",
+            "3 Brown Brown",
+            "4 Silver Black",
+            "5 Gold Blue",
+            "6 Gold Grey",
+            "7 Silver Silver",
+            "8 Silver Blue",
+            "9 Silver Green"
+          ]
+        },
+        {
+          "id": 3,
+          "name": "frame color",
+          "slug": "pa_frame-color",
+          "position": 1,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "NOT INCLUDE BOX"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        11833,
+        11834,
+        11835,
+        11837,
+        11838,
+        11840,
+        11841,
+        11843,
+        11844,
+        11846
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>13.80</bdi></span> &ndash; <span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>14.25</bdi></span>",
+      "related_ids": [
+        6727,
+        6055,
+        4725,
+        6009,
+        5656
+      ],
+      "meta_data": [
+        {
+          "id": 168043,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "2251832800217754"
+        },
+        {
+          "key": "_seo_optimized",
+          "value": "yes"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/11829",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 11814,
+      "name": "Trendy Colorful Round Sunglasses for Festival and Rave Party Accessories",
+      "slug": "trendy-colorful-round-sunglasses-for-festival-and-rave-party-accessories",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/trendy-colorful-round-sunglasses-for-festival-and-rave-party-accessories/",
+      "date_created": "2025-04-22T21:46:01",
+      "date_created_gmt": "2025-04-22T21:46:01",
+      "date_modified": "2025-04-23T18:44:29",
+      "date_modified_gmt": "2025-04-23T18:44:29",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<p>Upgrade your festival look with these trendy, colorful round sunglasses, ideal for rave parties, music festivals, and outdoor events.</p>",
+      "short_description": "<p>Vibrant round sunglasses perfect for festivals and rave parties, adding colorful flair to your festival accessories with trendy, eye-catching design.</p>",
+      "sku": "3256804272360786",
+      "price": "6.09",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 361,
+          "name": "Accessories",
+          "slug": "accessories"
+        },
+        {
+          "id": 379,
+          "name": "Festival Rave Sunglasses",
+          "slug": "festival-rave-sunglasses"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 11816,
+          "date_created": "2025-04-22T21:46:01",
+          "date_created_gmt": "2025-04-22T21:46:01",
+          "date_modified": "2025-04-22T21:46:01",
+          "date_modified_gmt": "2025-04-22T21:46:01",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S160f4f1b8d1943a181c857754dc1e9fdW.webp",
+          "name": "kf-S160f4f1b8d1943a181c857754dc1e9fdW",
+          "alt": "Trendy colorful round sunglasses for festival and rave parties, vibrant accessory with eye-catching design and UV protection"
+        },
+        {
+          "id": 11878,
+          "date_created": "2025-04-22T21:46:21",
+          "date_created_gmt": "2025-04-22T21:46:21",
+          "date_modified": "2025-04-22T21:46:21",
+          "date_modified_gmt": "2025-04-22T21:46:21",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sd1bf2319b4694c56ab4f1602aa741bb5D.webp",
+          "name": "kf-Sd1bf2319b4694c56ab4f1602aa741bb5D",
+          "alt": "Trendy colorful round sunglasses for festival and rave parties, vibrant accessory with eye-catching design and UV protection"
+        },
+        {
+          "id": 11879,
+          "date_created": "2025-04-22T21:46:22",
+          "date_created_gmt": "2025-04-22T21:46:22",
+          "date_modified": "2025-04-22T21:46:22",
+          "date_modified_gmt": "2025-04-22T21:46:22",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S91dbe8f5d75a4582a6bf6f47756232ffW.webp",
+          "name": "kf-S91dbe8f5d75a4582a6bf6f47756232ffW",
+          "alt": "Trendy colorful round sunglasses for festival and rave parties, vibrant accessory with eye-catching design and UV protection"
+        },
+        {
+          "id": 11880,
+          "date_created": "2025-04-22T21:46:22",
+          "date_created_gmt": "2025-04-22T21:46:22",
+          "date_modified": "2025-04-22T21:46:22",
+          "date_modified_gmt": "2025-04-22T21:46:22",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sd676f61f6305453094d1feb47066301aj.webp",
+          "name": "kf-Sd676f61f6305453094d1feb47066301aj",
+          "alt": "Trendy colorful round sunglasses for festival and rave parties, vibrant accessory with eye-catching design and UV protection"
+        },
+        {
+          "id": 11881,
+          "date_created": "2025-04-22T21:46:23",
+          "date_created_gmt": "2025-04-22T21:46:23",
+          "date_modified": "2025-04-22T21:46:23",
+          "date_modified_gmt": "2025-04-22T21:46:23",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S98708ee050e742dd982d9c3439d20b67d.webp",
+          "name": "kf-S98708ee050e742dd982d9c3439d20b67d",
+          "alt": "Trendy colorful round sunglasses for festival and rave parties, vibrant accessory with eye-catching design and UV protection"
+        },
+        {
+          "id": 11882,
+          "date_created": "2025-04-22T21:46:24",
+          "date_created_gmt": "2025-04-22T21:46:24",
+          "date_modified": "2025-04-22T21:46:24",
+          "date_modified_gmt": "2025-04-22T21:46:24",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S33b7f0e0a6994e0da775665558c53d5cU.webp",
+          "name": "kf-S33b7f0e0a6994e0da775665558c53d5cU",
+          "alt": "Trendy colorful round sunglasses for festival and rave parties, vibrant accessory with eye-catching design and UV protection"
+        }
+      ],
+      "attributes": [
+        {
+          "id": 2,
+          "name": "lenses color",
+          "slug": "pa_lenses-color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "Black-Black grey",
+            "Black-Red",
+            "Gold-Black grey",
+            "Gold-Blue",
+            "Gold-Green",
+            "Gold-Purple",
+            "Gold-Red",
+            "Gold-Tea",
+            "Gold-Yellow",
+            "Silver-Black grey"
+          ]
+        },
+        {
+          "id": 3,
+          "name": "frame color",
+          "slug": "pa_frame-color",
+          "position": 1,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "WHITE"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        11817,
+        11818,
+        11819,
+        11820,
+        11821,
+        11822,
+        11824,
+        11825,
+        11826,
+        11827
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>6.09</bdi></span> &ndash; <span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>6.73</bdi></span>",
+      "related_ids": [
+        4725,
+        6171,
+        5962,
+        6080,
+        4823
+      ],
+      "meta_data": [
+        {
+          "id": 167765,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256804272360786"
+        },
+        {
+          "key": "_seo_optimized",
+          "value": "yes"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/11814",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 11804,
+      "name": "Unique Cloud-Shaped Festival Sunglasses with Teardrop Dangles for Rave and Music Festivals",
+      "slug": "unique-cloud-shaped-festival-sunglasses-with-teardrop-dangles-for-rave-and-music-festivals",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/unique-cloud-shaped-festival-sunglasses-with-teardrop-dangles-for-rave-and-music-festivals/",
+      "date_created": "2025-04-22T21:45:56",
+      "date_created_gmt": "2025-04-22T21:45:56",
+      "date_modified": "2025-04-23T18:44:29",
+      "date_modified_gmt": "2025-04-23T18:44:29",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<p>Explore vibrant cloud-shaped festival sunglasses with teardrop dangles, ideal for rave, music festivals, and parties. Elevate your festival style with these eye-catching accessories.</p>",
+      "short_description": "<p>Unique cloud-shaped festival sunglasses with teardrop dangles, perfect for rave, music festivals, and concerts. Bold, stylish eyewear for a standout festival look.</p>",
+      "sku": "3256807290608574",
+      "price": "11.33",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 361,
+          "name": "Accessories",
+          "slug": "accessories"
+        },
+        {
+          "id": 379,
+          "name": "Festival Rave Sunglasses",
+          "slug": "festival-rave-sunglasses"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 11806,
+          "date_created": "2025-04-22T21:45:57",
+          "date_created_gmt": "2025-04-22T21:45:57",
+          "date_modified": "2025-04-22T21:45:57",
+          "date_modified_gmt": "2025-04-22T21:45:57",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S12e64f4fbfc74fb7a8843a66422175f0C.webp",
+          "name": "kf-S12e64f4fbfc74fb7a8843a66422175f0C",
+          "alt": "Unique cloud-shaped festival sunglasses with teardrop dangles, perfect for rave, music festivals, and concerts. Bold and stylish festival eyewear."
+        },
+        {
+          "id": 11858,
+          "date_created": "2025-04-22T21:46:14",
+          "date_created_gmt": "2025-04-22T21:46:14",
+          "date_modified": "2025-04-22T21:46:14",
+          "date_modified_gmt": "2025-04-22T21:46:14",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S54e502228a3240298518c851ffa6dd08k.webp",
+          "name": "kf-S54e502228a3240298518c851ffa6dd08k",
+          "alt": "Unique cloud-shaped festival sunglasses with teardrop dangles, perfect for rave, music festivals, and concerts. Bold and stylish festival eyewear."
+        },
+        {
+          "id": 11861,
+          "date_created": "2025-04-22T21:46:15",
+          "date_created_gmt": "2025-04-22T21:46:15",
+          "date_modified": "2025-04-22T21:46:15",
+          "date_modified_gmt": "2025-04-22T21:46:15",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S94fdc6c8f1b54c6e84e8c1bd5e4348fdT.webp",
+          "name": "kf-S94fdc6c8f1b54c6e84e8c1bd5e4348fdT",
+          "alt": "Unique cloud-shaped festival sunglasses with teardrop dangles, perfect for rave, music festivals, and concerts. Bold and stylish festival eyewear."
+        },
+        {
+          "id": 11864,
+          "date_created": "2025-04-22T21:46:15",
+          "date_created_gmt": "2025-04-22T21:46:15",
+          "date_modified": "2025-04-22T21:46:15",
+          "date_modified_gmt": "2025-04-22T21:46:15",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S02e46ba45d04425fb628818fb5db4b95n.webp",
+          "name": "kf-S02e46ba45d04425fb628818fb5db4b95n",
+          "alt": "Unique cloud-shaped festival sunglasses with teardrop dangles, perfect for rave, music festivals, and concerts. Bold and stylish festival eyewear."
+        },
+        {
+          "id": 11867,
+          "date_created": "2025-04-22T21:46:16",
+          "date_created_gmt": "2025-04-22T21:46:16",
+          "date_modified": "2025-04-22T21:46:16",
+          "date_modified_gmt": "2025-04-22T21:46:16",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S8a935f9a63d94f8c9b9e6bea2c444fe0I.webp",
+          "name": "kf-S8a935f9a63d94f8c9b9e6bea2c444fe0I",
+          "alt": "Unique cloud-shaped festival sunglasses with teardrop dangles, perfect for rave, music festivals, and concerts. Bold and stylish festival eyewear."
+        },
+        {
+          "id": 11870,
+          "date_created": "2025-04-22T21:46:17",
+          "date_created_gmt": "2025-04-22T21:46:17",
+          "date_modified": "2025-04-22T21:46:17",
+          "date_modified_gmt": "2025-04-22T21:46:17",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Scf590d60520f4a9a90b7309047dbd350B.webp",
+          "name": "kf-Scf590d60520f4a9a90b7309047dbd350B",
+          "alt": "Unique cloud-shaped festival sunglasses with teardrop dangles, perfect for rave, music festivals, and concerts. Bold and stylish festival eyewear."
+        }
+      ],
+      "attributes": [
+        {
+          "id": 2,
+          "name": "lenses color",
+          "slug": "pa_lenses-color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "Black",
+            "Blue",
+            "Pink",
+            "Purple",
+            "Red",
+            "Sky blue",
+            "Yellow"
+          ]
+        },
+        {
+          "id": 3,
+          "name": "frame color",
+          "slug": "pa_frame-color",
+          "position": 1,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "As Shown"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        11807,
+        11808,
+        11809,
+        11810,
+        11811,
+        11812,
+        11813
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>11.33</bdi></span> &ndash; <span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>12.01</bdi></span>",
+      "related_ids": [
+        4800,
+        5632,
+        6080,
+        5951,
+        6055
+      ],
+      "meta_data": [
+        {
+          "id": 167565,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256807290608574"
+        },
+        {
+          "key": "_seo_optimized",
+          "value": "yes"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/11804",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 11792,
+      "name": "Unique Flame-Shaped Festival & Rave Sunglasses for Ultimate Party Style",
+      "slug": "unique-flame-shaped-festival-rave-sunglasses-for-ultimate-party-style",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/unique-flame-shaped-festival-rave-sunglasses-for-ultimate-party-style/",
+      "date_created": "2025-04-22T21:45:52",
+      "date_created_gmt": "2025-04-22T21:45:52",
+      "date_modified": "2025-04-23T18:44:29",
+      "date_modified_gmt": "2025-04-23T18:44:29",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<p>Stand out at festivals and raves with these <strong>unique flame-shaped sunglasses</strong>, adding fiery style and vibrant color to your party look for unforgettable nights.</p>",
+      "short_description": "<p>Vibrant flame-shaped sunglasses perfect for festivals and raves, designed to enhance your party style with bold, colorful, and eye-catching accessories for music festivals and nightlife events.</p>",
+      "sku": "3256805663268744",
+      "price": "10.05",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 361,
+          "name": "Accessories",
+          "slug": "accessories"
+        },
+        {
+          "id": 379,
+          "name": "Festival Rave Sunglasses",
+          "slug": "festival-rave-sunglasses"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 11794,
+          "date_created": "2025-04-22T21:45:53",
+          "date_created_gmt": "2025-04-22T21:45:53",
+          "date_modified": "2025-04-22T21:45:53",
+          "date_modified_gmt": "2025-04-22T21:45:53",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S43f2cbbda8c741ddb29bd01928b6adb5H.webp",
+          "name": "kf-S43f2cbbda8c741ddb29bd01928b6adb5H",
+          "alt": "Vibrant flame-shaped festival and rave sunglasses for bold party style, colorful accessories for music festivals and nightlife events."
+        },
+        {
+          "id": 11830,
+          "date_created": "2025-04-22T21:46:07",
+          "date_created_gmt": "2025-04-22T21:46:07",
+          "date_modified": "2025-04-22T21:46:07",
+          "date_modified_gmt": "2025-04-22T21:46:07",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S0c2c7a6ff1d347e9a987565cfbedcac4q.webp",
+          "name": "kf-S0c2c7a6ff1d347e9a987565cfbedcac4q",
+          "alt": "Vibrant flame-shaped festival and rave sunglasses for bold party style, colorful accessories for music festivals and nightlife events."
+        },
+        {
+          "id": 11832,
+          "date_created": "2025-04-22T21:46:07",
+          "date_created_gmt": "2025-04-22T21:46:07",
+          "date_modified": "2025-04-22T21:46:07",
+          "date_modified_gmt": "2025-04-22T21:46:07",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sd08d89e9daeb46e99ecab195ba1ac471p.webp",
+          "name": "kf-Sd08d89e9daeb46e99ecab195ba1ac471p",
+          "alt": "Vibrant flame-shaped festival and rave sunglasses for bold party style, colorful accessories for music festivals and nightlife events."
+        },
+        {
+          "id": 11836,
+          "date_created": "2025-04-22T21:46:08",
+          "date_created_gmt": "2025-04-22T21:46:08",
+          "date_modified": "2025-04-22T21:46:08",
+          "date_modified_gmt": "2025-04-22T21:46:08",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S6e28eecf26354e05a76f030d4e4053d9q.webp",
+          "name": "kf-S6e28eecf26354e05a76f030d4e4053d9q",
+          "alt": "Vibrant flame-shaped festival and rave sunglasses for bold party style, colorful accessories for music festivals and nightlife events."
+        },
+        {
+          "id": 11839,
+          "date_created": "2025-04-22T21:46:09",
+          "date_created_gmt": "2025-04-22T21:46:09",
+          "date_modified": "2025-04-22T21:46:09",
+          "date_modified_gmt": "2025-04-22T21:46:09",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sbd125274fbfe453890333b5dd55b0ce9d.webp",
+          "name": "kf-Sbd125274fbfe453890333b5dd55b0ce9d",
+          "alt": "Vibrant flame-shaped festival and rave sunglasses for bold party style, colorful accessories for music festivals and nightlife events."
+        },
+        {
+          "id": 11842,
+          "date_created": "2025-04-22T21:46:09",
+          "date_created_gmt": "2025-04-22T21:46:09",
+          "date_modified": "2025-04-22T21:46:09",
+          "date_modified_gmt": "2025-04-22T21:46:09",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S2133abcc12ba4ea285c72d28dfb8097ar.webp",
+          "name": "kf-S2133abcc12ba4ea285c72d28dfb8097ar",
+          "alt": "Vibrant flame-shaped festival and rave sunglasses for bold party style, colorful accessories for music festivals and nightlife events."
+        }
+      ],
+      "attributes": [
+        {
+          "id": 2,
+          "name": "lenses color",
+          "slug": "pa_lenses-color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "black gray",
+            "Gold purple",
+            "Green",
+            "Pink",
+            "Purple",
+            "Red",
+            "Silver"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        11795,
+        11796,
+        11797,
+        11799,
+        11800,
+        11801,
+        11803
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>10.05</bdi></span> &ndash; <span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>10.69</bdi></span>",
+      "related_ids": [
+        5951,
+        5798,
+        5632,
+        5646,
+        4752
+      ],
+      "meta_data": [
+        {
+          "id": 167372,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256805663268744"
+        },
+        {
+          "key": "_seo_optimized",
+          "value": "yes"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/11792",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 10675,
+      "name": "Neon Heart-Shaped Glitter Sunglasses for Festivals and Raves",
+      "slug": "neon-heart-shaped-glitter-sunglasses-for-festivals-and-raves",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/neon-heart-shaped-glitter-sunglasses-for-festivals-and-raves/",
+      "date_created": "2025-04-14T02:18:16",
+      "date_created_gmt": "2025-04-14T02:18:16",
+      "date_modified": "2025-04-14T02:21:11",
+      "date_modified_gmt": "2025-04-14T02:21:11",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<p>Illuminate your festival experience with these vibrant neon heart-shaped glitter sunglasses, ideal for raves and parties, making your outfit stand out.</p>",
+      "short_description": "<p>Bright neon heart-shaped glitter sunglasses perfect for festivals and raves, adding a fun and stylish glow to your party look.</p>",
+      "sku": "3256806779989405",
+      "price": "8.11",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 361,
+          "name": "Accessories",
+          "slug": "accessories"
+        },
+        {
+          "id": 379,
+          "name": "Festival Rave Sunglasses",
+          "slug": "festival-rave-sunglasses"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 10677,
+          "date_created": "2025-04-14T02:18:17",
+          "date_created_gmt": "2025-04-14T02:18:17",
+          "date_modified": "2025-04-14T02:18:17",
+          "date_modified_gmt": "2025-04-14T02:18:17",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sc9f4011801b244dba3ecc5a88f8b3bcfz.webp",
+          "name": "kf-Sc9f4011801b244dba3ecc5a88f8b3bcfz",
+          "alt": "Bright neon heart-shaped glitter sunglasses for festivals and raves, perfect for party glow, style, and fun, with vibrant LED illumination."
+        },
+        {
+          "id": 10794,
+          "date_created": "2025-04-14T02:18:44",
+          "date_created_gmt": "2025-04-14T02:18:44",
+          "date_modified": "2025-04-14T02:18:44",
+          "date_modified_gmt": "2025-04-14T02:18:44",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Saccbf55b6eae42288197d30905fbf303D.webp",
+          "name": "kf-Saccbf55b6eae42288197d30905fbf303D",
+          "alt": "Bright neon heart-shaped glitter sunglasses for festivals and raves, perfect for party glow, style, and fun, with vibrant LED illumination."
+        },
+        {
+          "id": 10797,
+          "date_created": "2025-04-14T02:18:44",
+          "date_created_gmt": "2025-04-14T02:18:44",
+          "date_modified": "2025-04-14T02:18:44",
+          "date_modified_gmt": "2025-04-14T02:18:44",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sc0dabff0b20a43beaead2100ed70a0b2e.webp",
+          "name": "kf-Sc0dabff0b20a43beaead2100ed70a0b2e",
+          "alt": "Bright neon heart-shaped glitter sunglasses for festivals and raves, perfect for party glow, style, and fun, with vibrant LED illumination."
+        },
+        {
+          "id": 10800,
+          "date_created": "2025-04-14T02:18:45",
+          "date_created_gmt": "2025-04-14T02:18:45",
+          "date_modified": "2025-04-14T02:18:45",
+          "date_modified_gmt": "2025-04-14T02:18:45",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S707c502fd83943dc9997101187d90a68N.webp",
+          "name": "kf-S707c502fd83943dc9997101187d90a68N",
+          "alt": "Bright neon heart-shaped glitter sunglasses for festivals and raves, perfect for party glow, style, and fun, with vibrant LED illumination."
+        }
+      ],
+      "attributes": [
+        {
+          "id": 1,
+          "name": "Color",
+          "slug": "pa_color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "no light1",
+            "no light2",
+            "no light3",
+            "Pink1",
+            "Pink2",
+            "White"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Size",
+          "slug": "pa_size",
+          "position": 1,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "1PCS"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        10678,
+        10680,
+        10681,
+        10683,
+        10685,
+        10686
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>8.11</bdi></span> &ndash; <span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>15.05</bdi></span>",
+      "related_ids": [
+        4760,
+        5632,
+        4808,
+        4800,
+        4784
+      ],
+      "meta_data": [
+        {
+          "id": 148760,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256806779989405"
+        },
+        {
+          "key": "_seo_optimized",
+          "value": "yes"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/10675",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 10666,
+      "name": "Unique Batman Logo Sunglasses for Festival and Rave Parties",
+      "slug": "unique-batman-logo-sunglasses-for-festival-and-rave-parties",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/unique-batman-logo-sunglasses-for-festival-and-rave-parties/",
+      "date_created": "2025-04-14T02:18:13",
+      "date_created_gmt": "2025-04-14T02:18:13",
+      "date_modified": "2025-04-14T02:21:11",
+      "date_modified_gmt": "2025-04-14T02:21:11",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<p>Stand out at festivals and raves with these <strong>Batman logo sunglasses</strong>, combining <em>stylish design</em> and <em>bright yellow lenses</em> for an eye-catching appearance.</p>",
+      "short_description": "<p>Unique Batman logo sunglasses perfect for festivals and raves, featuring bold design and vibrant yellow lenses for an edgy party look.</p>",
+      "sku": "3256806864115736",
+      "price": "18.05",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 361,
+          "name": "Accessories",
+          "slug": "accessories"
+        },
+        {
+          "id": 379,
+          "name": "Festival Rave Sunglasses",
+          "slug": "festival-rave-sunglasses"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 10668,
+          "date_created": "2025-04-14T02:18:14",
+          "date_created_gmt": "2025-04-14T02:18:14",
+          "date_modified": "2025-04-14T02:18:14",
+          "date_modified_gmt": "2025-04-14T02:18:14",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Secdfb781490049579c547a67b9df8aecX.webp",
+          "name": "kf-Secdfb781490049579c547a67b9df8aecX",
+          "alt": "Unique Batman logo sunglasses with vibrant yellow lenses, perfect for festivals and rave parties, edgy party accessory."
+        },
+        {
+          "id": 10781,
+          "date_created": "2025-04-14T02:18:41",
+          "date_created_gmt": "2025-04-14T02:18:41",
+          "date_modified": "2025-04-14T02:18:41",
+          "date_modified_gmt": "2025-04-14T02:18:41",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S71f820836eed43a0bb671a9fcc3a2346k.webp",
+          "name": "kf-S71f820836eed43a0bb671a9fcc3a2346k",
+          "alt": "Unique Batman logo sunglasses with vibrant yellow lenses, perfect for festivals and rave parties, edgy party accessory."
+        },
+        {
+          "id": 10784,
+          "date_created": "2025-04-14T02:18:41",
+          "date_created_gmt": "2025-04-14T02:18:41",
+          "date_modified": "2025-04-14T02:18:41",
+          "date_modified_gmt": "2025-04-14T02:18:41",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sd3922c95a61147efbe8c8c84f9178decz.webp",
+          "name": "kf-Sd3922c95a61147efbe8c8c84f9178decz",
+          "alt": "Unique Batman logo sunglasses with vibrant yellow lenses, perfect for festivals and rave parties, edgy party accessory."
+        },
+        {
+          "id": 10786,
+          "date_created": "2025-04-14T02:18:42",
+          "date_created_gmt": "2025-04-14T02:18:42",
+          "date_modified": "2025-04-14T02:18:42",
+          "date_modified_gmt": "2025-04-14T02:18:42",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S3b809447d5234fad85b068d4ea038fbda.webp",
+          "name": "kf-S3b809447d5234fad85b068d4ea038fbda",
+          "alt": "Unique Batman logo sunglasses with vibrant yellow lenses, perfect for festivals and rave parties, edgy party accessory."
+        },
+        {
+          "id": 10789,
+          "date_created": "2025-04-14T02:18:42",
+          "date_created_gmt": "2025-04-14T02:18:42",
+          "date_modified": "2025-04-14T02:18:42",
+          "date_modified_gmt": "2025-04-14T02:18:42",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sad1abe6153de4274ba64e02d45cde280p.webp",
+          "name": "kf-Sad1abe6153de4274ba64e02d45cde280p",
+          "alt": "Unique Batman logo sunglasses with vibrant yellow lenses, perfect for festivals and rave parties, edgy party accessory."
+        },
+        {
+          "id": 10792,
+          "date_created": "2025-04-14T02:18:43",
+          "date_created_gmt": "2025-04-14T02:18:43",
+          "date_modified": "2025-04-14T02:18:43",
+          "date_modified_gmt": "2025-04-14T02:18:43",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S2023498811f740c7a9c7d774b19de2b3G.webp",
+          "name": "kf-S2023498811f740c7a9c7d774b19de2b3G",
+          "alt": "Unique Batman logo sunglasses with vibrant yellow lenses, perfect for festivals and rave parties, edgy party accessory."
+        }
+      ],
+      "attributes": [
+        {
+          "id": 2,
+          "name": "lenses color",
+          "slug": "pa_lenses-color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "gray-yellow",
+            "green-green"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        10670,
+        10671
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>18.05</bdi></span> &ndash; <span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>19.43</bdi></span>",
+      "related_ids": [
+        6055,
+        4792,
+        4784,
+        5656,
+        6080
+      ],
+      "meta_data": [
+        {
+          "id": 148672,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256806864115736"
+        },
+        {
+          "key": "_seo_optimized",
+          "value": "yes"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/10666",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 10626,
+      "name": "Colorful Strawberry-Shaped Sunglasses for Festivals and Raves",
+      "slug": "colorful-strawberry-shaped-sunglasses-for-festivals-and-raves",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/colorful-strawberry-shaped-sunglasses-for-festivals-and-raves/",
+      "date_created": "2025-04-14T02:18:01",
+      "date_created_gmt": "2025-04-14T02:18:01",
+      "date_modified": "2025-04-14T02:21:12",
+      "date_modified_gmt": "2025-04-14T02:21:12",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<p>Colorful strawberry-shaped sunglasses designed for festivals and raves, these quirky accessories offer a fun and vibrant addition to your festival attire. Perfect for outdoor music events and parties, they combine style and comfort in a playful design.</p>",
+      "short_description": "<p>Bright strawberry-shaped sunglasses perfect for festivals and raves, adding a fun, colorful touch to your festival look. Lightweight and stylish for outdoor events.</p>",
+      "sku": "3256808358260295",
+      "price": "8.05",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 361,
+          "name": "Accessories",
+          "slug": "accessories"
+        },
+        {
+          "id": 379,
+          "name": "Festival Rave Sunglasses",
+          "slug": "festival-rave-sunglasses"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 10628,
+          "date_created": "2025-04-14T02:18:01",
+          "date_created_gmt": "2025-04-14T02:18:01",
+          "date_modified": "2025-04-14T02:18:01",
+          "date_modified_gmt": "2025-04-14T02:18:01",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S1a0ef581e9f24259b54458b2085e81abY.webp",
+          "name": "kf-S1a0ef581e9f24259b54458b2085e81abY",
+          "alt": "Colorful strawberry-shaped sunglasses for festivals and raves, fun and trendy outdoor festival eyewear, lightweight and vibrant"
+        }
+      ],
+      "attributes": [
+        {
+          "id": 2,
+          "name": "lenses color",
+          "slug": "pa_lenses-color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "Black",
+            "Deep Purple",
+            "Green",
+            "Light Blue",
+            "Light Purple",
+            "Pink",
+            "Red",
+            "Yellow"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        10629,
+        10631,
+        10632,
+        10633,
+        10635,
+        10636,
+        10638,
+        10639
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>8.05</bdi></span> &ndash; <span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>10.61</bdi></span>",
+      "related_ids": [
+        4725,
+        6727,
+        4768,
+        4760,
+        6171
+      ],
+      "meta_data": [
+        {
+          "id": 148147,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256808358260295"
+        },
+        {
+          "key": "_seo_optimized",
+          "value": "yes"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/10626",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 10596,
+      "name": "Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events",
+      "slug": "vibrant-festival-and-rave-sunglasses-bold-colored-shades-for-edm-events",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/vibrant-festival-and-rave-sunglasses-bold-colored-shades-for-edm-events/",
+      "date_created": "2025-04-14T02:17:49",
+      "date_created_gmt": "2025-04-14T02:17:49",
+      "date_modified": "2025-04-14T02:21:12",
+      "date_modified_gmt": "2025-04-14T02:21:12",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<p>Stylish, colorful sunglasses ideal for EDM festivals, rave parties, and outdoor music events. Enhance your festival look with bold shades designed for a vibrant, energetic vibe.</p>",
+      "short_description": "<p>Bright, bold colored festival sunglasses perfect for EDM events, outdoor parties, and rave festivals. Trendy, UV-protected shades for vibrant festival style.</p>",
+      "sku": "3256808071924257",
+      "price": "5.66",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 361,
+          "name": "Accessories",
+          "slug": "accessories"
+        },
+        {
+          "id": 379,
+          "name": "Festival Rave Sunglasses",
+          "slug": "festival-rave-sunglasses"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 10599,
+          "date_created": "2025-04-14T02:17:50",
+          "date_created_gmt": "2025-04-14T02:17:50",
+          "date_modified": "2025-04-14T02:17:50",
+          "date_modified_gmt": "2025-04-14T02:17:50",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S43701331b1f24175a1af67c0da2c52e69.webp",
+          "name": "kf-S43701331b1f24175a1af67c0da2c52e69",
+          "alt": "Colorful festival sunglasses with bold red and yellow tinted lenses, UV-protected trendy shades for rave festivals and EDM events"
+        },
+        {
+          "id": 10687,
+          "date_created": "2025-04-14T02:18:19",
+          "date_created_gmt": "2025-04-14T02:18:19",
+          "date_modified": "2025-04-14T02:18:19",
+          "date_modified_gmt": "2025-04-14T02:18:19",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sf47ef80f753847e8ae0c8ac3490f7de7m.webp",
+          "name": "kf-Sf47ef80f753847e8ae0c8ac3490f7de7m",
+          "alt": "Colorful festival sunglasses with bold red and yellow tinted lenses, UV-protected trendy shades for rave festivals and EDM events"
+        },
+        {
+          "id": 10688,
+          "date_created": "2025-04-14T02:18:20",
+          "date_created_gmt": "2025-04-14T02:18:20",
+          "date_modified": "2025-04-14T02:18:20",
+          "date_modified_gmt": "2025-04-14T02:18:20",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Se07d55fcae1c406fa2679b6be83ef99b2.webp",
+          "name": "kf-Se07d55fcae1c406fa2679b6be83ef99b2",
+          "alt": "Colorful festival sunglasses with bold red and yellow tinted lenses, UV-protected trendy shades for rave festivals and EDM events"
+        }
+      ],
+      "attributes": [
+        {
+          "id": 2,
+          "name": "lenses color",
+          "slug": "pa_lenses-color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "Black Grey",
+            "Blue pink",
+            "Clear White",
+            "Dark Blue",
+            "Dark Purple",
+            "Gradient Blue",
+            "Gray Blue",
+            "Gray Pink",
+            "Light Blue",
+            "Light Purple",
+            "Orange yellow",
+            "Pink",
+            "Red",
+            "Yellow"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        10600,
+        10602,
+        10604,
+        10605,
+        10607,
+        10608,
+        10610,
+        10612,
+        10613,
+        10615,
+        10616,
+        10618,
+        10620,
+        10621
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>5.66</bdi></span> &ndash; <span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>5.89</bdi></span>",
+      "related_ids": [
+        4768,
+        6727,
+        5656,
+        6080,
+        4792
+      ],
+      "meta_data": [
+        {
+          "id": 147753,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256808071924257"
+        },
+        {
+          "key": "_seo_optimized",
+          "value": "yes"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/10596",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 10533,
+      "name": "Neon LED Glasses for Festivals and Raves - Colorful Glowing Sunglasses with Light-Up Frames",
+      "slug": "neon-led-glasses-for-festivals-and-raves-colorful-glowing-sunglasses-with-light-up-frames",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/neon-led-glasses-for-festivals-and-raves-colorful-glowing-sunglasses-with-light-up-frames/",
+      "date_created": "2025-04-14T02:17:23",
+      "date_created_gmt": "2025-04-14T02:17:23",
+      "date_modified": "2025-04-14T02:21:12",
+      "date_modified_gmt": "2025-04-14T02:21:12",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<p>Experience the ultimate festival accessory with neon LED glasses that glow in vibrant colors, creating a stunning visual impact at raves and parties.</p> <p>Light-up frames enhance your style while ensuring you stand out in any crowd.</p>",
+      "short_description": "<p>Vibrant neon LED glasses perfect for festivals and raves, featuring colorful glow-up frames for an electrifying party experience.</p>",
+      "sku": "3256806853212571",
+      "price": "15.17",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 361,
+          "name": "Accessories",
+          "slug": "accessories"
+        },
+        {
+          "id": 379,
+          "name": "Festival Rave Sunglasses",
+          "slug": "festival-rave-sunglasses"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 10535,
+          "date_created": "2025-04-14T02:17:25",
+          "date_created_gmt": "2025-04-14T02:17:25",
+          "date_modified": "2025-04-14T02:17:25",
+          "date_modified_gmt": "2025-04-14T02:17:25",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S7d811143470e4af3bac81447e05b1b26X.webp",
+          "name": "kf-S7d811143470e4af3bac81447e05b1b26X",
+          "alt": "Colorful neon LED glasses with glowing frames, perfect for festivals and raves, featuring vibrant light-up sunglasses for party fun."
+        },
+        {
+          "id": 10590,
+          "date_created": "2025-04-14T02:17:45",
+          "date_created_gmt": "2025-04-14T02:17:45",
+          "date_modified": "2025-04-14T02:17:45",
+          "date_modified_gmt": "2025-04-14T02:17:45",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S174ac0abe97a4a659baef7a476e54487I.webp",
+          "name": "kf-S174ac0abe97a4a659baef7a476e54487I",
+          "alt": "Colorful neon LED glasses with glowing frames, perfect for festivals and raves, featuring vibrant light-up sunglasses for party fun."
+        },
+        {
+          "id": 10591,
+          "date_created": "2025-04-14T02:17:46",
+          "date_created_gmt": "2025-04-14T02:17:46",
+          "date_modified": "2025-04-14T02:17:46",
+          "date_modified_gmt": "2025-04-14T02:17:46",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sd43a1ee933d4477496fa39076eb53cb2W.webp",
+          "name": "kf-Sd43a1ee933d4477496fa39076eb53cb2W",
+          "alt": "Colorful neon LED glasses with glowing frames, perfect for festivals and raves, featuring vibrant light-up sunglasses for party fun."
+        },
+        {
+          "id": 10592,
+          "date_created": "2025-04-14T02:17:46",
+          "date_created_gmt": "2025-04-14T02:17:46",
+          "date_modified": "2025-04-14T02:17:46",
+          "date_modified_gmt": "2025-04-14T02:17:46",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S7ac42a773c9d481197aa1790d1075f0dM.webp",
+          "name": "kf-S7ac42a773c9d481197aa1790d1075f0dM",
+          "alt": "Colorful neon LED glasses with glowing frames, perfect for festivals and raves, featuring vibrant light-up sunglasses for party fun."
+        }
+      ],
+      "attributes": [
+        {
+          "id": 1,
+          "name": "Color",
+          "slug": "pa_color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10",
+            "11 just married",
+            "12 just married",
+            "13 just married",
+            "14 just married",
+            "15 just married",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31",
+            "32",
+            "33",
+            "34",
+            "35",
+            "36",
+            "37",
+            "38",
+            "39",
+            "40",
+            "41",
+            "42",
+            "43"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        10537,
+        10538,
+        10540,
+        10541,
+        10543,
+        10545,
+        10546,
+        10548,
+        10549,
+        10551,
+        10552,
+        10554,
+        10556,
+        10557,
+        10559,
+        10560,
+        10562,
+        10564,
+        10565,
+        10566,
+        10567,
+        10568,
+        10569,
+        10570,
+        10571,
+        10572,
+        10573,
+        10574,
+        10575,
+        10576,
+        10577,
+        10578,
+        10579,
+        10580,
+        10581,
+        10582,
+        10583,
+        10584,
+        10585,
+        10586,
+        10587,
+        10588,
+        10589
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>15.17</bdi></span> &ndash; <span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>23.27</bdi></span>",
+      "related_ids": [
+        4792,
+        4817,
+        4768,
+        5798,
+        5632
+      ],
+      "meta_data": [
+        {
+          "id": 146691,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256806853212571"
+        },
+        {
+          "key": "_seo_optimized",
+          "value": "yes"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/10533",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 10524,
+      "name": "Colorful Snowflake-Shaped Sunglasses for Winter Festivals and Raves",
+      "slug": "colorful-snowflake-shaped-sunglasses-for-winter-festivals-and-raves",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/colorful-snowflake-shaped-sunglasses-for-winter-festivals-and-raves/",
+      "date_created": "2025-04-14T02:17:19",
+      "date_created_gmt": "2025-04-14T02:17:19",
+      "date_modified": "2025-04-14T02:21:12",
+      "date_modified_gmt": "2025-04-14T02:21:12",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<p>Enjoy winter festivals and raves with these vibrant, snowflake-shaped sunglasses designed to add flair to your festival attire and ensure eye protection in style.</p>",
+      "short_description": "<p>Bright, colorful snowflake-shaped sunglasses perfect for winter festivals and raves, making a bold style statement while protecting your eyes and enhancing your festival experience.</p>",
+      "sku": "3256808517071967",
+      "price": "11.44",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 361,
+          "name": "Accessories",
+          "slug": "accessories"
+        },
+        {
+          "id": 379,
+          "name": "Festival Rave Sunglasses",
+          "slug": "festival-rave-sunglasses"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 10526,
+          "date_created": "2025-04-14T02:17:20",
+          "date_created_gmt": "2025-04-14T02:17:20",
+          "date_modified": "2025-04-14T02:17:20",
+          "date_modified_gmt": "2025-04-14T02:17:20",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S00f6fbc044d84e3a99c983f8beed195eh.webp",
+          "name": "kf-S00f6fbc044d84e3a99c983f8beed195eh",
+          "alt": "Colorful snowflake-shaped sunglasses for winter festivals and raves, block sunlight, and make a bold style statement at parties."
+        },
+        {
+          "id": 10561,
+          "date_created": "2025-04-14T02:17:32",
+          "date_created_gmt": "2025-04-14T02:17:32",
+          "date_modified": "2025-04-14T02:17:32",
+          "date_modified_gmt": "2025-04-14T02:17:32",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sb278a4bc2b1848e196edf8fd1f439e33d.webp",
+          "name": "kf-Sb278a4bc2b1848e196edf8fd1f439e33d",
+          "alt": "Colorful snowflake-shaped sunglasses for winter festivals and raves, block sunlight, and make a bold style statement at parties."
+        }
+      ],
+      "attributes": [
+        {
+          "id": 1,
+          "name": "Color",
+          "slug": "pa_color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "Gradient Blue"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        10528
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>11.44</bdi></span>",
+      "related_ids": [
+        6171,
+        4752,
+        4823,
+        5646,
+        4725
+      ],
+      "meta_data": [
+        {
+          "id": 146620,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256808517071967"
+        },
+        {
+          "key": "_seo_optimized",
+          "value": "yes"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/10524",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 10506,
+      "name": "Colorful Neon Festival Sunglasses for Raves and Music Festivals",
+      "slug": "colorful-neon-festival-sunglasses-for-raves-and-music-festivals",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/colorful-neon-festival-sunglasses-for-raves-and-music-festivals/",
+      "date_created": "2025-04-14T02:17:13",
+      "date_created_gmt": "2025-04-14T02:17:13",
+      "date_modified": "2025-04-17T08:01:24",
+      "date_modified_gmt": "2025-04-17T08:01:24",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<p>Colorful neon sunglasses designed for raves and festivals, offering a bold style statement and eye protection with reflective lenses and vibrant colors.</p>",
+      "short_description": "<p>Vibrant neon festival sunglasses perfect for raves and music festivals. Bright, reflective, and stylish eyewear for an unforgettable party experience.</p>",
+      "sku": "3256807779015864",
+      "price": "5.16",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 361,
+          "name": "Accessories",
+          "slug": "accessories"
+        },
+        {
+          "id": 379,
+          "name": "Festival Rave Sunglasses",
+          "slug": "festival-rave-sunglasses"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 10508,
+          "date_created": "2025-04-14T02:17:14",
+          "date_created_gmt": "2025-04-14T02:17:14",
+          "date_modified": "2025-04-14T02:17:14",
+          "date_modified_gmt": "2025-04-14T02:17:14",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Scb4b31dc788a403a861fadf675655960C.webp",
+          "name": "kf-Scb4b31dc788a403a861fadf675655960C",
+          "alt": "Colorful neon festival sunglasses with reflective, vibrant lenses perfect for raves, music festivals, and party celebrations."
+        },
+        {
+          "id": 10534,
+          "date_created": "2025-04-14T02:17:24",
+          "date_created_gmt": "2025-04-14T02:17:24",
+          "date_modified": "2025-04-14T02:17:24",
+          "date_modified_gmt": "2025-04-14T02:17:24",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S93c8ff36aafb44b38b92123f7e9505ccH.webp",
+          "name": "kf-S93c8ff36aafb44b38b92123f7e9505ccH",
+          "alt": "Colorful neon festival sunglasses with reflective, vibrant lenses perfect for raves, music festivals, and party celebrations."
+        },
+        {
+          "id": 10536,
+          "date_created": "2025-04-14T02:17:25",
+          "date_created_gmt": "2025-04-14T02:17:25",
+          "date_modified": "2025-04-14T02:17:25",
+          "date_modified_gmt": "2025-04-14T02:17:25",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sfcaeb22f0c114c2790d81baa24d695911.webp",
+          "name": "kf-Sfcaeb22f0c114c2790d81baa24d695911",
+          "alt": "Colorful neon festival sunglasses with reflective, vibrant lenses perfect for raves, music festivals, and party celebrations."
+        }
+      ],
+      "attributes": [
+        {
+          "id": 2,
+          "name": "lenses color",
+          "slug": "pa_lenses-color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "Blue",
+            "Gray",
+            "Green",
+            "Pink",
+            "Purple",
+            "Red",
+            "Silver",
+            "Yellow silver"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        10510,
+        10511,
+        10513,
+        10514,
+        10516,
+        10518,
+        10519,
+        10521
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>5.16</bdi></span>",
+      "related_ids": [
+        4784,
+        5951,
+        4823,
+        4752,
+        7231
+      ],
+      "meta_data": [
+        {
+          "id": 146387,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256807779015864"
+        },
+        {
+          "key": "_seo_optimized",
+          "value": "yes"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/10506",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 10487,
+      "name": "Colorful Heart-Shaped Festival Sunglasses with Rhinestone Dangles for Rave Parties",
+      "slug": "colorful-heart-shaped-festival-sunglasses-with-rhinestone-dangles-for-rave-parties",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/colorful-heart-shaped-festival-sunglasses-with-rhinestone-dangles-for-rave-parties/",
+      "date_created": "2025-04-14T02:17:04",
+      "date_created_gmt": "2025-04-14T02:17:04",
+      "date_modified": "2025-04-14T09:43:17",
+      "date_modified_gmt": "2025-04-14T09:43:17",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<p>Stylish heart-shaped sunglasses in vibrant colors with rhinestone accents, ideal for rave parties, festivals, and concerts to add sparkle to your festival attire.</p>",
+      "short_description": "<p>Bright, colorful heart-shaped festival sunglasses with rhinestone dangles, perfect for rave parties, concerts, and music festivals to enhance your festival look and stand out.</p>",
+      "sku": "3256808072094685",
+      "price": "5.16",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 361,
+          "name": "Accessories",
+          "slug": "accessories"
+        },
+        {
+          "id": 379,
+          "name": "Festival Rave Sunglasses",
+          "slug": "festival-rave-sunglasses"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 10505,
+          "date_created": "2025-04-14T02:17:13",
+          "date_created_gmt": "2025-04-14T02:17:13",
+          "date_modified": "2025-04-14T02:17:13",
+          "date_modified_gmt": "2025-04-14T02:17:13",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S068295a68d1e46b09d537750abc83d9aQ.webp",
+          "name": "kf-S068295a68d1e46b09d537750abc83d9aQ",
+          "alt": "Colorful heart-shaped festival sunglasses with rhinestone dangles, perfect for rave parties, music festivals, and concerts."
+        },
+        {
+          "id": 10502,
+          "date_created": "2025-04-14T02:17:11",
+          "date_created_gmt": "2025-04-14T02:17:11",
+          "date_modified": "2025-04-14T02:17:11",
+          "date_modified_gmt": "2025-04-14T02:17:11",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Scc2c5c644841455d83c1bcd6b2782745Y.webp",
+          "name": "kf-Scc2c5c644841455d83c1bcd6b2782745Y",
+          "alt": "Colorful heart-shaped festival sunglasses with rhinestone dangles, perfect for rave parties, music festivals, and concerts."
+        },
+        {
+          "id": 10503,
+          "date_created": "2025-04-14T02:17:11",
+          "date_created_gmt": "2025-04-14T02:17:11",
+          "date_modified": "2025-04-14T02:17:11",
+          "date_modified_gmt": "2025-04-14T02:17:11",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sd67da760d17a4b84ba30138ce63efe1bL.webp",
+          "name": "kf-Sd67da760d17a4b84ba30138ce63efe1bL",
+          "alt": "Colorful heart-shaped festival sunglasses with rhinestone dangles, perfect for rave parties, music festivals, and concerts."
+        },
+        {
+          "id": 10504,
+          "date_created": "2025-04-14T02:17:12",
+          "date_created_gmt": "2025-04-14T02:17:12",
+          "date_modified": "2025-04-14T02:17:12",
+          "date_modified_gmt": "2025-04-14T02:17:12",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Saa98899ad03c48d89e82ed15f4f3b443W.webp",
+          "name": "kf-Saa98899ad03c48d89e82ed15f4f3b443W",
+          "alt": "Colorful heart-shaped festival sunglasses with rhinestone dangles, perfect for rave parties, music festivals, and concerts."
+        },
+        {
+          "id": 10505,
+          "date_created": "2025-04-14T02:17:13",
+          "date_created_gmt": "2025-04-14T02:17:13",
+          "date_modified": "2025-04-14T02:17:13",
+          "date_modified_gmt": "2025-04-14T02:17:13",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S068295a68d1e46b09d537750abc83d9aQ.webp",
+          "name": "kf-S068295a68d1e46b09d537750abc83d9aQ",
+          "alt": "Colorful heart-shaped festival sunglasses with rhinestone dangles, perfect for rave parties, music festivals, and concerts."
+        },
+        {
+          "id": 10507,
+          "date_created": "2025-04-14T02:17:14",
+          "date_created_gmt": "2025-04-14T02:17:14",
+          "date_modified": "2025-04-14T02:17:14",
+          "date_modified_gmt": "2025-04-14T02:17:14",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Saf275ea5aabd4585a6c8428581dc65f5H.webp",
+          "name": "kf-Saf275ea5aabd4585a6c8428581dc65f5H",
+          "alt": "Colorful heart-shaped festival sunglasses with rhinestone dangles, perfect for rave parties, music festivals, and concerts."
+        }
+      ],
+      "attributes": [
+        {
+          "id": 2,
+          "name": "lenses color",
+          "slug": "pa_lenses-color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "1 black 1 pink",
+            "1 green 1 blue",
+            "1 pink 1 blue",
+            "1 red 1 black",
+            "1 red 1 pink",
+            "1 yellow 1 purple",
+            "Black",
+            "Blue",
+            "Green",
+            "Pink",
+            "Purple",
+            "Red",
+            "Yellow"
+          ]
+        },
+        {
+          "id": 3,
+          "name": "frame color",
+          "slug": "pa_frame-color",
+          "position": 1,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "without case"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        10489,
+        10490,
+        10494,
+        10495,
+        10499,
+        10500,
+        10501
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>5.16</bdi></span>",
+      "related_ids": [
+        6055,
+        4800,
+        4768,
+        6727,
+        4725
+      ],
+      "meta_data": [
+        {
+          "id": 146051,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256808072094685"
+        },
+        {
+          "key": "_seo_optimized",
+          "value": "yes"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/10487",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 8251,
+      "name": "Vibrant Star-Shaped Festival Sunglasses for Rave and Music Festivals",
+      "slug": "vibrant-star-shaped-festival-sunglasses-for-rave-and-music-festivals",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/vibrant-star-shaped-festival-sunglasses-for-rave-and-music-festivals/",
+      "date_created": "2024-12-21T05:48:02",
+      "date_created_gmt": "2024-12-21T05:48:02",
+      "date_modified": "2025-02-02T07:27:23",
+      "date_modified_gmt": "2025-02-02T07:27:23",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<p>Enjoy your festival experience with these <strong>vibrant star-shaped sunglasses</strong>, ideal for rave and music festivals, adding a fun and trendy touch to your outfit.</p>",
+      "short_description": "<p>Vibrant star-shaped festival sunglasses perfect for rave, music festivals, and parties. Stylish, colorful, and eye-catching eyewear to elevate your festival look.</p>",
+      "sku": "3256803484237178",
+      "price": "9.99",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 361,
+          "name": "Accessories",
+          "slug": "accessories"
+        },
+        {
+          "id": 379,
+          "name": "Festival Rave Sunglasses",
+          "slug": "festival-rave-sunglasses"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 8252,
+          "date_created": "2024-12-21T05:48:03",
+          "date_created_gmt": "2024-12-21T05:48:03",
+          "date_modified": "2024-12-21T05:48:03",
+          "date_modified_gmt": "2024-12-21T05:48:03",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2024/12/kf-S34a9e1fc7b5343cf9329a59d1b3c5b18a.webp",
+          "name": "kf-S34a9e1fc7b5343cf9329a59d1b3c5b18a",
+          "alt": "Colorful star-shaped festival sunglasses perfect for rave, music festivals, and parties, with vibrant, eye-catching design."
+        },
+        {
+          "id": 8283,
+          "date_created": "2024-12-21T05:48:06",
+          "date_created_gmt": "2024-12-21T05:48:06",
+          "date_modified": "2024-12-21T05:48:06",
+          "date_modified_gmt": "2024-12-21T05:48:06",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2024/12/kf-S2e435896bbef41adb697c2b74e0df2f75.webp",
+          "name": "kf-S2e435896bbef41adb697c2b74e0df2f75",
+          "alt": "Colorful star-shaped festival sunglasses perfect for rave, music festivals, and parties, with vibrant, eye-catching design."
+        },
+        {
+          "id": 8284,
+          "date_created": "2024-12-21T05:48:07",
+          "date_created_gmt": "2024-12-21T05:48:07",
+          "date_modified": "2024-12-21T05:48:07",
+          "date_modified_gmt": "2024-12-21T05:48:07",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2024/12/kf-Sb0e896db2d79405ba9840e1b31eadf98k.webp",
+          "name": "kf-Sb0e896db2d79405ba9840e1b31eadf98k",
+          "alt": "Colorful star-shaped festival sunglasses perfect for rave, music festivals, and parties, with vibrant, eye-catching design."
+        },
+        {
+          "id": 8285,
+          "date_created": "2024-12-21T05:48:08",
+          "date_created_gmt": "2024-12-21T05:48:08",
+          "date_modified": "2024-12-21T05:48:08",
+          "date_modified_gmt": "2024-12-21T05:48:08",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2024/12/kf-S60c9cf50e57f450a9553a1901b569864u.webp",
+          "name": "kf-S60c9cf50e57f450a9553a1901b569864u",
+          "alt": "Colorful star-shaped festival sunglasses perfect for rave, music festivals, and parties, with vibrant, eye-catching design."
+        }
+      ],
+      "attributes": [
+        {
+          "id": 2,
+          "name": "lenses color",
+          "slug": "pa_lenses-color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "Black",
+            "Blue",
+            "Blue pink",
+            "Brown",
+            "D33-1",
+            "D33-10",
+            "D33-11",
+            "D33-12",
+            "D33-2",
+            "D33-3",
+            "D33-4",
+            "D33-5",
+            "D33-6",
+            "D33-7",
+            "D33-8",
+            "D33-9",
+            "Dark Blue",
+            "glasses chain",
+            "Green",
+            "Green-heart",
+            "Light Purple-heart",
+            "Orange yellow",
+            "Pink",
+            "Pink-heart",
+            "Purple",
+            "Red",
+            "Red-heart",
+            "Silver",
+            "Yellow",
+            "Yellow-heart"
+          ]
+        },
+        {
+          "id": 3,
+          "name": "frame color",
+          "slug": "pa_frame-color",
+          "position": 1,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "other"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        8253,
+        8254,
+        8255,
+        8256,
+        8257,
+        8258,
+        8259,
+        8260,
+        8261,
+        8262,
+        8263,
+        8264,
+        8265,
+        8266,
+        8267,
+        8268,
+        8269,
+        8270,
+        8271,
+        8272,
+        8273,
+        8274,
+        8275,
+        8276,
+        8277,
+        8278,
+        8279,
+        8280,
+        8281,
+        8282
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>7.81</bdi></span> &ndash; <span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>11.72</bdi></span>",
+      "related_ids": [
+        7653,
+        4752,
+        7887,
+        4808,
+        4760
+      ],
+      "meta_data": [
+        {
+          "id": 115441,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256803484237178"
+        },
+        {
+          "id": 116302,
+          "key": "_a2w_external_id",
+          "value": ""
+        },
+        {
+          "id": 116303,
+          "key": "_a2w_orders_count",
+          "value": ""
+        },
+        {
+          "id": 116304,
+          "key": "_a2w_disable_sync",
+          "value": "0"
+        },
+        {
+          "id": 116305,
+          "key": "_a2w_disable_var_price_change",
+          "value": "0"
+        },
+        {
+          "id": 116306,
+          "key": "_a2w_disable_var_quantity_change",
+          "value": "0"
+        },
+        {
+          "id": 116307,
+          "key": "_a2w_disable_add_new_variants",
+          "value": "0"
+        },
+        {
+          "id": 116308,
+          "key": "_vi_woo_product_variation_swatches_product_attribute",
+          "value": "{\"attribute_type\":{\"pa_lenses-color\":\"0\",\"pa_frame-color\":\"0\"},\"attribute_profile\":{\"pa_lenses-color\":\"0\",\"pa_frame-color\":\"0\"},\"attribute_color_separator\":{\"pa_lenses-color\":{\"93\":\"1\",\"166\":\"1\",\"109\":\"1\",\"81\":\"1\",\"391\":\"1\",\"400\":\"1\",\"403\":\"1\",\"404\":\"1\",\"392\":\"1\",\"393\":\"1\",\"394\":\"1\",\"395\":\"1\",\"396\":\"1\",\"397\":\"1\",\"398\":\"1\",\"399\":\"1\",\"145\":\"1\",\"405\":\"1\",\"82\":\"1\",\"389\":\"1\",\"402\":\"1\",\"116\":\"1\",\"122\":\"1\",\"390\":\"1\",\"97\":\"1\",\"94\":\"1\",\"388\":\"1\",\"387\":\"1\",\"95\":\"1\",\"401\":\"1\"},\"pa_frame-color\":{\"406\":\"1\"}},\"attribute_colors\":{\"pa_lenses-color\":{\"93\":[\"\"],\"166\":[\"\"],\"109\":[\"\"],\"81\":[\"\"],\"391\":[\"\"],\"400\":[\"\"],\"403\":[\"\"],\"404\":[\"\"],\"392\":[\"\"],\"393\":[\"\"],\"394\":[\"\"],\"395\":[\"\"],\"396\":[\"\"],\"397\":[\"\"],\"398\":[\"\"],\"399\":[\"\"],\"145\":[\"\"],\"405\":[\"\"],\"82\":[\"\"],\"389\":[\"\"],\"402\":[\"\"],\"116\":[\"\"],\"122\":[\"\"],\"390\":[\"\"],\"97\":[\"\"],\"94\":[\"\"],\"388\":[\"\"],\"387\":[\"\"],\"95\":[\"\"],\"401\":[\"\"]},\"pa_frame-color\":{\"406\":[\"\"]}},\"attribute_img_ids\":{\"pa_lenses-color\":{\"93\":\"\",\"166\":\"\",\"109\":\"\",\"81\":\"\",\"391\":\"\",\"400\":\"\",\"403\":\"\",\"404\":\"\",\"392\":\"\",\"393\":\"\",\"394\":\"\",\"395\":\"\",\"396\":\"\",\"397\":\"\",\"398\":\"\",\"399\":\"\",\"145\":\"\",\"405\":\"\",\"82\":\"\",\"389\":\"\",\"402\":\"\",\"116\":\"\",\"122\":\"\",\"390\":\"\",\"97\":\"\",\"94\":\"\",\"388\":\"\",\"387\":\"\",\"95\":\"\",\"401\":\"\"},\"pa_frame-color\":{\"406\":\"\"}},\"attribute_display_type\":{\"pa_lenses-color\":\"0\",\"pa_frame-color\":\"0\"}}"
+        },
+        {
+          "id": 116309,
+          "key": "_swatchly_product_meta",
+          "value": {
+            "pa_lenses-color": {
+              "swatch_type": "",
+              "shape_style": "",
+              "enable_shape_inset": "",
+              "tooltip": "",
+              "tooltip_text": "",
+              "tooltip_image": "",
+              "tooltip_image_size": "",
+              "terms": {
+                "405": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "94": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "145": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "95": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "82": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "166": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "122": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "97": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "402": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "93": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "81": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "401": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "393": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "394": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "395": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "396": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "397": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "398": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "399": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "400": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "403": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "404": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "388": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "116": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "387": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "109": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "390": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "389": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "391": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "392": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                }
+              }
+            },
+            "pa_frame-color": {
+              "swatch_type": "",
+              "shape_style": "",
+              "enable_shape_inset": "",
+              "tooltip": "",
+              "tooltip_text": "",
+              "tooltip_image": "",
+              "tooltip_image_size": "",
+              "terms": {
+                "406": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 116310,
+          "key": "_generated_timestamp",
+          "value": "2024-12-22T05:28:59.100085"
+        },
+        {
+          "id": 116489,
+          "key": "_crp_related_product_cats",
+          "value": [
+            377
+          ]
+        },
+        {
+          "key": "_seo_optimized",
+          "value": "yes"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/8251",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    }
+  ]
+}

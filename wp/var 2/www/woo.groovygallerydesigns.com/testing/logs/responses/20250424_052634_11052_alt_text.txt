@@ -1,0 +1,5 @@
+===== RAW RESPONSE =====
+{"seo_optimized_Alt_tag": "Vibrant zebra print bodysuits in green and blue, perfect for music festivals, raves, and dance events, eye-catching festival wear."}
+
+===== PARSED RESULT =====
+{'seo_optimized_Alt_tag': 'Vibrant zebra print bodysuits in green and blue, perfect for music festivals, raves, and dance events, eye-catching festival wear.'}

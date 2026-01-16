@@ -1,0 +1,7 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_description": "Experience the futuristic allure of our Cyber Skeleton Jumpsuits, perfect for rave festivals, Burning Man, and electronic dance events. These high-tech, LED-illuminated garments feature bold, eye-catching skeletal and sci-fi designs crafted from breathable, flexible materials for ultimate comfort and style. Elevate your festival look with unique, neon-enhanced prints inspired by cyberpunk and cyber fashion trends. Ideal for those seeking to stand out in the rave scene, these jumpsuits combine innovative design and vibrant aesthetics to make a lasting impression on the dance floor. Perfect for music festivals, raves, and Burning Man adventures, these apparel pieces redefine cyber rave fashion."
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_description': 'Experience the futuristic allure of our Cyber Skeleton Jumpsuits, perfect for rave festivals, Burning Man, and electronic dance events. These high-tech, LED-illuminated garments feature bold, eye-catching skeletal and sci-fi designs crafted from breathable, flexible materials for ultimate comfort and style. Elevate your festival look with unique, neon-enhanced prints inspired by cyberpunk and cyber fashion trends. Ideal for those seeking to stand out in the rave scene, these jumpsuits combine innovative design and vibrant aesthetics to make a lasting impression on the dance floor. Perfect for music festivals, raves, and Burning Man adventures, these apparel pieces redefine cyber rave fashion.'}

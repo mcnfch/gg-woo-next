@@ -1,0 +1,16 @@
+{
+  "role": "user",
+  "content": [
+    {
+      "type": "text",
+      "text": "Using the prefix words \"festival\", \"rave\", or both, retrieve long-tail, short-tail, and search intent keywords from the vector database. Then, generate an SEO-optimized product description (20–30 words long) based on the following input: Original title: Cosmic Whirl Mesh Set – Trippy Vortex The Image from the URL. Return only a JSON object in the following format:{\"seo_optimized_description\"}"
+    },
+    {
+      "type": "image_url",
+      "image_url": {
+        "url": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S656a97e1b4fb43a6a645622ab4cef08eF.webp",
+        "detail": "high"
+      }
+    }
+  ]
+}

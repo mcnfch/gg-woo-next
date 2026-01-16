@@ -1,0 +1,4 @@
+define('DB_NAME', 'wordpress');
+define('DB_USER', 'wpuser');
+define('DB_PASSWORD', 'way2mcnfch@WSX');
+define('DB_HOST', 'localhost');

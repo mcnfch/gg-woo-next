@@ -1,0 +1,8 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_short_description": "Bright neon psychedelic bodysuit perfect for rave parties, music festivals, and night events. Light up the dance floor with vibrant, eye-catching colors and unique patterns.",
+  "seo_optimized_long_description": "<p>Experience the ultimate rave look with this vibrant neon psychedelic festival bodysuit, ideal for music festivals, dance parties, and rave events. Stand out with eye-catching colors and bold designs.</p>"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_short_description': 'Bright neon psychedelic bodysuit perfect for rave parties, music festivals, and night events. Light up the dance floor with vibrant, eye-catching colors and unique patterns.', 'seo_optimized_long_description': '<p>Experience the ultimate rave look with this vibrant neon psychedelic festival bodysuit, ideal for music festivals, dance parties, and rave events. Stand out with eye-catching colors and bold designs.</p>'}

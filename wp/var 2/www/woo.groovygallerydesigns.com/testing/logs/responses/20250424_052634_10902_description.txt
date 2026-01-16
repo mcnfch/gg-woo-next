@@ -1,0 +1,8 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_short_description": "Futuristic cyberpunk festival costume with LED accents, neon colors, and sleek design, perfect for rave parties and festivals to stand out amidst intense lighting and energy.",
+  "seo_optimized_long_description": "<p>Futuristic neon rave body suit featuring LED details, ideal for cyberpunk festivals and energetic rave events, ensuring you shine brightly in any lighting environment.</p>"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_short_description': 'Futuristic cyberpunk festival costume with LED accents, neon colors, and sleek design, perfect for rave parties and festivals to stand out amidst intense lighting and energy.', 'seo_optimized_long_description': '<p>Futuristic neon rave body suit featuring LED details, ideal for cyberpunk festivals and energetic rave events, ensuring you shine brightly in any lighting environment.</p>'}

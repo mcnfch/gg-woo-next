@@ -1,0 +1,8 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_short_description": "Bright strawberry-shaped sunglasses perfect for festivals and raves, adding a fun, colorful touch to your festival look. Lightweight and stylish for outdoor events.",
+  "seo_optimized_long_description": "<p>Colorful strawberry-shaped sunglasses designed for festivals and raves, these quirky accessories offer a fun and vibrant addition to your festival attire. Perfect for outdoor music events and parties, they combine style and comfort in a playful design.</p>"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_short_description': 'Bright strawberry-shaped sunglasses perfect for festivals and raves, adding a fun, colorful touch to your festival look. Lightweight and stylish for outdoor events.', 'seo_optimized_long_description': '<p>Colorful strawberry-shaped sunglasses designed for festivals and raves, these quirky accessories offer a fun and vibrant addition to your festival attire. Perfect for outdoor music events and parties, they combine style and comfort in a playful design.</p>'}

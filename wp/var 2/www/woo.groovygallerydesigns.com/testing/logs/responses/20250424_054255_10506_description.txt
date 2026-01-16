@@ -1,0 +1,8 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_short_description": "Vibrant neon festival sunglasses perfect for raves and music festivals. Bright, reflective, and stylish eyewear for an unforgettable party experience.",
+  "seo_optimized_long_description": "<p>Colorful neon sunglasses designed for raves and festivals, offering a bold style statement and eye protection with reflective lenses and vibrant colors.</p>"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_short_description': 'Vibrant neon festival sunglasses perfect for raves and music festivals. Bright, reflective, and stylish eyewear for an unforgettable party experience.', 'seo_optimized_long_description': '<p>Colorful neon sunglasses designed for raves and festivals, offering a bold style statement and eye protection with reflective lenses and vibrant colors.</p>'}

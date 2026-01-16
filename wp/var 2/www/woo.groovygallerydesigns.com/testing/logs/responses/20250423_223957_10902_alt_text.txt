@@ -1,0 +1,5 @@
+===== RAW RESPONSE =====
+{"seo_optimized_Alt_tag": "Futuristic cyber rave costume with neon lights, metallic design, perfect for electronic dance music festivals and cyberpunk-inspired raves."}
+
+===== PARSED RESULT =====
+{'seo_optimized_Alt_tag': 'Futuristic cyber rave costume with neon lights, metallic design, perfect for electronic dance music festivals and cyberpunk-inspired raves.'}

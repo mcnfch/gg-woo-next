@@ -1,0 +1,5 @@
+===== RAW RESPONSE =====
+{"seo_optimized_title": "Vibrant Star-Shaped Festival Sunglasses for Rave and Music Festivals" }
+
+===== PARSED RESULT =====
+{'seo_optimized_title': 'Vibrant Star-Shaped Festival Sunglasses for Rave and Music Festivals'}

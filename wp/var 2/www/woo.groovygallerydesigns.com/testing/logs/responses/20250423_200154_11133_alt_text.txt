@@ -1,0 +1,7 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_Alt_tag": "Vibrant neon psychedelic body paint outfit featuring swirling luminous colors, perfect for rave festivals, nightlife events, and themed parties, showcased on a model in front of a dark textured background"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_Alt_tag': 'Vibrant neon psychedelic body paint outfit featuring swirling luminous colors, perfect for rave festivals, nightlife events, and themed parties, showcased on a model in front of a dark textured background'}

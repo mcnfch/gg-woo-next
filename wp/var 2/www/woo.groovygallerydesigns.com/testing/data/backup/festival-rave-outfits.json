@@ -1,0 +1,2657 @@
+{
+  "metadata": {
+    "exported_at": "2025-04-23T19:00:31.632876",
+    "category_id": 372,
+    "category_name": "Festival Rave Outfits",
+    "total_products": 10
+  },
+  "products": [
+    {
+      "id": 11775,
+      "name": "Black White Irregular Cyber Art Stripe Jumpsuit Holiday Party Cosplay Costume Halloween Shows Women Bodysuit Performance Zentai",
+      "slug": "black-white-irregular-cyber-art-stripe-jumpsuit-holiday-party-cosplay-costume-halloween-shows-women-bodysuit-performance-zentai",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/black-white-irregular-cyber-art-stripe-jumpsuit-holiday-party-cosplay-costume-halloween-shows-women-bodysuit-performance-zentai/",
+      "date_created": "2025-04-22T21:45:47",
+      "date_created_gmt": "2025-04-22T21:45:47",
+      "date_modified": "2025-04-23T18:45:08",
+      "date_modified_gmt": "2025-04-23T18:45:08",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "",
+      "short_description": "",
+      "sku": "3256807168964467",
+      "price": "41.58",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 372,
+          "name": "Festival Rave Outfits",
+          "slug": "festival-rave-outfits"
+        },
+        {
+          "id": 359,
+          "name": "Women",
+          "slug": "women"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 11778,
+          "date_created": "2025-04-22T21:45:48",
+          "date_created_gmt": "2025-04-22T21:45:48",
+          "date_modified": "2025-04-22T21:45:48",
+          "date_modified_gmt": "2025-04-22T21:45:48",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sa7651643b2714f1483d73842bbc101a4T.webp",
+          "name": "kf-Sa7651643b2714f1483d73842bbc101a4T",
+          "alt": ""
+        },
+        {
+          "id": 11823,
+          "date_created": "2025-04-22T21:46:03",
+          "date_created_gmt": "2025-04-22T21:46:03",
+          "date_modified": "2025-04-22T21:46:03",
+          "date_modified_gmt": "2025-04-22T21:46:03",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sef68ed1d8cb34831865f6ba98fd2e2e4k.webp",
+          "name": "kf-Sef68ed1d8cb34831865f6ba98fd2e2e4k",
+          "alt": ""
+        },
+        {
+          "id": 11828,
+          "date_created": "2025-04-22T21:46:05",
+          "date_created_gmt": "2025-04-22T21:46:05",
+          "date_modified": "2025-04-22T21:46:05",
+          "date_modified_gmt": "2025-04-22T21:46:05",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sc0bb3286a54c467a9c646f54996449cbD.webp",
+          "name": "kf-Sc0bb3286a54c467a9c646f54996449cbD",
+          "alt": ""
+        }
+      ],
+      "attributes": [
+        {
+          "id": 1,
+          "name": "Color",
+          "slug": "pa_color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "W63"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Size",
+          "slug": "pa_size",
+          "position": 1,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "L",
+            "M",
+            "S",
+            "XL",
+            "4XL",
+            "XXL",
+            "XXXL"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        11780,
+        11782,
+        11783,
+        11785,
+        11786,
+        11787,
+        11789
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>41.58</bdi></span>",
+      "related_ids": [
+        4975,
+        5280,
+        5230,
+        5937,
+        5425
+      ],
+      "meta_data": [
+        {
+          "id": 167139,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256807168964467"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/11775",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 11763,
+      "name": "[You're My Secret] Multicolour Printing Holiday Women Jumpsuit Halloween Bodysuits Cosplay Costumes Role Playing Dress Up Outfit",
+      "slug": "youre-my-secret-multicolour-printing-holiday-women-jumpsuit-halloween-bodysuits-cosplay-costumes-role-playing-dress-up-outfit",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/youre-my-secret-multicolour-printing-holiday-women-jumpsuit-halloween-bodysuits-cosplay-costumes-role-playing-dress-up-outfit/",
+      "date_created": "2025-04-22T21:45:42",
+      "date_created_gmt": "2025-04-22T21:45:42",
+      "date_modified": "2025-04-23T18:45:08",
+      "date_modified_gmt": "2025-04-23T18:45:08",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "",
+      "short_description": "",
+      "sku": "3256806209895127",
+      "price": "48.55",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 372,
+          "name": "Festival Rave Outfits",
+          "slug": "festival-rave-outfits"
+        },
+        {
+          "id": 359,
+          "name": "Women",
+          "slug": "women"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 11765,
+          "date_created": "2025-04-22T21:45:43",
+          "date_created_gmt": "2025-04-22T21:45:43",
+          "date_modified": "2025-04-22T21:45:43",
+          "date_modified_gmt": "2025-04-22T21:45:43",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S548499a1bfb74c7ca360d807895ea7f0Y.webp",
+          "name": "kf-S548499a1bfb74c7ca360d807895ea7f0Y",
+          "alt": ""
+        },
+        {
+          "id": 11790,
+          "date_created": "2025-04-22T21:45:51",
+          "date_created_gmt": "2025-04-22T21:45:51",
+          "date_modified": "2025-04-22T21:45:51",
+          "date_modified_gmt": "2025-04-22T21:45:51",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S6dccd0901c01478dbdc1d82b0b8e55f7M.webp",
+          "name": "kf-S6dccd0901c01478dbdc1d82b0b8e55f7M",
+          "alt": ""
+        },
+        {
+          "id": 11791,
+          "date_created": "2025-04-22T21:45:52",
+          "date_created_gmt": "2025-04-22T21:45:52",
+          "date_modified": "2025-04-22T21:45:52",
+          "date_modified_gmt": "2025-04-22T21:45:52",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S6c29f70ed24d494aa30ce0b31cfab1ede.webp",
+          "name": "kf-S6c29f70ed24d494aa30ce0b31cfab1ede",
+          "alt": ""
+        },
+        {
+          "id": 11793,
+          "date_created": "2025-04-22T21:45:53",
+          "date_created_gmt": "2025-04-22T21:45:53",
+          "date_modified": "2025-04-22T21:45:53",
+          "date_modified_gmt": "2025-04-22T21:45:53",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sf0c279e88c4043a6beec7e6c52519099Y.webp",
+          "name": "kf-Sf0c279e88c4043a6beec7e6c52519099Y",
+          "alt": ""
+        },
+        {
+          "id": 11798,
+          "date_created": "2025-04-22T21:45:54",
+          "date_created_gmt": "2025-04-22T21:45:54",
+          "date_modified": "2025-04-22T21:45:54",
+          "date_modified_gmt": "2025-04-22T21:45:54",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S7c6046a41b894dd18f4fd8cb8bbc2164h.webp",
+          "name": "kf-S7c6046a41b894dd18f4fd8cb8bbc2164h",
+          "alt": ""
+        },
+        {
+          "id": 11802,
+          "date_created": "2025-04-22T21:45:55",
+          "date_created_gmt": "2025-04-22T21:45:55",
+          "date_modified": "2025-04-22T21:45:55",
+          "date_modified_gmt": "2025-04-22T21:45:55",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S9ded00dfa8fb4859ac41528c9116334fw.webp",
+          "name": "kf-S9ded00dfa8fb4859ac41528c9116334fw",
+          "alt": ""
+        }
+      ],
+      "attributes": [
+        {
+          "id": 1,
+          "name": "Color",
+          "slug": "pa_color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "387",
+            "388"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Size",
+          "slug": "pa_size",
+          "position": 1,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "L",
+            "M",
+            "S",
+            "XL"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        11766,
+        11767,
+        11768,
+        11769,
+        11770,
+        11771,
+        11773,
+        11774
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>48.55</bdi></span> &ndash; <span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>51.11</bdi></span>",
+      "related_ids": [
+        5752,
+        5230,
+        6036,
+        5256,
+        5306
+      ],
+      "meta_data": [
+        {
+          "id": 166916,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256806209895127"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/11763",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 11725,
+      "name": "VIP FASHION Women BuzzSaw Costume Sexy Jumpsuit Elegant Sporty Party Bodysuits Art Festival Catsuit Performance Show Zentai Suit",
+      "slug": "vip-fashion-women-buzzsaw-costume-sexy-jumpsuit-elegant-sporty-party-bodysuits-art-festival-catsuit-performance-show-zentai-suit",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/vip-fashion-women-buzzsaw-costume-sexy-jumpsuit-elegant-sporty-party-bodysuits-art-festival-catsuit-performance-show-zentai-suit/",
+      "date_created": "2025-04-22T21:45:31",
+      "date_created_gmt": "2025-04-22T21:45:31",
+      "date_modified": "2025-04-23T18:45:09",
+      "date_modified_gmt": "2025-04-23T18:45:09",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "",
+      "short_description": "",
+      "sku": "3256808232735576",
+      "price": "58.88",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 372,
+          "name": "Festival Rave Outfits",
+          "slug": "festival-rave-outfits"
+        },
+        {
+          "id": 359,
+          "name": "Women",
+          "slug": "women"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 11727,
+          "date_created": "2025-04-22T21:45:31",
+          "date_created_gmt": "2025-04-22T21:45:31",
+          "date_modified": "2025-04-22T21:45:31",
+          "date_modified_gmt": "2025-04-22T21:45:31",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S85d047efdb6e4a27a5fb60a7baaae8d3G.webp",
+          "name": "kf-S85d047efdb6e4a27a5fb60a7baaae8d3G",
+          "alt": ""
+        },
+        {
+          "id": 11760,
+          "date_created": "2025-04-22T21:45:40",
+          "date_created_gmt": "2025-04-22T21:45:40",
+          "date_modified": "2025-04-22T21:45:40",
+          "date_modified_gmt": "2025-04-22T21:45:40",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sb4276ca56fc04dfea8b5258cb6985ce9f.webp",
+          "name": "kf-Sb4276ca56fc04dfea8b5258cb6985ce9f",
+          "alt": ""
+        },
+        {
+          "id": 11761,
+          "date_created": "2025-04-22T21:45:40",
+          "date_created_gmt": "2025-04-22T21:45:40",
+          "date_modified": "2025-04-22T21:45:40",
+          "date_modified_gmt": "2025-04-22T21:45:40",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S6293ce126d3f4aa59e97c83f95ca67f0B.webp",
+          "name": "kf-S6293ce126d3f4aa59e97c83f95ca67f0B",
+          "alt": ""
+        },
+        {
+          "id": 11762,
+          "date_created": "2025-04-22T21:45:41",
+          "date_created_gmt": "2025-04-22T21:45:41",
+          "date_modified": "2025-04-22T21:45:41",
+          "date_modified_gmt": "2025-04-22T21:45:41",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S3743a68edee143a598cce937e2d48fcaf.webp",
+          "name": "kf-S3743a68edee143a598cce937e2d48fcaf",
+          "alt": ""
+        },
+        {
+          "id": 11764,
+          "date_created": "2025-04-22T21:45:43",
+          "date_created_gmt": "2025-04-22T21:45:43",
+          "date_modified": "2025-04-22T21:45:43",
+          "date_modified_gmt": "2025-04-22T21:45:43",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S1c95b3c6ba934983b7e98be57c207aacI.webp",
+          "name": "kf-S1c95b3c6ba934983b7e98be57c207aacI",
+          "alt": ""
+        },
+        {
+          "id": 11772,
+          "date_created": "2025-04-22T21:45:45",
+          "date_created_gmt": "2025-04-22T21:45:45",
+          "date_modified": "2025-04-22T21:45:45",
+          "date_modified_gmt": "2025-04-22T21:45:45",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S14d65c2c891b4f258b8ef2688d05abb5y.webp",
+          "name": "kf-S14d65c2c891b4f258b8ef2688d05abb5y",
+          "alt": ""
+        }
+      ],
+      "attributes": [
+        {
+          "id": 1,
+          "name": "Color",
+          "slug": "pa_color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "B142-548",
+            "B142-549",
+            "B142-550",
+            "B142-551",
+            "B142-552",
+            "B142-553"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Size",
+          "slug": "pa_size",
+          "position": 1,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "L",
+            "M",
+            "S",
+            "XL"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        11728,
+        11729,
+        11730,
+        11732,
+        11733,
+        11734,
+        11736,
+        11738,
+        11739,
+        11741,
+        11743,
+        11744,
+        11746,
+        11747,
+        11748,
+        11750,
+        11751,
+        11752,
+        11753,
+        11755,
+        11756,
+        11757,
+        11758,
+        11759
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>58.88</bdi></span>",
+      "related_ids": [
+        5267,
+        5937,
+        5230,
+        5425,
+        6152
+      ],
+      "meta_data": [
+        {
+          "id": 166285,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256808232735576"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/11725",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 11709,
+      "name": "[You're My Secret] Robot Punk Jumpsuit Catsuit Halloween Cosplay Costumes For Women Carnival Party Long Sleeve Bodysuit Outfit",
+      "slug": "youre-my-secret-robot-punk-jumpsuit-catsuit-halloween-cosplay-costumes-for-women-carnival-party-long-sleeve-bodysuit-outfit",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/youre-my-secret-robot-punk-jumpsuit-catsuit-halloween-cosplay-costumes-for-women-carnival-party-long-sleeve-bodysuit-outfit/",
+      "date_created": "2025-04-22T21:45:24",
+      "date_created_gmt": "2025-04-22T21:45:24",
+      "date_modified": "2025-04-23T18:45:09",
+      "date_modified_gmt": "2025-04-23T18:45:09",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "",
+      "short_description": "",
+      "sku": "3256806621943750",
+      "price": "46.66",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 372,
+          "name": "Festival Rave Outfits",
+          "slug": "festival-rave-outfits"
+        },
+        {
+          "id": 359,
+          "name": "Women",
+          "slug": "women"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 11711,
+          "date_created": "2025-04-22T21:45:25",
+          "date_created_gmt": "2025-04-22T21:45:25",
+          "date_modified": "2025-04-22T21:45:25",
+          "date_modified_gmt": "2025-04-22T21:45:25",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S1ed0fe33846a44b8893b6d37a20207ady.webp",
+          "name": "kf-S1ed0fe33846a44b8893b6d37a20207ady",
+          "alt": ""
+        },
+        {
+          "id": 11735,
+          "date_created": "2025-04-22T21:45:34",
+          "date_created_gmt": "2025-04-22T21:45:34",
+          "date_modified": "2025-04-22T21:45:34",
+          "date_modified_gmt": "2025-04-22T21:45:34",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S4475a36fef124d47a37e5ac1db1b9d73E.webp",
+          "name": "kf-S4475a36fef124d47a37e5ac1db1b9d73E",
+          "alt": ""
+        },
+        {
+          "id": 11737,
+          "date_created": "2025-04-22T21:45:34",
+          "date_created_gmt": "2025-04-22T21:45:34",
+          "date_modified": "2025-04-22T21:45:34",
+          "date_modified_gmt": "2025-04-22T21:45:34",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sa2c12370f8a34368915bbab2558a221aw.webp",
+          "name": "kf-Sa2c12370f8a34368915bbab2558a221aw",
+          "alt": ""
+        },
+        {
+          "id": 11740,
+          "date_created": "2025-04-22T21:45:34",
+          "date_created_gmt": "2025-04-22T21:45:34",
+          "date_modified": "2025-04-22T21:45:34",
+          "date_modified_gmt": "2025-04-22T21:45:34",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Se112a6f0c47e46e89459bdb935c3f7fea.webp",
+          "name": "kf-Se112a6f0c47e46e89459bdb935c3f7fea",
+          "alt": ""
+        },
+        {
+          "id": 11742,
+          "date_created": "2025-04-22T21:45:35",
+          "date_created_gmt": "2025-04-22T21:45:35",
+          "date_modified": "2025-04-22T21:45:35",
+          "date_modified_gmt": "2025-04-22T21:45:35",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sd084f9ce0f7e41c38f4188c9f61fa207p.webp",
+          "name": "kf-Sd084f9ce0f7e41c38f4188c9f61fa207p",
+          "alt": ""
+        },
+        {
+          "id": 11745,
+          "date_created": "2025-04-22T21:45:35",
+          "date_created_gmt": "2025-04-22T21:45:35",
+          "date_modified": "2025-04-22T21:45:35",
+          "date_modified_gmt": "2025-04-22T21:45:35",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S809903912c504c0db9e84ef1eceb14aeD.webp",
+          "name": "kf-S809903912c504c0db9e84ef1eceb14aeD",
+          "alt": ""
+        }
+      ],
+      "attributes": [
+        {
+          "id": 1,
+          "name": "Color",
+          "slug": "pa_color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "1035",
+            "1036"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Size",
+          "slug": "pa_size",
+          "position": 1,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "L",
+            "M",
+            "S",
+            "XL"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        11713,
+        11714,
+        11715,
+        11717,
+        11718,
+        11720,
+        11721,
+        11723
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>46.66</bdi></span> &ndash; <span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>50.44</bdi></span>",
+      "related_ids": [
+        5885,
+        5230,
+        5243,
+        5380,
+        5425
+      ],
+      "meta_data": [
+        {
+          "id": 166033,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256806621943750"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/11709",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 11675,
+      "name": "VIP FASHION Female Halloween Costume For Women Cosplay Robot Printed Costumes Jumpsuit Skull Carnival Costume Bodysuit Rompers",
+      "slug": "vip-fashion-female-halloween-costume-for-women-cosplay-robot-printed-costumes-jumpsuit-skull-carnival-costume-bodysuit-rompers",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/vip-fashion-female-halloween-costume-for-women-cosplay-robot-printed-costumes-jumpsuit-skull-carnival-costume-bodysuit-rompers/",
+      "date_created": "2025-04-22T21:45:12",
+      "date_created_gmt": "2025-04-22T21:45:12",
+      "date_modified": "2025-04-23T18:45:09",
+      "date_modified_gmt": "2025-04-23T18:45:09",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "",
+      "short_description": "",
+      "sku": "3256801094854744",
+      "price": "53.38",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 372,
+          "name": "Festival Rave Outfits",
+          "slug": "festival-rave-outfits"
+        },
+        {
+          "id": 359,
+          "name": "Women",
+          "slug": "women"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 11676,
+          "date_created": "2025-04-22T21:45:13",
+          "date_created_gmt": "2025-04-22T21:45:13",
+          "date_modified": "2025-04-22T21:45:13",
+          "date_modified_gmt": "2025-04-22T21:45:13",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-H283ca2da927944808303a8b9cbe87ef8B.webp",
+          "name": "kf-H283ca2da927944808303a8b9cbe87ef8B",
+          "alt": ""
+        },
+        {
+          "id": 11705,
+          "date_created": "2025-04-22T21:45:21",
+          "date_created_gmt": "2025-04-22T21:45:21",
+          "date_modified": "2025-04-22T21:45:21",
+          "date_modified_gmt": "2025-04-22T21:45:21",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-H2e892dfdaa834aa796bb3a4809df20e76.webp",
+          "name": "kf-H2e892dfdaa834aa796bb3a4809df20e76",
+          "alt": ""
+        },
+        {
+          "id": 11706,
+          "date_created": "2025-04-22T21:45:22",
+          "date_created_gmt": "2025-04-22T21:45:22",
+          "date_modified": "2025-04-22T21:45:22",
+          "date_modified_gmt": "2025-04-22T21:45:22",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-H64d2feb0cdb146e0a42eeb29f55cb0d53.webp",
+          "name": "kf-H64d2feb0cdb146e0a42eeb29f55cb0d53",
+          "alt": ""
+        },
+        {
+          "id": 11707,
+          "date_created": "2025-04-22T21:45:23",
+          "date_created_gmt": "2025-04-22T21:45:23",
+          "date_modified": "2025-04-22T21:45:23",
+          "date_modified_gmt": "2025-04-22T21:45:23",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-H1e4609f871a74899af939bc368167675O.webp",
+          "name": "kf-H1e4609f871a74899af939bc368167675O",
+          "alt": ""
+        },
+        {
+          "id": 11708,
+          "date_created": "2025-04-22T21:45:24",
+          "date_created_gmt": "2025-04-22T21:45:24",
+          "date_modified": "2025-04-22T21:45:24",
+          "date_modified_gmt": "2025-04-22T21:45:24",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sdf31b147dea04e0cb2c0924d68d48811e.webp",
+          "name": "kf-Sdf31b147dea04e0cb2c0924d68d48811e",
+          "alt": ""
+        },
+        {
+          "id": 11710,
+          "date_created": "2025-04-22T21:45:24",
+          "date_created_gmt": "2025-04-22T21:45:24",
+          "date_modified": "2025-04-22T21:45:24",
+          "date_modified_gmt": "2025-04-22T21:45:24",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sbff7980f316e42709e18978edf0672feD.webp",
+          "name": "kf-Sbff7980f316e42709e18978edf0672feD",
+          "alt": ""
+        }
+      ],
+      "attributes": [
+        {
+          "id": 1,
+          "name": "Color",
+          "slug": "pa_color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "B142-314",
+            "B142-348",
+            "B142-351",
+            "B142-352",
+            "B142-353",
+            "B142-435",
+            "B142-484"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Size",
+          "slug": "pa_size",
+          "position": 1,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "L",
+            "M",
+            "S",
+            "XL"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        11677,
+        11678,
+        11679,
+        11680,
+        11681,
+        11682,
+        11683,
+        11684,
+        11685,
+        11686,
+        11687,
+        11688,
+        11689,
+        11690,
+        11691,
+        11692,
+        11693,
+        11694,
+        11695,
+        11696,
+        11697,
+        11698,
+        11699,
+        11700,
+        11701,
+        11702,
+        11703,
+        11704
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>53.38</bdi></span> &ndash; <span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>58.25</bdi></span>",
+      "related_ids": [
+        5256,
+        5779,
+        5897,
+        5230,
+        5267
+      ],
+      "meta_data": [
+        {
+          "id": 165330,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256801094854744"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/11675",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 11133,
+      "name": "Colorful 3D Printing Women Holiday Party Cyber Punk Rainbow Jumpsuit Onesie Halloween Cosplay Costume Elastic Bodysuit Romper",
+      "slug": "colorful-3d-printing-women-holiday-party-cyber-punk-rainbow-jumpsuit-onesie-halloween-cosplay-costume-elastic-bodysuit-romper",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/colorful-3d-printing-women-holiday-party-cyber-punk-rainbow-jumpsuit-onesie-halloween-cosplay-costume-elastic-bodysuit-romper/",
+      "date_created": "2025-04-14T09:34:57",
+      "date_created_gmt": "2025-04-14T09:34:57",
+      "date_modified": "2025-04-14T09:37:23",
+      "date_modified_gmt": "2025-04-14T09:37:23",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "",
+      "short_description": "",
+      "sku": "3256807498795885",
+      "price": "25.29",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 372,
+          "name": "Festival Rave Outfits",
+          "slug": "festival-rave-outfits"
+        },
+        {
+          "id": 359,
+          "name": "Women",
+          "slug": "women"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 11134,
+          "date_created": "2025-04-14T09:34:59",
+          "date_created_gmt": "2025-04-14T09:34:59",
+          "date_modified": "2025-04-14T09:34:59",
+          "date_modified_gmt": "2025-04-14T09:34:59",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S656a97e1b4fb43a6a645622ab4cef08eF.webp",
+          "name": "kf-S656a97e1b4fb43a6a645622ab4cef08eF",
+          "alt": ""
+        },
+        {
+          "id": 11175,
+          "date_created": "2025-04-14T09:35:15",
+          "date_created_gmt": "2025-04-14T09:35:15",
+          "date_modified": "2025-04-14T09:35:15",
+          "date_modified_gmt": "2025-04-14T09:35:15",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S3e7ff53464154d9ca9019dffc323b7c9o.webp",
+          "name": "kf-S3e7ff53464154d9ca9019dffc323b7c9o",
+          "alt": ""
+        },
+        {
+          "id": 11176,
+          "date_created": "2025-04-14T09:35:16",
+          "date_created_gmt": "2025-04-14T09:35:16",
+          "date_modified": "2025-04-14T09:35:16",
+          "date_modified_gmt": "2025-04-14T09:35:16",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S817e4f796ffa46f7999da68d925ef888n.webp",
+          "name": "kf-S817e4f796ffa46f7999da68d925ef888n",
+          "alt": ""
+        },
+        {
+          "id": 11177,
+          "date_created": "2025-04-14T09:35:17",
+          "date_created_gmt": "2025-04-14T09:35:17",
+          "date_modified": "2025-04-14T09:35:17",
+          "date_modified_gmt": "2025-04-14T09:35:17",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sdc0eed271f044b1eae8ef2b9faa032fbt.webp",
+          "name": "kf-Sdc0eed271f044b1eae8ef2b9faa032fbt",
+          "alt": ""
+        }
+      ],
+      "attributes": [
+        {
+          "id": 1,
+          "name": "Color",
+          "slug": "pa_color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "18-1",
+            "18-2",
+            "18-3",
+            "18-4",
+            "18-5",
+            "18-6",
+            "18-7",
+            "18-8"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Size",
+          "slug": "pa_size",
+          "position": 1,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "L",
+            "M",
+            "S",
+            "XL",
+            "XXL"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        11135,
+        11136,
+        11137,
+        11138,
+        11139,
+        11140,
+        11141,
+        11142,
+        11143,
+        11144,
+        11145,
+        11146,
+        11147,
+        11148,
+        11149,
+        11150,
+        11151,
+        11152,
+        11153,
+        11154,
+        11155,
+        11156,
+        11157,
+        11158,
+        11159,
+        11160,
+        11161,
+        11162,
+        11163,
+        11164,
+        11165,
+        11166,
+        11167,
+        11168,
+        11169,
+        11170,
+        11171,
+        11172,
+        11173,
+        11174
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>25.29</bdi></span>",
+      "related_ids": [
+        5306,
+        5280,
+        5847,
+        5897,
+        5380
+      ],
+      "meta_data": [
+        {
+          "id": 157383,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256807498795885"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/11133",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 11052,
+      "name": "Women Art Irregular Lines Jumpsuit Cyber Punk Bodysuit Halloween Holiday Party Cosplay Costume Performance Romper Zentai Suit",
+      "slug": "women-art-irregular-lines-jumpsuit-cyber-punk-bodysuit-halloween-holiday-party-cosplay-costume-performance-romper-zentai-suit",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/women-art-irregular-lines-jumpsuit-cyber-punk-bodysuit-halloween-holiday-party-cosplay-costume-performance-romper-zentai-suit/",
+      "date_created": "2025-04-14T08:52:09",
+      "date_created_gmt": "2025-04-14T08:52:09",
+      "date_modified": "2025-04-14T09:28:28",
+      "date_modified_gmt": "2025-04-14T09:28:28",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "",
+      "short_description": "",
+      "sku": "3256806225650589",
+      "price": "39.69",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 372,
+          "name": "Festival Rave Outfits",
+          "slug": "festival-rave-outfits"
+        },
+        {
+          "id": 359,
+          "name": "Women",
+          "slug": "women"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 11053,
+          "date_created": "2025-04-14T08:52:10",
+          "date_created_gmt": "2025-04-14T08:52:10",
+          "date_modified": "2025-04-14T08:52:10",
+          "date_modified_gmt": "2025-04-14T08:52:10",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S02dacfb653e5438ea52882e03597a3d8s.webp",
+          "name": "kf-S02dacfb653e5438ea52882e03597a3d8s",
+          "alt": ""
+        },
+        {
+          "id": 11126,
+          "date_created": "2025-04-14T08:52:38",
+          "date_created_gmt": "2025-04-14T08:52:38",
+          "date_modified": "2025-04-14T08:52:38",
+          "date_modified_gmt": "2025-04-14T08:52:38",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S8dee606136ba4c6c8bd4e4ab26adeb5cE.webp",
+          "name": "kf-S8dee606136ba4c6c8bd4e4ab26adeb5cE",
+          "alt": ""
+        },
+        {
+          "id": 11127,
+          "date_created": "2025-04-14T08:52:39",
+          "date_created_gmt": "2025-04-14T08:52:39",
+          "date_modified": "2025-04-14T08:52:39",
+          "date_modified_gmt": "2025-04-14T08:52:39",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S7f25f2ef683c4b70843dab59995a8705g.webp",
+          "name": "kf-S7f25f2ef683c4b70843dab59995a8705g",
+          "alt": ""
+        },
+        {
+          "id": 11128,
+          "date_created": "2025-04-14T08:52:40",
+          "date_created_gmt": "2025-04-14T08:52:40",
+          "date_modified": "2025-04-14T08:52:40",
+          "date_modified_gmt": "2025-04-14T08:52:40",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S3459fb901ed54e678de53cf4be3230696.webp",
+          "name": "kf-S3459fb901ed54e678de53cf4be3230696",
+          "alt": ""
+        },
+        {
+          "id": 11129,
+          "date_created": "2025-04-14T08:52:41",
+          "date_created_gmt": "2025-04-14T08:52:41",
+          "date_modified": "2025-04-14T08:52:41",
+          "date_modified_gmt": "2025-04-14T08:52:41",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sb5886b0dbeb94e5587aea07a4bf97f3d2.webp",
+          "name": "kf-Sb5886b0dbeb94e5587aea07a4bf97f3d2",
+          "alt": ""
+        },
+        {
+          "id": 11130,
+          "date_created": "2025-04-14T08:52:41",
+          "date_created_gmt": "2025-04-14T08:52:41",
+          "date_modified": "2025-04-14T08:52:41",
+          "date_modified_gmt": "2025-04-14T08:52:41",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S9710ab73d7ce42afbd919cfaff068533S.webp",
+          "name": "kf-S9710ab73d7ce42afbd919cfaff068533S",
+          "alt": ""
+        }
+      ],
+      "attributes": [
+        {
+          "id": 1,
+          "name": "Color",
+          "slug": "pa_color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Size",
+          "slug": "pa_size",
+          "position": 1,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "L",
+            "M",
+            "S",
+            "XL",
+            "Kids L 140cm",
+            "Kids M 130cm",
+            "Kids S 120cm",
+            "Kids XL 150cm",
+            "XXL"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        11055,
+        11056,
+        11058,
+        11059,
+        11060,
+        11061,
+        11063,
+        11064,
+        11065,
+        11067,
+        11068,
+        11069,
+        11071,
+        11072,
+        11073,
+        11074,
+        11076,
+        11077,
+        11078,
+        11079,
+        11081,
+        11082,
+        11084,
+        11085,
+        11086,
+        11088,
+        11089,
+        11090,
+        11091,
+        11092,
+        11093,
+        11094,
+        11095,
+        11096,
+        11097,
+        11098,
+        11099,
+        11100,
+        11101,
+        11102,
+        11103,
+        11104,
+        11105,
+        11106,
+        11107,
+        11108,
+        11109,
+        11110,
+        11111,
+        11112,
+        11113,
+        11114,
+        11115,
+        11116,
+        11117,
+        11118,
+        11119,
+        11120,
+        11121,
+        11122,
+        11123,
+        11124,
+        11125
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>39.69</bdi></span>",
+      "related_ids": [
+        5847,
+        5937,
+        5885,
+        5293,
+        6152
+      ],
+      "meta_data": [
+        {
+          "id": 155722,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256806225650589"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/11052",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 10965,
+      "name": "Colorful 3D Printing CyberPunk Rainbow Jumpsuit Halloween Holiday Party Cosplay Costume Elastic Bodysuits Rompers Women Zentai",
+      "slug": "colorful-3d-printing-cyberpunk-rainbow-jumpsuit-halloween-holiday-party-cosplay-costume-elastic-bodysuits-rompers-women-zentai",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/colorful-3d-printing-cyberpunk-rainbow-jumpsuit-halloween-holiday-party-cosplay-costume-elastic-bodysuits-rompers-women-zentai/",
+      "date_created": "2025-04-14T08:51:30",
+      "date_created_gmt": "2025-04-14T08:51:30",
+      "date_modified": "2025-04-14T09:28:55",
+      "date_modified_gmt": "2025-04-14T09:28:55",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "",
+      "short_description": "",
+      "sku": "3256808424939099",
+      "price": "37.97",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 372,
+          "name": "Festival Rave Outfits",
+          "slug": "festival-rave-outfits"
+        },
+        {
+          "id": 359,
+          "name": "Women",
+          "slug": "women"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 10968,
+          "date_created": "2025-04-14T08:51:32",
+          "date_created_gmt": "2025-04-14T08:51:32",
+          "date_modified": "2025-04-14T08:51:32",
+          "date_modified_gmt": "2025-04-14T08:51:32",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S107a00c1563d40ebbf3b5b50a4ca8c0bH.webp",
+          "name": "kf-S107a00c1563d40ebbf3b5b50a4ca8c0bH",
+          "alt": ""
+        },
+        {
+          "id": 11047,
+          "date_created": "2025-04-14T08:52:04",
+          "date_created_gmt": "2025-04-14T08:52:04",
+          "date_modified": "2025-04-14T08:52:04",
+          "date_modified_gmt": "2025-04-14T08:52:04",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S5f8e6f4af8a04c64be652b2239a6a4c6g.webp",
+          "name": "kf-S5f8e6f4af8a04c64be652b2239a6a4c6g",
+          "alt": ""
+        },
+        {
+          "id": 11048,
+          "date_created": "2025-04-14T08:52:05",
+          "date_created_gmt": "2025-04-14T08:52:05",
+          "date_modified": "2025-04-14T08:52:05",
+          "date_modified_gmt": "2025-04-14T08:52:05",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S7ee2602ed5504833851ab3373c041a813.webp",
+          "name": "kf-S7ee2602ed5504833851ab3373c041a813",
+          "alt": ""
+        },
+        {
+          "id": 11049,
+          "date_created": "2025-04-14T08:52:06",
+          "date_created_gmt": "2025-04-14T08:52:06",
+          "date_modified": "2025-04-14T08:52:06",
+          "date_modified_gmt": "2025-04-14T08:52:06",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S69e85260760148729fd9292b0e90756ee.webp",
+          "name": "kf-S69e85260760148729fd9292b0e90756ee",
+          "alt": ""
+        }
+      ],
+      "attributes": [
+        {
+          "id": 1,
+          "name": "Color",
+          "slug": "pa_color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "VV907",
+            "VV908",
+            "VV909",
+            "VV910",
+            "VV911",
+            "VV912",
+            "VV913",
+            "VV914",
+            "VV915",
+            "VV917",
+            "VV920",
+            "VV921"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Size",
+          "slug": "pa_size",
+          "position": 1,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "L",
+            "M",
+            "S",
+            "XL",
+            "XXL",
+            "XXXL"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        10969,
+        10970,
+        10972,
+        10973,
+        10974,
+        10976,
+        10977,
+        10978,
+        10980,
+        10981,
+        10982,
+        10983,
+        10985,
+        10986,
+        10988,
+        10989,
+        10990,
+        10992,
+        10993,
+        10994,
+        10995,
+        10996,
+        10997,
+        10998,
+        10999,
+        11000,
+        11001,
+        11002,
+        11003,
+        11004,
+        11005,
+        11006,
+        11007,
+        11008,
+        11009,
+        11010,
+        11011,
+        11012,
+        11013,
+        11014,
+        11015,
+        11016,
+        11017,
+        11018,
+        11019,
+        11020,
+        11021,
+        11022,
+        11023,
+        11024,
+        11025,
+        11026,
+        11027,
+        11028,
+        11029,
+        11030,
+        11031,
+        11032,
+        11033,
+        11034,
+        11035,
+        11036,
+        11037,
+        11038,
+        11039,
+        11040,
+        11041,
+        11042,
+        11043,
+        11044,
+        11045,
+        11046
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>37.97</bdi></span>",
+      "related_ids": [
+        5752,
+        5380,
+        5330,
+        5256,
+        5391
+      ],
+      "meta_data": [
+        {
+          "id": 153942,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256808424939099"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/10965",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 10902,
+      "name": "2024 3D Digital Color Printed Bodysuit Caitsuit Adult Anime Character Cosplay Jumpsuits Aerial Yoga Performance Stage Costumes",
+      "slug": "2024-3d-digital-color-printed-bodysuit-caitsuit-adult-anime-character-cosplay-jumpsuits-aerial-yoga-performance-stage-costumes",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/2024-3d-digital-color-printed-bodysuit-caitsuit-adult-anime-character-cosplay-jumpsuits-aerial-yoga-performance-stage-costumes/",
+      "date_created": "2025-04-14T08:50:59",
+      "date_created_gmt": "2025-04-14T08:50:59",
+      "date_modified": "2025-04-20T23:23:15",
+      "date_modified_gmt": "2025-04-20T23:23:15",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "",
+      "short_description": "",
+      "sku": "3256806536290055",
+      "price": "14.7",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 372,
+          "name": "Festival Rave Outfits",
+          "slug": "festival-rave-outfits"
+        },
+        {
+          "id": 359,
+          "name": "Women",
+          "slug": "women"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 10903,
+          "date_created": "2025-04-14T08:51:00",
+          "date_created_gmt": "2025-04-14T08:51:00",
+          "date_modified": "2025-04-14T08:51:00",
+          "date_modified_gmt": "2025-04-14T08:51:00",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S99614f55952246c79efba80d6cdf2bdaa.webp",
+          "name": "kf-S99614f55952246c79efba80d6cdf2bdaa",
+          "alt": ""
+        },
+        {
+          "id": 10960,
+          "date_created": "2025-04-14T08:51:25",
+          "date_created_gmt": "2025-04-14T08:51:25",
+          "date_modified": "2025-04-14T08:51:25",
+          "date_modified_gmt": "2025-04-14T08:51:25",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sc357fcb2c0eb4f1da1141a0357bee966s.webp",
+          "name": "kf-Sc357fcb2c0eb4f1da1141a0357bee966s",
+          "alt": ""
+        },
+        {
+          "id": 10961,
+          "date_created": "2025-04-14T08:51:26",
+          "date_created_gmt": "2025-04-14T08:51:26",
+          "date_modified": "2025-04-14T08:51:26",
+          "date_modified_gmt": "2025-04-14T08:51:26",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sb6ad6f51017744649fcda8c181f3c9bek.webp",
+          "name": "kf-Sb6ad6f51017744649fcda8c181f3c9bek",
+          "alt": ""
+        },
+        {
+          "id": 10962,
+          "date_created": "2025-04-14T08:51:27",
+          "date_created_gmt": "2025-04-14T08:51:27",
+          "date_modified": "2025-04-14T08:51:27",
+          "date_modified_gmt": "2025-04-14T08:51:27",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S7509bfe9f21d41e3b760143fb95d81e7K.webp",
+          "name": "kf-S7509bfe9f21d41e3b760143fb95d81e7K",
+          "alt": ""
+        },
+        {
+          "id": 10963,
+          "date_created": "2025-04-14T08:51:28",
+          "date_created_gmt": "2025-04-14T08:51:28",
+          "date_modified": "2025-04-14T08:51:28",
+          "date_modified_gmt": "2025-04-14T08:51:28",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S72ef7d5f9d8249ac9e47ea607d6d7c03A.webp",
+          "name": "kf-S72ef7d5f9d8249ac9e47ea607d6d7c03A",
+          "alt": ""
+        },
+        {
+          "id": 10964,
+          "date_created": "2025-04-14T08:51:29",
+          "date_created_gmt": "2025-04-14T08:51:29",
+          "date_modified": "2025-04-14T08:51:29",
+          "date_modified_gmt": "2025-04-14T08:51:29",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sec064b80e47142158b32c02336f02c0es.webp",
+          "name": "kf-Sec064b80e47142158b32c02336f02c0es",
+          "alt": ""
+        }
+      ],
+      "attributes": [
+        {
+          "id": 1,
+          "name": "Color",
+          "slug": "pa_color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Size",
+          "slug": "pa_size",
+          "position": 1,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "Adult 3XL",
+            "Adult 4XL",
+            "Adult L",
+            "Adult M",
+            "Adult S",
+            "Adult XL",
+            "Adult XXL"
+          ]
+        },
+        {
+          "id": 4,
+          "name": "ships from",
+          "slug": "pa_ships-from",
+          "position": 2,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "CHINA"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        10904,
+        10905,
+        10906,
+        10907,
+        10908,
+        10909,
+        10910,
+        10911,
+        10912,
+        10913,
+        10914,
+        10915,
+        10916,
+        10917,
+        10918,
+        10919,
+        10920,
+        10921,
+        10922,
+        10923,
+        10924,
+        10925,
+        10926,
+        10927,
+        10928,
+        10929,
+        10930,
+        10931,
+        10932,
+        10933,
+        10934,
+        10935,
+        10936,
+        10937,
+        10938,
+        10939,
+        10940,
+        10941,
+        10942,
+        10943,
+        10944,
+        10945,
+        10946,
+        10947,
+        10948,
+        10949,
+        10950,
+        10951,
+        10952,
+        10953,
+        10954,
+        10955,
+        10956,
+        10957,
+        10958,
+        10959
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>14.70</bdi></span> &ndash; <span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>16.62</bdi></span>",
+      "related_ids": [
+        5306,
+        4975,
+        5402,
+        5413,
+        5230
+      ],
+      "meta_data": [
+        {
+          "id": 152498,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256806536290055"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/10902",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 8519,
+      "name": "Glowing Jumpsuit - Tribal Festival Outfit",
+      "slug": "halloween-party-art-print-jumpsuit-women-sexy-psychedelic-bodysuit-festival-masquerade-zentai-suit-unique-morphsuit-rave-outfits",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/halloween-party-art-print-jumpsuit-women-sexy-psychedelic-bodysuit-festival-masquerade-zentai-suit-unique-morphsuit-rave-outfits/",
+      "date_created": "2025-01-20T10:33:27",
+      "date_created_gmt": "2025-01-20T10:33:27",
+      "date_modified": "2025-01-29T02:06:09",
+      "date_modified_gmt": "2025-01-29T02:06:09",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<p>Embrace your inner glow at EDM and rave festivals with this standout festival rave outfit. Dominantly black with eye-catching yellow lines, this full-body suit combines sleek, bold style and a futuristic flair. - Intricate patterns offer a 3D effect, highlighting your silhouette - Vibrant yellow or gold lines provide a striking look under festival lights - Perfect for themed events, it offers flexibility for dancing and movement Express your unique style and be the highlight of any festival!</p>\n",
+      "short_description": "<p>Illuminate the night in this neon glow cyber bodysuit! Featuring a sleek black base with glowing golden patterns, it’s perfect for raves, festivals, and sci-fi cosplay. Shop now!</p>\n",
+      "sku": "3256807468388992",
+      "price": "37.97",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 372,
+          "name": "Festival Rave Outfits",
+          "slug": "festival-rave-outfits"
+        },
+        {
+          "id": 359,
+          "name": "Women",
+          "slug": "women"
+        }
+      ],
+      "tags": [
+        {
+          "id": 483,
+          "name": "cyber rave clothing",
+          "slug": "cyber-rave-clothing"
+        },
+        {
+          "id": 492,
+          "name": "cyberpunk bodysuit",
+          "slug": "cyberpunk-bodysuit"
+        },
+        {
+          "id": 515,
+          "name": "futuristic rave wear",
+          "slug": "futuristic-rave-wear"
+        },
+        {
+          "id": 537,
+          "name": "glowing EDM jumpsuit",
+          "slug": "glowing-edm-jumpsuit"
+        },
+        {
+          "id": 539,
+          "name": "high-tech festival fashion.",
+          "slug": "high-tech-festival-fashion"
+        },
+        {
+          "id": 536,
+          "name": "neon festival outfit",
+          "slug": "neon-festival-outfit"
+        },
+        {
+          "id": 538,
+          "name": "sci-fi cosplay suit",
+          "slug": "sci-fi-cosplay-suit"
+        },
+        {
+          "id": 526,
+          "name": "techwear bodysuit",
+          "slug": "techwear-bodysuit"
+        }
+      ],
+      "images": [
+        {
+          "id": 8520,
+          "date_created": "2025-01-20T10:33:27",
+          "date_created_gmt": "2025-01-20T10:33:27",
+          "date_modified": "2025-01-20T10:33:27",
+          "date_modified_gmt": "2025-01-20T10:33:27",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/01/kf-S6e261501d5874501b023ea18179f728dv.webp",
+          "name": "kf-S6e261501d5874501b023ea18179f728dv",
+          "alt": ""
+        },
+        {
+          "id": 8535,
+          "date_created": "2025-01-20T10:33:29",
+          "date_created_gmt": "2025-01-20T10:33:29",
+          "date_modified": "2025-01-20T10:33:29",
+          "date_modified_gmt": "2025-01-20T10:33:29",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/01/kf-S3c405e7dd8644091a0fdd4f33e5bf157l.webp",
+          "name": "kf-S3c405e7dd8644091a0fdd4f33e5bf157l",
+          "alt": ""
+        },
+        {
+          "id": 8538,
+          "date_created": "2025-01-20T10:33:31",
+          "date_created_gmt": "2025-01-20T10:33:31",
+          "date_modified": "2025-01-20T10:33:31",
+          "date_modified_gmt": "2025-01-20T10:33:31",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/01/kf-S4387f273770f4b029db0af0c4fb065f4X.webp",
+          "name": "kf-S4387f273770f4b029db0af0c4fb065f4X",
+          "alt": ""
+        },
+        {
+          "id": 8541,
+          "date_created": "2025-01-20T10:33:31",
+          "date_created_gmt": "2025-01-20T10:33:31",
+          "date_modified": "2025-01-20T10:33:31",
+          "date_modified_gmt": "2025-01-20T10:33:31",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/01/kf-S19b870c468ca4370bf19c78d4eff42b2y.webp",
+          "name": "kf-S19b870c468ca4370bf19c78d4eff42b2y",
+          "alt": ""
+        },
+        {
+          "id": 8554,
+          "date_created": "2025-01-20T10:33:32",
+          "date_created_gmt": "2025-01-20T10:33:32",
+          "date_modified": "2025-01-20T10:33:32",
+          "date_modified_gmt": "2025-01-20T10:33:32",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/01/kf-S4e688013207d44d8a54e3ae9085bf749k.webp",
+          "name": "kf-S4e688013207d44d8a54e3ae9085bf749k",
+          "alt": ""
+        },
+        {
+          "id": 8571,
+          "date_created": "2025-01-20T10:33:34",
+          "date_created_gmt": "2025-01-20T10:33:34",
+          "date_modified": "2025-01-20T10:33:34",
+          "date_modified_gmt": "2025-01-20T10:33:34",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/01/kf-Sf1cdc82680d94e8cabbb854c9f3a625fY.webp",
+          "name": "kf-Sf1cdc82680d94e8cabbb854c9f3a625fY",
+          "alt": ""
+        }
+      ],
+      "attributes": [
+        {
+          "id": 5,
+          "name": "Size",
+          "slug": "pa_size",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "L",
+            "M",
+            "S",
+            "XL",
+            "4XL",
+            "XXL",
+            "XXXL"
+          ]
+        },
+        {
+          "id": 1,
+          "name": "Color",
+          "slug": "pa_color",
+          "position": 1,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "831-B",
+            "931-E"
+          ]
+        },
+        {
+          "id": 4,
+          "name": "ships from",
+          "slug": "pa_ships-from",
+          "position": 2,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "CHINA"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        8521,
+        8522,
+        8523,
+        8524,
+        8525,
+        8526,
+        8527,
+        8528,
+        8529,
+        8530,
+        8531,
+        8532,
+        8533,
+        8534
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>37.97</bdi></span> &ndash; <span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>40.69</bdi></span>",
+      "related_ids": [
+        5306,
+        5987,
+        5391,
+        5752,
+        5293
+      ],
+      "meta_data": [
+        {
+          "id": 117558,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256807468388992"
+        },
+        {
+          "id": 127142,
+          "key": "o-discount",
+          "value": {
+            "type": "percentage",
+            "rules-type": "intervals"
+          }
+        },
+        {
+          "id": 127143,
+          "key": "_a2w_external_id",
+          "value": ""
+        },
+        {
+          "id": 127144,
+          "key": "_a2w_orders_count",
+          "value": ""
+        },
+        {
+          "id": 127145,
+          "key": "_a2w_disable_sync",
+          "value": "0"
+        },
+        {
+          "id": 127146,
+          "key": "_a2w_disable_var_price_change",
+          "value": "0"
+        },
+        {
+          "id": 127147,
+          "key": "_a2w_disable_var_quantity_change",
+          "value": "0"
+        },
+        {
+          "id": 127148,
+          "key": "_a2w_disable_add_new_variants",
+          "value": "0"
+        },
+        {
+          "id": 127149,
+          "key": "_vi_woo_product_variation_swatches_product_attribute",
+          "value": "{\"attribute_type\":{\"pa_size\":\"0\",\"pa_color\":\"0\",\"pa_ships-from\":\"0\"},\"attribute_profile\":{\"pa_size\":\"0\",\"pa_color\":\"0\",\"pa_ships-from\":\"0\"},\"attribute_color_separator\":{\"pa_size\":{\"230\":\"1\",\"229\":\"1\",\"228\":\"1\",\"231\":\"1\",\"236\":\"1\",\"234\":\"1\",\"235\":\"1\"},\"pa_color\":{\"237\":\"1\",\"439\":\"1\"},\"pa_ships-from\":{\"136\":\"1\"}},\"attribute_colors\":{\"pa_size\":{\"230\":[\"\"],\"229\":[\"\"],\"228\":[\"\"],\"231\":[\"\"],\"236\":[\"\"],\"234\":[\"\"],\"235\":[\"\"]},\"pa_color\":{\"237\":[\"\"],\"439\":[\"\"]},\"pa_ships-from\":{\"136\":[\"\"]}},\"attribute_img_ids\":{\"pa_size\":{\"230\":\"\",\"229\":\"\",\"228\":\"\",\"231\":\"\",\"236\":\"\",\"234\":\"\",\"235\":\"\"},\"pa_color\":{\"237\":\"\",\"439\":\"\"},\"pa_ships-from\":{\"136\":\"\"}},\"attribute_display_type\":{\"pa_size\":\"0\",\"pa_color\":\"0\",\"pa_ships-from\":\"0\"}}"
+        },
+        {
+          "id": 127150,
+          "key": "_swatchly_product_meta",
+          "value": {
+            "pa_size": {
+              "swatch_type": "",
+              "shape_style": "",
+              "enable_shape_inset": "",
+              "tooltip": "",
+              "tooltip_text": "",
+              "tooltip_image": "",
+              "tooltip_image_size": "",
+              "terms": {
+                "228": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "229": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "230": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "231": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "234": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "235": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "236": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                }
+              }
+            },
+            "pa_color": {
+              "swatch_type": "",
+              "shape_style": "",
+              "enable_shape_inset": "",
+              "tooltip": "",
+              "tooltip_text": "",
+              "tooltip_image": "",
+              "tooltip_image_size": "",
+              "terms": {
+                "439": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "237": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                }
+              }
+            },
+            "pa_ships-from": {
+              "swatch_type": "",
+              "shape_style": "",
+              "enable_shape_inset": "",
+              "tooltip": "",
+              "tooltip_text": "",
+              "tooltip_image": "",
+              "tooltip_image_size": "",
+              "terms": {
+                "136": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                }
+              }
+            }
+          }
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/8519",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    }
+  ]
+}

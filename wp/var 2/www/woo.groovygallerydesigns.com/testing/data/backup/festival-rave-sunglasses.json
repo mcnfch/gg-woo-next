@@ -1,0 +1,3318 @@
+{
+  "metadata": {
+    "exported_at": "2025-04-23T19:04:27.494111",
+    "category_id": 379,
+    "category_name": "Festival Rave Sunglasses",
+    "total_products": 14
+  },
+  "products": [
+    {
+      "id": 11850,
+      "name": "1 pcs Punk Glasses Men Women Costumes Sunglasses Luminous Led Sunglasses Boys Girls Eyewear Halloween Christmas Decor Sunglasses",
+      "slug": "1-pcs-punk-glasses-men-women-costumes-sunglasses-luminous-led-sunglasses-boys-girls-eyewear-halloween-christmas-decor-sunglasses",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/1-pcs-punk-glasses-men-women-costumes-sunglasses-luminous-led-sunglasses-boys-girls-eyewear-halloween-christmas-decor-sunglasses/",
+      "date_created": "2025-04-22T21:46:12",
+      "date_created_gmt": "2025-04-22T21:46:12",
+      "date_modified": "2025-04-23T18:44:29",
+      "date_modified_gmt": "2025-04-23T18:44:29",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "",
+      "short_description": "",
+      "sku": "3256807149079593",
+      "price": "14.95",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 361,
+          "name": "Accessories",
+          "slug": "accessories"
+        },
+        {
+          "id": 379,
+          "name": "Festival Rave Sunglasses",
+          "slug": "festival-rave-sunglasses"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 11853,
+          "date_created": "2025-04-22T21:46:13",
+          "date_created_gmt": "2025-04-22T21:46:13",
+          "date_modified": "2025-04-22T21:46:13",
+          "date_modified_gmt": "2025-04-22T21:46:13",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Scf36e6dbeb704d5cb187fb0f423475c8R.webp",
+          "name": "kf-Scf36e6dbeb704d5cb187fb0f423475c8R",
+          "alt": ""
+        },
+        {
+          "id": 11908,
+          "date_created": "2025-04-22T21:46:37",
+          "date_created_gmt": "2025-04-22T21:46:37",
+          "date_modified": "2025-04-22T21:46:37",
+          "date_modified_gmt": "2025-04-22T21:46:37",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S509dfebac0ad4c14830bc0402f82b7cdb.webp",
+          "name": "kf-S509dfebac0ad4c14830bc0402f82b7cdb",
+          "alt": ""
+        },
+        {
+          "id": 11909,
+          "date_created": "2025-04-22T21:46:37",
+          "date_created_gmt": "2025-04-22T21:46:37",
+          "date_modified": "2025-04-22T21:46:37",
+          "date_modified_gmt": "2025-04-22T21:46:37",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S6ded7e2cc4e442adba79374233db2c9dB.webp",
+          "name": "kf-S6ded7e2cc4e442adba79374233db2c9dB",
+          "alt": ""
+        },
+        {
+          "id": 11910,
+          "date_created": "2025-04-22T21:46:38",
+          "date_created_gmt": "2025-04-22T21:46:38",
+          "date_modified": "2025-04-22T21:46:38",
+          "date_modified_gmt": "2025-04-22T21:46:38",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sddb417454ce841238116aff94d1223bdw.webp",
+          "name": "kf-Sddb417454ce841238116aff94d1223bdw",
+          "alt": ""
+        },
+        {
+          "id": 11911,
+          "date_created": "2025-04-22T21:46:38",
+          "date_created_gmt": "2025-04-22T21:46:38",
+          "date_modified": "2025-04-22T21:46:38",
+          "date_modified_gmt": "2025-04-22T21:46:38",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sfcd52df2a7934b169a042b48ffeccb3a8.webp",
+          "name": "kf-Sfcd52df2a7934b169a042b48ffeccb3a8",
+          "alt": ""
+        },
+        {
+          "id": 11912,
+          "date_created": "2025-04-22T21:46:39",
+          "date_created_gmt": "2025-04-22T21:46:39",
+          "date_modified": "2025-04-22T21:46:39",
+          "date_modified_gmt": "2025-04-22T21:46:39",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S8fcd471abcbb486a94e83681a0d862a8k.webp",
+          "name": "kf-S8fcd471abcbb486a94e83681a0d862a8k",
+          "alt": ""
+        }
+      ],
+      "attributes": [
+        {
+          "id": 2,
+          "name": "lenses color",
+          "slug": "pa_lenses-color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "glasses with light",
+            "glasses with light-10",
+            "glasses with light-1052",
+            "glasses with light-173",
+            "glasses with light-193",
+            "glasses with light-350850",
+            "glasses with light-350853",
+            "glasses with light-366",
+            "glasses with light-496",
+            "glasses with light-691",
+            "only glasses"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        11854,
+        11856,
+        11857,
+        11859,
+        11860,
+        11862,
+        11863,
+        11865,
+        11866,
+        11868,
+        11869
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>14.95</bdi></span> &ndash; <span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>27.91</bdi></span>",
+      "related_ids": [
+        4792,
+        4725,
+        5656,
+        5798,
+        4784
+      ],
+      "meta_data": [
+        {
+          "id": 168337,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256807149079593"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/11850",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 11829,
+      "name": "VIVIBEE Vintage Steampunk Red Sunglasses Men Round Punk Alloy Metal Retro Sun Glasses Women 2025 Goggles Gothic Style Shades",
+      "slug": "vivibee-vintage-steampunk-red-sunglasses-men-round-punk-alloy-metal-retro-sun-glasses-women-2025-goggles-gothic-style-shades",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/vivibee-vintage-steampunk-red-sunglasses-men-round-punk-alloy-metal-retro-sun-glasses-women-2025-goggles-gothic-style-shades/",
+      "date_created": "2025-04-22T21:46:06",
+      "date_created_gmt": "2025-04-22T21:46:06",
+      "date_modified": "2025-04-23T18:44:29",
+      "date_modified_gmt": "2025-04-23T18:44:29",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "",
+      "short_description": "",
+      "sku": "2251832800217754",
+      "price": "13.8",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 361,
+          "name": "Accessories",
+          "slug": "accessories"
+        },
+        {
+          "id": 379,
+          "name": "Festival Rave Sunglasses",
+          "slug": "festival-rave-sunglasses"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 11831,
+          "date_created": "2025-04-22T21:46:07",
+          "date_created_gmt": "2025-04-22T21:46:07",
+          "date_modified": "2025-04-22T21:46:07",
+          "date_modified_gmt": "2025-04-22T21:46:07",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-H2ffb36e6d4434f7eadcc7a3e6df449adh.webp",
+          "name": "kf-H2ffb36e6d4434f7eadcc7a3e6df449adh",
+          "alt": ""
+        },
+        {
+          "id": 11893,
+          "date_created": "2025-04-22T21:46:30",
+          "date_created_gmt": "2025-04-22T21:46:30",
+          "date_modified": "2025-04-22T21:46:30",
+          "date_modified_gmt": "2025-04-22T21:46:30",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-HTB1Jxz9NFYqK1RjSZLeq6zXppXaH.webp",
+          "name": "kf-HTB1Jxz9NFYqK1RjSZLeq6zXppXaH",
+          "alt": ""
+        },
+        {
+          "id": 11894,
+          "date_created": "2025-04-22T21:46:30",
+          "date_created_gmt": "2025-04-22T21:46:30",
+          "date_modified": "2025-04-22T21:46:30",
+          "date_modified_gmt": "2025-04-22T21:46:30",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-HTB11__7NSzqK1RjSZFjq6zlCFXar.webp",
+          "name": "kf-HTB11__7NSzqK1RjSZFjq6zlCFXar",
+          "alt": ""
+        },
+        {
+          "id": 11895,
+          "date_created": "2025-04-22T21:46:31",
+          "date_created_gmt": "2025-04-22T21:46:31",
+          "date_modified": "2025-04-22T21:46:31",
+          "date_modified_gmt": "2025-04-22T21:46:31",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-HTB1sBAaNFzqK1RjSZFCq6zbxVXaX.webp",
+          "name": "kf-HTB1sBAaNFzqK1RjSZFCq6zbxVXaX",
+          "alt": ""
+        },
+        {
+          "id": 11896,
+          "date_created": "2025-04-22T21:46:31",
+          "date_created_gmt": "2025-04-22T21:46:31",
+          "date_modified": "2025-04-22T21:46:31",
+          "date_modified_gmt": "2025-04-22T21:46:31",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-HTB1fXP7NH2pK1RjSZFsq6yNlXXa8.webp",
+          "name": "kf-HTB1fXP7NH2pK1RjSZFsq6yNlXXa8",
+          "alt": ""
+        },
+        {
+          "id": 11897,
+          "date_created": "2025-04-22T21:46:32",
+          "date_created_gmt": "2025-04-22T21:46:32",
+          "date_modified": "2025-04-22T21:46:32",
+          "date_modified_gmt": "2025-04-22T21:46:32",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Hcf60979711c54d419e5e276c5c4bc2a1x.webp",
+          "name": "kf-Hcf60979711c54d419e5e276c5c4bc2a1x",
+          "alt": ""
+        }
+      ],
+      "attributes": [
+        {
+          "id": 2,
+          "name": "lenses color",
+          "slug": "pa_lenses-color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "1 Black Black",
+            "10 Gold Red",
+            "2 Black Red",
+            "3 Brown Brown",
+            "4 Silver Black",
+            "5 Gold Blue",
+            "6 Gold Grey",
+            "7 Silver Silver",
+            "8 Silver Blue",
+            "9 Silver Green"
+          ]
+        },
+        {
+          "id": 3,
+          "name": "frame color",
+          "slug": "pa_frame-color",
+          "position": 1,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "NOT INCLUDE BOX"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        11833,
+        11834,
+        11835,
+        11837,
+        11838,
+        11840,
+        11841,
+        11843,
+        11844,
+        11846
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>13.80</bdi></span> &ndash; <span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>14.25</bdi></span>",
+      "related_ids": [
+        6727,
+        6055,
+        4725,
+        6009,
+        5656
+      ],
+      "meta_data": [
+        {
+          "id": 168043,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "2251832800217754"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/11829",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 11814,
+      "name": "Small Round Rock Punk Sunglasses for Women Men Ultra Metal Frame Hip Hop Sun Glasses Candy Color Fashion Shades Driving Eyewear",
+      "slug": "small-round-rock-punk-sunglasses-for-women-men-ultra-metal-frame-hip-hop-sun-glasses-candy-color-fashion-shades-driving-eyewear",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/small-round-rock-punk-sunglasses-for-women-men-ultra-metal-frame-hip-hop-sun-glasses-candy-color-fashion-shades-driving-eyewear/",
+      "date_created": "2025-04-22T21:46:01",
+      "date_created_gmt": "2025-04-22T21:46:01",
+      "date_modified": "2025-04-23T18:44:29",
+      "date_modified_gmt": "2025-04-23T18:44:29",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "",
+      "short_description": "",
+      "sku": "3256804272360786",
+      "price": "6.09",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 361,
+          "name": "Accessories",
+          "slug": "accessories"
+        },
+        {
+          "id": 379,
+          "name": "Festival Rave Sunglasses",
+          "slug": "festival-rave-sunglasses"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 11816,
+          "date_created": "2025-04-22T21:46:01",
+          "date_created_gmt": "2025-04-22T21:46:01",
+          "date_modified": "2025-04-22T21:46:01",
+          "date_modified_gmt": "2025-04-22T21:46:01",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S160f4f1b8d1943a181c857754dc1e9fdW.webp",
+          "name": "kf-S160f4f1b8d1943a181c857754dc1e9fdW",
+          "alt": ""
+        },
+        {
+          "id": 11878,
+          "date_created": "2025-04-22T21:46:21",
+          "date_created_gmt": "2025-04-22T21:46:21",
+          "date_modified": "2025-04-22T21:46:21",
+          "date_modified_gmt": "2025-04-22T21:46:21",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sd1bf2319b4694c56ab4f1602aa741bb5D.webp",
+          "name": "kf-Sd1bf2319b4694c56ab4f1602aa741bb5D",
+          "alt": ""
+        },
+        {
+          "id": 11879,
+          "date_created": "2025-04-22T21:46:22",
+          "date_created_gmt": "2025-04-22T21:46:22",
+          "date_modified": "2025-04-22T21:46:22",
+          "date_modified_gmt": "2025-04-22T21:46:22",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S91dbe8f5d75a4582a6bf6f47756232ffW.webp",
+          "name": "kf-S91dbe8f5d75a4582a6bf6f47756232ffW",
+          "alt": ""
+        },
+        {
+          "id": 11880,
+          "date_created": "2025-04-22T21:46:22",
+          "date_created_gmt": "2025-04-22T21:46:22",
+          "date_modified": "2025-04-22T21:46:22",
+          "date_modified_gmt": "2025-04-22T21:46:22",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sd676f61f6305453094d1feb47066301aj.webp",
+          "name": "kf-Sd676f61f6305453094d1feb47066301aj",
+          "alt": ""
+        },
+        {
+          "id": 11881,
+          "date_created": "2025-04-22T21:46:23",
+          "date_created_gmt": "2025-04-22T21:46:23",
+          "date_modified": "2025-04-22T21:46:23",
+          "date_modified_gmt": "2025-04-22T21:46:23",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S98708ee050e742dd982d9c3439d20b67d.webp",
+          "name": "kf-S98708ee050e742dd982d9c3439d20b67d",
+          "alt": ""
+        },
+        {
+          "id": 11882,
+          "date_created": "2025-04-22T21:46:24",
+          "date_created_gmt": "2025-04-22T21:46:24",
+          "date_modified": "2025-04-22T21:46:24",
+          "date_modified_gmt": "2025-04-22T21:46:24",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S33b7f0e0a6994e0da775665558c53d5cU.webp",
+          "name": "kf-S33b7f0e0a6994e0da775665558c53d5cU",
+          "alt": ""
+        }
+      ],
+      "attributes": [
+        {
+          "id": 2,
+          "name": "lenses color",
+          "slug": "pa_lenses-color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "Black-Black grey",
+            "Black-Red",
+            "Gold-Black grey",
+            "Gold-Blue",
+            "Gold-Green",
+            "Gold-Purple",
+            "Gold-Red",
+            "Gold-Tea",
+            "Gold-Yellow",
+            "Silver-Black grey"
+          ]
+        },
+        {
+          "id": 3,
+          "name": "frame color",
+          "slug": "pa_frame-color",
+          "position": 1,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "WHITE"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        11817,
+        11818,
+        11819,
+        11820,
+        11821,
+        11822,
+        11824,
+        11825,
+        11826,
+        11827
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>6.09</bdi></span> &ndash; <span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>6.73</bdi></span>",
+      "related_ids": [
+        4725,
+        6171,
+        5962,
+        6080,
+        4823
+      ],
+      "meta_data": [
+        {
+          "id": 167765,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256804272360786"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/11814",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 11804,
+      "name": "Shades Funny Cloud Shaped Men and Women Disco Glasses Clouds Tassel Sunglasses Rimless Sunglasses Steampunk Sunglasses",
+      "slug": "shades-funny-cloud-shaped-men-and-women-disco-glasses-clouds-tassel-sunglasses-rimless-sunglasses-steampunk-sunglasses",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/shades-funny-cloud-shaped-men-and-women-disco-glasses-clouds-tassel-sunglasses-rimless-sunglasses-steampunk-sunglasses/",
+      "date_created": "2025-04-22T21:45:56",
+      "date_created_gmt": "2025-04-22T21:45:56",
+      "date_modified": "2025-04-23T18:44:29",
+      "date_modified_gmt": "2025-04-23T18:44:29",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "",
+      "short_description": "",
+      "sku": "3256807290608574",
+      "price": "11.33",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 361,
+          "name": "Accessories",
+          "slug": "accessories"
+        },
+        {
+          "id": 379,
+          "name": "Festival Rave Sunglasses",
+          "slug": "festival-rave-sunglasses"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 11806,
+          "date_created": "2025-04-22T21:45:57",
+          "date_created_gmt": "2025-04-22T21:45:57",
+          "date_modified": "2025-04-22T21:45:57",
+          "date_modified_gmt": "2025-04-22T21:45:57",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S12e64f4fbfc74fb7a8843a66422175f0C.webp",
+          "name": "kf-S12e64f4fbfc74fb7a8843a66422175f0C",
+          "alt": ""
+        },
+        {
+          "id": 11858,
+          "date_created": "2025-04-22T21:46:14",
+          "date_created_gmt": "2025-04-22T21:46:14",
+          "date_modified": "2025-04-22T21:46:14",
+          "date_modified_gmt": "2025-04-22T21:46:14",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S54e502228a3240298518c851ffa6dd08k.webp",
+          "name": "kf-S54e502228a3240298518c851ffa6dd08k",
+          "alt": ""
+        },
+        {
+          "id": 11861,
+          "date_created": "2025-04-22T21:46:15",
+          "date_created_gmt": "2025-04-22T21:46:15",
+          "date_modified": "2025-04-22T21:46:15",
+          "date_modified_gmt": "2025-04-22T21:46:15",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S94fdc6c8f1b54c6e84e8c1bd5e4348fdT.webp",
+          "name": "kf-S94fdc6c8f1b54c6e84e8c1bd5e4348fdT",
+          "alt": ""
+        },
+        {
+          "id": 11864,
+          "date_created": "2025-04-22T21:46:15",
+          "date_created_gmt": "2025-04-22T21:46:15",
+          "date_modified": "2025-04-22T21:46:15",
+          "date_modified_gmt": "2025-04-22T21:46:15",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S02e46ba45d04425fb628818fb5db4b95n.webp",
+          "name": "kf-S02e46ba45d04425fb628818fb5db4b95n",
+          "alt": ""
+        },
+        {
+          "id": 11867,
+          "date_created": "2025-04-22T21:46:16",
+          "date_created_gmt": "2025-04-22T21:46:16",
+          "date_modified": "2025-04-22T21:46:16",
+          "date_modified_gmt": "2025-04-22T21:46:16",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S8a935f9a63d94f8c9b9e6bea2c444fe0I.webp",
+          "name": "kf-S8a935f9a63d94f8c9b9e6bea2c444fe0I",
+          "alt": ""
+        },
+        {
+          "id": 11870,
+          "date_created": "2025-04-22T21:46:17",
+          "date_created_gmt": "2025-04-22T21:46:17",
+          "date_modified": "2025-04-22T21:46:17",
+          "date_modified_gmt": "2025-04-22T21:46:17",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Scf590d60520f4a9a90b7309047dbd350B.webp",
+          "name": "kf-Scf590d60520f4a9a90b7309047dbd350B",
+          "alt": ""
+        }
+      ],
+      "attributes": [
+        {
+          "id": 2,
+          "name": "lenses color",
+          "slug": "pa_lenses-color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "Black",
+            "Blue",
+            "Pink",
+            "Purple",
+            "Red",
+            "Sky blue",
+            "Yellow"
+          ]
+        },
+        {
+          "id": 3,
+          "name": "frame color",
+          "slug": "pa_frame-color",
+          "position": 1,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "As Shown"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        11807,
+        11808,
+        11809,
+        11810,
+        11811,
+        11812,
+        11813
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>11.33</bdi></span> &ndash; <span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>12.01</bdi></span>",
+      "related_ids": [
+        4800,
+        5632,
+        6080,
+        5951,
+        6055
+      ],
+      "meta_data": [
+        {
+          "id": 167565,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256807290608574"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/11804",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 11792,
+      "name": "Fashion Fire Flame Sunglasses Women Men Rimless Wave Sun Glasses UV 400 Eyewear Luxury Trending Narrow Sunglasses Streetwear",
+      "slug": "fashion-fire-flame-sunglasses-women-men-rimless-wave-sun-glasses-uv-400-eyewear-luxury-trending-narrow-sunglasses-streetwear",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/fashion-fire-flame-sunglasses-women-men-rimless-wave-sun-glasses-uv-400-eyewear-luxury-trending-narrow-sunglasses-streetwear/",
+      "date_created": "2025-04-22T21:45:52",
+      "date_created_gmt": "2025-04-22T21:45:52",
+      "date_modified": "2025-04-23T18:44:29",
+      "date_modified_gmt": "2025-04-23T18:44:29",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "",
+      "short_description": "",
+      "sku": "3256805663268744",
+      "price": "10.05",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 361,
+          "name": "Accessories",
+          "slug": "accessories"
+        },
+        {
+          "id": 379,
+          "name": "Festival Rave Sunglasses",
+          "slug": "festival-rave-sunglasses"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 11794,
+          "date_created": "2025-04-22T21:45:53",
+          "date_created_gmt": "2025-04-22T21:45:53",
+          "date_modified": "2025-04-22T21:45:53",
+          "date_modified_gmt": "2025-04-22T21:45:53",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S43f2cbbda8c741ddb29bd01928b6adb5H.webp",
+          "name": "kf-S43f2cbbda8c741ddb29bd01928b6adb5H",
+          "alt": ""
+        },
+        {
+          "id": 11830,
+          "date_created": "2025-04-22T21:46:07",
+          "date_created_gmt": "2025-04-22T21:46:07",
+          "date_modified": "2025-04-22T21:46:07",
+          "date_modified_gmt": "2025-04-22T21:46:07",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S0c2c7a6ff1d347e9a987565cfbedcac4q.webp",
+          "name": "kf-S0c2c7a6ff1d347e9a987565cfbedcac4q",
+          "alt": ""
+        },
+        {
+          "id": 11832,
+          "date_created": "2025-04-22T21:46:07",
+          "date_created_gmt": "2025-04-22T21:46:07",
+          "date_modified": "2025-04-22T21:46:07",
+          "date_modified_gmt": "2025-04-22T21:46:07",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sd08d89e9daeb46e99ecab195ba1ac471p.webp",
+          "name": "kf-Sd08d89e9daeb46e99ecab195ba1ac471p",
+          "alt": ""
+        },
+        {
+          "id": 11836,
+          "date_created": "2025-04-22T21:46:08",
+          "date_created_gmt": "2025-04-22T21:46:08",
+          "date_modified": "2025-04-22T21:46:08",
+          "date_modified_gmt": "2025-04-22T21:46:08",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S6e28eecf26354e05a76f030d4e4053d9q.webp",
+          "name": "kf-S6e28eecf26354e05a76f030d4e4053d9q",
+          "alt": ""
+        },
+        {
+          "id": 11839,
+          "date_created": "2025-04-22T21:46:09",
+          "date_created_gmt": "2025-04-22T21:46:09",
+          "date_modified": "2025-04-22T21:46:09",
+          "date_modified_gmt": "2025-04-22T21:46:09",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sbd125274fbfe453890333b5dd55b0ce9d.webp",
+          "name": "kf-Sbd125274fbfe453890333b5dd55b0ce9d",
+          "alt": ""
+        },
+        {
+          "id": 11842,
+          "date_created": "2025-04-22T21:46:09",
+          "date_created_gmt": "2025-04-22T21:46:09",
+          "date_modified": "2025-04-22T21:46:09",
+          "date_modified_gmt": "2025-04-22T21:46:09",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S2133abcc12ba4ea285c72d28dfb8097ar.webp",
+          "name": "kf-S2133abcc12ba4ea285c72d28dfb8097ar",
+          "alt": ""
+        }
+      ],
+      "attributes": [
+        {
+          "id": 2,
+          "name": "lenses color",
+          "slug": "pa_lenses-color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "black gray",
+            "Gold purple",
+            "Green",
+            "Pink",
+            "Purple",
+            "Red",
+            "Silver"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        11795,
+        11796,
+        11797,
+        11799,
+        11800,
+        11801,
+        11803
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>10.05</bdi></span> &ndash; <span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>10.69</bdi></span>",
+      "related_ids": [
+        5951,
+        5798,
+        5632,
+        5646,
+        4752
+      ],
+      "meta_data": [
+        {
+          "id": 167372,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256805663268744"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/11792",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 10675,
+      "name": "Led Luminous Heart Hen Night Shaped Glasses Bride To Be Decoration Party Rave Glasses Wedding Light Up Heart Sunglasses LED toy",
+      "slug": "led-luminous-heart-hen-night-shaped-glasses-bride-to-be-decoration-party-rave-glasses-wedding-light-up-heart-sunglasses-led-toy",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/led-luminous-heart-hen-night-shaped-glasses-bride-to-be-decoration-party-rave-glasses-wedding-light-up-heart-sunglasses-led-toy/",
+      "date_created": "2025-04-14T02:18:16",
+      "date_created_gmt": "2025-04-14T02:18:16",
+      "date_modified": "2025-04-14T02:21:11",
+      "date_modified_gmt": "2025-04-14T02:21:11",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<p></p>\n<p><span style=\"font-size:24px;font-family:arial, helvetica, sans-serif\">Product name: Glowing heart-shaped Glasses<br />Colors:picture colors<br />Product type: party supplies<br />Gender:Unisex<br />Material: plastic frame &amp; plastic lens glasses + EL wire + PCB board<br />Voltage:3V<br />Powered by : 2 pcs AA batteries .(not included)<br />Inverter function: Steady on/Slow flashing/Fast flashing/Off<br />Application: Masquerade Party, Halloween, Birthday, Christmas Party Décor, Event Party Supplies.</span></p>\n<p style=\", Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\" align=\"start\"><span style=\"font-size:26px;font-family:Tahoma, Verdana\">Package Including:</span></p>\n<p><span style=\"font-size:22px;font-family:arial, helvetica, sans-serif\">1 pair of EL Glasses</span></p>\n<p style=\", Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\" align=\"start\"><span style=\"font-size:32px;, times, serif\"><strong>Pay Attention!</strong></span></p>\n<p style=\", Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\" align=\"start\"><span style=\"font-size:24px;, times, serif\"><br />1.Due to the different display and different light, the picture may not reflect the actual color of the item.Thank you for your understanding.<br />2.If you are from Russian Federation, please leave a full name as the receiver name. Otherwise, you may not receive your items because of the regulation of your customs.<br />3.If you are from Brazil, please let us know CPF Number, if not the package can not be delivery.</span></p>\n<p></p>\n<p><span style=\"font-size:14px;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><strong><span style=\"font-size:28px\"><span><span style=\", times, serif\">Display:</span></span></span></strong></span></p>\n<p style=\", Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\" align=\"start\"><img src=\"https://ae01.alicdn.com/kf/S16bcbc7446654fc48b52724f160d97104.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S276c8a6ac01f4de3a0aecda6af94d579a.jpg\" /><img src=\"https://ae01.alicdn.com/kf/Sd15d87178b0e47d7b61f10a0c5fbc288d.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S0f7dfcc6d12545b6823bad26c54054baO.jpg\" /><img src=\"https://ae01.alicdn.com/kf/Sa2ec9345181942b3a7994b9f8a052eefM.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S1d19cba862ab403ab9b6a5c8bbbfdd80Q.jpg\" /><img src=\"https://ae01.alicdn.com/kf/Sb1169e1bd741456f909c507caef56e68N.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S1dca8b5ec25145bfacc6bf68ede8178ec.jpg\" /><img src=\"https://ae01.alicdn.com/kf/Se039af36408e4c999afa906076335e5eD.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S8c8697cc4fa34ded84101d89953500a0O.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S71cbf07d09b24b4798a2b99db0e22cf6e.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S748f82ae812e436791329e6534579855y.jpg\" /><img src=\"https://ae01.alicdn.com/kf/Sd46499f3164642d18bdc1708eefb70aau.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S87939ebb64aa4903be7c6785e62d93b7S.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S82172a9f9c694b80bd03941c0d671f08G.jpg\" /><img src=\"https://ae01.alicdn.com/kf/Sbf69eec9ddda4526b9bc0d806e6fcb64u.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S810fb96bd27344df833b32c2f6b2d88fx.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S81afcc30a6f0463793ddad460fcb1534P.jpg\" /><img src=\"https://ae01.alicdn.com/kf/Sf7977d3a607d4d91810f6c833f2020548.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S7883d1002da04f34a9389b4321d255b5F.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S6e93caa25c3240afb785d5501043be0cU.jpg\" /></p>\n",
+      "short_description": "",
+      "sku": "3256806779989405",
+      "price": "8.11",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 361,
+          "name": "Accessories",
+          "slug": "accessories"
+        },
+        {
+          "id": 379,
+          "name": "Festival Rave Sunglasses",
+          "slug": "festival-rave-sunglasses"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 10677,
+          "date_created": "2025-04-14T02:18:17",
+          "date_created_gmt": "2025-04-14T02:18:17",
+          "date_modified": "2025-04-14T02:18:17",
+          "date_modified_gmt": "2025-04-14T02:18:17",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sc9f4011801b244dba3ecc5a88f8b3bcfz.webp",
+          "name": "kf-Sc9f4011801b244dba3ecc5a88f8b3bcfz",
+          "alt": ""
+        },
+        {
+          "id": 10794,
+          "date_created": "2025-04-14T02:18:44",
+          "date_created_gmt": "2025-04-14T02:18:44",
+          "date_modified": "2025-04-14T02:18:44",
+          "date_modified_gmt": "2025-04-14T02:18:44",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Saccbf55b6eae42288197d30905fbf303D.webp",
+          "name": "kf-Saccbf55b6eae42288197d30905fbf303D",
+          "alt": ""
+        },
+        {
+          "id": 10797,
+          "date_created": "2025-04-14T02:18:44",
+          "date_created_gmt": "2025-04-14T02:18:44",
+          "date_modified": "2025-04-14T02:18:44",
+          "date_modified_gmt": "2025-04-14T02:18:44",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sc0dabff0b20a43beaead2100ed70a0b2e.webp",
+          "name": "kf-Sc0dabff0b20a43beaead2100ed70a0b2e",
+          "alt": ""
+        },
+        {
+          "id": 10800,
+          "date_created": "2025-04-14T02:18:45",
+          "date_created_gmt": "2025-04-14T02:18:45",
+          "date_modified": "2025-04-14T02:18:45",
+          "date_modified_gmt": "2025-04-14T02:18:45",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S707c502fd83943dc9997101187d90a68N.webp",
+          "name": "kf-S707c502fd83943dc9997101187d90a68N",
+          "alt": ""
+        }
+      ],
+      "attributes": [
+        {
+          "id": 1,
+          "name": "Color",
+          "slug": "pa_color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "no light1",
+            "no light2",
+            "no light3",
+            "Pink1",
+            "Pink2",
+            "White"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Size",
+          "slug": "pa_size",
+          "position": 1,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "1PCS"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        10678,
+        10680,
+        10681,
+        10683,
+        10685,
+        10686
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>8.11</bdi></span> &ndash; <span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>15.05</bdi></span>",
+      "related_ids": [
+        4760,
+        5632,
+        4808,
+        4800,
+        4784
+      ],
+      "meta_data": [
+        {
+          "id": 148760,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256806779989405"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/10675",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 10666,
+      "name": "Individually quirky irregular sunglasses women men 2024 High quality trending product rave party festival funny glasses uv400",
+      "slug": "individually-quirky-irregular-sunglasses-women-men-2024-high-quality-trending-product-rave-party-festival-funny-glasses-uv400",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/individually-quirky-irregular-sunglasses-women-men-2024-high-quality-trending-product-rave-party-festival-funny-glasses-uv400/",
+      "date_created": "2025-04-14T02:18:13",
+      "date_created_gmt": "2025-04-14T02:18:13",
+      "date_modified": "2025-04-14T02:21:11",
+      "date_modified_gmt": "2025-04-14T02:21:11",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S94adcca25b40432397d1fc5aaf6c8b3eX.jpg\" /><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S335c02db7f844e019680f8a84c1c384a7.jpg\" /><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Se888d8e72bbe4d04a2841ff578e812317.jpg\" /><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S73e5c0dcaa8049229cce58f3ee01f585i.jpg\" /><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S865630dfe9a149b994e012dccb7a6801B.jpg\" /></div>\n<div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S42a7bb5749c74d2cac9cf47bffb9fcf6y.jpg\" /><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sbcfdd602ab8f4e7a86b4f70dd85e7a7ad.jpg\" /><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S3f7d55f0396446eba315f2c91ecbbcd1Z.jpg\" /><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sf621767962564ae786f281264aaa5525W.jpg\" /><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S252e1fc7e6c640c3af8ccac352aced02f.jpg\" /><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sc11ecab1173846518622021313e0841bU.jpg\" /></div>\n<p></p>\n",
+      "short_description": "",
+      "sku": "3256806864115736",
+      "price": "18.05",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 361,
+          "name": "Accessories",
+          "slug": "accessories"
+        },
+        {
+          "id": 379,
+          "name": "Festival Rave Sunglasses",
+          "slug": "festival-rave-sunglasses"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 10668,
+          "date_created": "2025-04-14T02:18:14",
+          "date_created_gmt": "2025-04-14T02:18:14",
+          "date_modified": "2025-04-14T02:18:14",
+          "date_modified_gmt": "2025-04-14T02:18:14",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Secdfb781490049579c547a67b9df8aecX.webp",
+          "name": "kf-Secdfb781490049579c547a67b9df8aecX",
+          "alt": ""
+        },
+        {
+          "id": 10781,
+          "date_created": "2025-04-14T02:18:41",
+          "date_created_gmt": "2025-04-14T02:18:41",
+          "date_modified": "2025-04-14T02:18:41",
+          "date_modified_gmt": "2025-04-14T02:18:41",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S71f820836eed43a0bb671a9fcc3a2346k.webp",
+          "name": "kf-S71f820836eed43a0bb671a9fcc3a2346k",
+          "alt": ""
+        },
+        {
+          "id": 10784,
+          "date_created": "2025-04-14T02:18:41",
+          "date_created_gmt": "2025-04-14T02:18:41",
+          "date_modified": "2025-04-14T02:18:41",
+          "date_modified_gmt": "2025-04-14T02:18:41",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sd3922c95a61147efbe8c8c84f9178decz.webp",
+          "name": "kf-Sd3922c95a61147efbe8c8c84f9178decz",
+          "alt": ""
+        },
+        {
+          "id": 10786,
+          "date_created": "2025-04-14T02:18:42",
+          "date_created_gmt": "2025-04-14T02:18:42",
+          "date_modified": "2025-04-14T02:18:42",
+          "date_modified_gmt": "2025-04-14T02:18:42",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S3b809447d5234fad85b068d4ea038fbda.webp",
+          "name": "kf-S3b809447d5234fad85b068d4ea038fbda",
+          "alt": ""
+        },
+        {
+          "id": 10789,
+          "date_created": "2025-04-14T02:18:42",
+          "date_created_gmt": "2025-04-14T02:18:42",
+          "date_modified": "2025-04-14T02:18:42",
+          "date_modified_gmt": "2025-04-14T02:18:42",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sad1abe6153de4274ba64e02d45cde280p.webp",
+          "name": "kf-Sad1abe6153de4274ba64e02d45cde280p",
+          "alt": ""
+        },
+        {
+          "id": 10792,
+          "date_created": "2025-04-14T02:18:43",
+          "date_created_gmt": "2025-04-14T02:18:43",
+          "date_modified": "2025-04-14T02:18:43",
+          "date_modified_gmt": "2025-04-14T02:18:43",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S2023498811f740c7a9c7d774b19de2b3G.webp",
+          "name": "kf-S2023498811f740c7a9c7d774b19de2b3G",
+          "alt": ""
+        }
+      ],
+      "attributes": [
+        {
+          "id": 2,
+          "name": "lenses color",
+          "slug": "pa_lenses-color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "gray-yellow",
+            "green-green"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        10670,
+        10671
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>18.05</bdi></span> &ndash; <span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>19.43</bdi></span>",
+      "related_ids": [
+        6055,
+        4792,
+        4784,
+        5656,
+        6080
+      ],
+      "meta_data": [
+        {
+          "id": 148672,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256806864115736"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/10666",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 10626,
+      "name": "Unique Rave Festival Christmas Decorations Strawberry Sunglasses Sun Glasses Eyewear",
+      "slug": "unique-rave-festival-christmas-decorations-strawberry-sunglasses-sun-glasses-eyewear",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/unique-rave-festival-christmas-decorations-strawberry-sunglasses-sun-glasses-eyewear/",
+      "date_created": "2025-04-14T02:18:01",
+      "date_created_gmt": "2025-04-14T02:18:01",
+      "date_modified": "2025-04-14T02:21:12",
+      "date_modified_gmt": "2025-04-14T02:21:12",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<div class=\"detailmodule_text\">\n<p class=\"detail-desc-decorate-title\" style=\"font-family: 'OpenSans';color:'#000';font-weight: 900;font-size: 20px;line-height: 28px;color: #000;margin-bottom: 12px\">\n<p class=\"detail-desc-decorate-content\" style=\"font-family: 'OpenSans';color:'#000';font-weight: 300;font-size: 14px;line-height: 20px;color: #000;margin-bottom: 12px\">Product Name: Strawberry Sunglasses<br />Style: Y2K Style, Trendy, Retro Fashion<br />Color: 8 Colors for your choice<br />Lens Material: Polycarbonate<br />Frame Material: PC, Metal<br />Lens Features: UV Protection<br />Polarization Type: Non-Polarized<br />\nProduct Size:<br />Total Width: 145mm (5.71inch)<br />Lens Width: 65mm (2.56inch)<br />Lens Height: 55mm (2.17inch)<br />Nose Bridge Width: 20mm (0.79inch)<br />Temples Length: 135mm (5.31inch)<br />Weight: 24g (0.85oz)</p>\n<p>Package Included: <br />1 x Sunglasses</p>\n<p>Note:<br />    1. There is a 2-3% difference according to manual measurement.  Please check the size carefully before you buy the item.<br />    2. Please note that a slight color difference should be acceptable due to the light and screen.</p>\n</div>\n<div class=\"detailmodule_image\"><img src=\"https://ae01.alicdn.com/kf/S74e1e0fdd3f04f959c44cf6754e6f368L.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/S5d960b9c4c064731862c8b4cba9adcfcP.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/S450b7e5b05424e50bf77869bae1c5217M.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/S8311e6ad40854bdeb8aa6d6a0b45b332Y.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/S1aa0ae93d1224e9384ab175284efe72fI.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/S3ce3caa8bcfd418d906afd96730040c2K.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/Sc2363396b4814e3bb0ee68f8a91f39f91.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/Saf9178a7407c409a94faee2aaaeafa9bh.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/S26195284d0db42e3849f818f9bcafc1dX.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/S557ff541fd1f4c5a9aa1c9091e0f33a23.jpg\" class=\"detail-desc-decorate-image\"></div>\n<div class=\"detailmodule_image\"><img src=\"https://ae01.alicdn.com/kf/S4ebd4d4898be4feb8f1371c52925d99em.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/S4a151a08b99a4694857a3c424bcbb571t.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/S29313df4377841608fd11d901595bd2ed.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/S577687629a3c49f38dcb2000b64a49aa0.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/S64a7e1c453c74db1aecc812932529425t.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/S1052dfd5d4ff4a2593f1bae96a3950bdY.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/Sa539b49dd906432b9e1b2d07a0ee5687B.jpg\" class=\"detail-desc-decorate-image\"></div>\n",
+      "short_description": "",
+      "sku": "3256808358260295",
+      "price": "8.05",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 361,
+          "name": "Accessories",
+          "slug": "accessories"
+        },
+        {
+          "id": 379,
+          "name": "Festival Rave Sunglasses",
+          "slug": "festival-rave-sunglasses"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 10628,
+          "date_created": "2025-04-14T02:18:01",
+          "date_created_gmt": "2025-04-14T02:18:01",
+          "date_modified": "2025-04-14T02:18:01",
+          "date_modified_gmt": "2025-04-14T02:18:01",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S1a0ef581e9f24259b54458b2085e81abY.webp",
+          "name": "kf-S1a0ef581e9f24259b54458b2085e81abY",
+          "alt": ""
+        }
+      ],
+      "attributes": [
+        {
+          "id": 2,
+          "name": "lenses color",
+          "slug": "pa_lenses-color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "Black",
+            "Deep Purple",
+            "Green",
+            "Light Blue",
+            "Light Purple",
+            "Pink",
+            "Red",
+            "Yellow"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        10629,
+        10631,
+        10632,
+        10633,
+        10635,
+        10636,
+        10638,
+        10639
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>8.05</bdi></span> &ndash; <span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>10.61</bdi></span>",
+      "related_ids": [
+        4725,
+        6727,
+        4768,
+        4760,
+        6171
+      ],
+      "meta_data": [
+        {
+          "id": 148147,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256808358260295"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/10626",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 10596,
+      "name": "Vintage Triangle Diamond Shaped Sunglasses for Women Men Rimless Sun Glasses Retro Rave Party Halloween Eyeglasses",
+      "slug": "vintage-triangle-diamond-shaped-sunglasses-for-women-men-rimless-sun-glasses-retro-rave-party-halloween-eyeglasses",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/vintage-triangle-diamond-shaped-sunglasses-for-women-men-rimless-sun-glasses-retro-rave-party-halloween-eyeglasses/",
+      "date_created": "2025-04-14T02:17:49",
+      "date_created_gmt": "2025-04-14T02:17:49",
+      "date_modified": "2025-04-14T02:21:12",
+      "date_modified_gmt": "2025-04-14T02:21:12",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<div class=\"detailmodule_text\">\n<p class=\"detail-desc-decorate-title\" style=\"font-family: 'OpenSans';color:'#000';font-weight: 900;font-size: 20px;line-height: 28px;color: #000;margin-bottom: 12px\">\n<p class=\"detail-desc-decorate-content\" style=\"font-family: 'OpenSans';color:'#000';font-weight: 300;font-size: 14px;line-height: 20px;color: #000;margin-bottom: 12px\">Product Name: Triangle Diamond-Shaped Sunglasses<br />\nStyle: Trendy Fashion<br />\nColor: 14 Colors for your choice<br />\nLens Material: Polycarbonate<br />\nFrame Material: Metal<br />\nLens Features: UV Protection<br />\nPolarization Type: Non-Polarized<br />\nProduct Size:<br />\nTotal Width: 140mm (5.51inch)<br />\nFrame Width: 60mm (2.36inch)<br />\nFrame Height: 42mm (1.65inch)<br />\nNose Bridge Width: 20mm (0.79inch)<br />\nTemples Length: 142mm (5.59inch)<br />\nWeight: 17.7g (0.62oz)</p>\n<p>Package Included:<br />\n1 x Sunglasses</p>\n<p>Note:<br />\n    1. There is a 2-3% difference according to manual measurement.  Please check the size carefully before you buy the item.<br />\n    2. Please note that a slight color difference should be acceptable due to the light and screen.</p>\n</div>\n<div class=\"detailmodule_image\"><img src=\"https://ae01.alicdn.com/kf/Sbc032791295b45399726fb48c7be1836A.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/S01431c3e9d3d4e0f946aa1f358b3210bH.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/S7d7865cd79314d0c889a8d89c699ef03y.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/S2d2cb796920447099371a014bd0fa773i.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/S5975def6697f465493376c9c76aadc339.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/S98e28d4853ff438fa80f553fa4105811I.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/Sbb240e5a702943869555a613a7163bda1.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/S14c08d9345314c95a214aacf683755ecM.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/Sc6361bf3865c4a468bd64597b452388cc.jpg\" class=\"detail-desc-decorate-image\"></div>\n",
+      "short_description": "",
+      "sku": "3256808071924257",
+      "price": "5.66",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 361,
+          "name": "Accessories",
+          "slug": "accessories"
+        },
+        {
+          "id": 379,
+          "name": "Festival Rave Sunglasses",
+          "slug": "festival-rave-sunglasses"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 10599,
+          "date_created": "2025-04-14T02:17:50",
+          "date_created_gmt": "2025-04-14T02:17:50",
+          "date_modified": "2025-04-14T02:17:50",
+          "date_modified_gmt": "2025-04-14T02:17:50",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S43701331b1f24175a1af67c0da2c52e69.webp",
+          "name": "kf-S43701331b1f24175a1af67c0da2c52e69",
+          "alt": ""
+        },
+        {
+          "id": 10687,
+          "date_created": "2025-04-14T02:18:19",
+          "date_created_gmt": "2025-04-14T02:18:19",
+          "date_modified": "2025-04-14T02:18:19",
+          "date_modified_gmt": "2025-04-14T02:18:19",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sf47ef80f753847e8ae0c8ac3490f7de7m.webp",
+          "name": "kf-Sf47ef80f753847e8ae0c8ac3490f7de7m",
+          "alt": ""
+        },
+        {
+          "id": 10688,
+          "date_created": "2025-04-14T02:18:20",
+          "date_created_gmt": "2025-04-14T02:18:20",
+          "date_modified": "2025-04-14T02:18:20",
+          "date_modified_gmt": "2025-04-14T02:18:20",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Se07d55fcae1c406fa2679b6be83ef99b2.webp",
+          "name": "kf-Se07d55fcae1c406fa2679b6be83ef99b2",
+          "alt": ""
+        }
+      ],
+      "attributes": [
+        {
+          "id": 2,
+          "name": "lenses color",
+          "slug": "pa_lenses-color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "Black Grey",
+            "Blue pink",
+            "Clear White",
+            "Dark Blue",
+            "Dark Purple",
+            "Gradient Blue",
+            "Gray Blue",
+            "Gray Pink",
+            "Light Blue",
+            "Light Purple",
+            "Orange yellow",
+            "Pink",
+            "Red",
+            "Yellow"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        10600,
+        10602,
+        10604,
+        10605,
+        10607,
+        10608,
+        10610,
+        10612,
+        10613,
+        10615,
+        10616,
+        10618,
+        10620,
+        10621
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>5.66</bdi></span> &ndash; <span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>5.89</bdi></span>",
+      "related_ids": [
+        4768,
+        6727,
+        5656,
+        6080,
+        4792
+      ],
+      "meta_data": [
+        {
+          "id": 147753,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256808071924257"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/10596",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 10533,
+      "name": "Rave Bar Glowing Glasses With Light Neon Party Decor LED Sunglasses For Men Women Birthday Luminous Glasses Festival Supplies",
+      "slug": "rave-bar-glowing-glasses-with-light-neon-party-decor-led-sunglasses-for-men-women-birthday-luminous-glasses-festival-supplies",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/rave-bar-glowing-glasses-with-light-neon-party-decor-led-sunglasses-for-men-women-birthday-luminous-glasses-festival-supplies/",
+      "date_created": "2025-04-14T02:17:23",
+      "date_created_gmt": "2025-04-14T02:17:23",
+      "date_modified": "2025-04-14T02:21:12",
+      "date_modified_gmt": "2025-04-14T02:21:12",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<p><span style=\"font-size:20px;font-family:Tahoma, Verdana\"><strong>Product description</strong></span><br /><span style=\"font-size:18px;font-family:Tahoma, Verdana\">Product Name: Glowing Glasses<br />Colors: picture colors<br />Product type: party supplies<br />Material: plastic + EL wire<br />Voltage:3V</span><span style=\"font-size:22px;font-family:Tahoma, Verdana\"><br /></span><span style=\"font-size:18px\"><strong><span style=\"color:black;font-size:18px;font-family:Tahoma, sans-serif\"><span style=\"font-size:18px;, Roboto, Arial, Helvetica, sans-serif, SimSun\">Powered by : 2 pcs AA batteries .(not included)<br />Function: Steady on/Slow flashing/Fast flashing/Off</span></span></strong></span></p>\n<p style=\", Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\" align=\"start\"><span style=\"font-size:18px;font-family:Tahoma, Verdana\">Applications:Christmas,Halloween,Carnival,Birthday and so on.</span></p>\n<p style=\", Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\" align=\"start\"><span style=\"font-size:20px;font-family:Tahoma, Verdana\"><strong>Package Including:</strong></span><span style=\"font-size:22px;font-family:Tahoma, Verdana\"><br /></span><span style=\"font-size:18px;font-family:Tahoma, Verdana\">1pcs x party glasses</span></p>\n<p style=\", Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\" align=\"start\"><span style=\"font-size:20px;font-family:Tahoma, Verdana\"><strong>Pay Attention!</strong></span><br /><span style=\"font-size:18px;font-family:Tahoma, Verdana\">1.Due to the different display and different light, the picture may not reflect the actual color of the item.Thank you for your understanding.<br />2.If you are from Russian Federation, please leave a full name as the receiver name. Otherwise, you may not receive your items because of the regulation of your customs.<br />3.If you are from Brazil, please let us know CPF Number, if not the package can not be delivery.</span><img style=\"border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%\" src=\"https://ae01.alicdn.com/kf/S9c42dccc661a4426bcd214fec158953dD.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S7d811143470e4af3bac81447e05b1b26X.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S1c5e71ac53df41e394df856a9d5370ddk.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S2852a64eb64a47bca1a42e4aeab36cbeF.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S4fe23ae70ae0472890759c5e5962f4ec6.jpg\" /><img src=\"https://ae01.alicdn.com/kf/Se7cc436c998a4ebb91b3776df32b3490n.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S510a0bd052ba495699a42d474d3d8945U.jpg\" /><img src=\"https://ae01.alicdn.com/kf/Sb63954d8d7924b00a5bd5ebdd12c8c8b1.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S19736fff10c64547862ca9d22694b231a.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S637de4987b2e41f0a573044dc3651849v.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S15a2f1c8cd2b4bb0977cee52bbe69c7fw.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S554ba7ffdbc24fc6bd140abf8b718a20j.jpg\" /><img src=\"https://ae01.alicdn.com/kf/Se38280a5edd5428f911e990084ebf90bL.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S65b0cf6711654649af5cedcd00b14e71k.jpg\" /></p>\n",
+      "short_description": "",
+      "sku": "3256806853212571",
+      "price": "15.17",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 361,
+          "name": "Accessories",
+          "slug": "accessories"
+        },
+        {
+          "id": 379,
+          "name": "Festival Rave Sunglasses",
+          "slug": "festival-rave-sunglasses"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 10535,
+          "date_created": "2025-04-14T02:17:25",
+          "date_created_gmt": "2025-04-14T02:17:25",
+          "date_modified": "2025-04-14T02:17:25",
+          "date_modified_gmt": "2025-04-14T02:17:25",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S7d811143470e4af3bac81447e05b1b26X.webp",
+          "name": "kf-S7d811143470e4af3bac81447e05b1b26X",
+          "alt": ""
+        },
+        {
+          "id": 10590,
+          "date_created": "2025-04-14T02:17:45",
+          "date_created_gmt": "2025-04-14T02:17:45",
+          "date_modified": "2025-04-14T02:17:45",
+          "date_modified_gmt": "2025-04-14T02:17:45",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S174ac0abe97a4a659baef7a476e54487I.webp",
+          "name": "kf-S174ac0abe97a4a659baef7a476e54487I",
+          "alt": ""
+        },
+        {
+          "id": 10591,
+          "date_created": "2025-04-14T02:17:46",
+          "date_created_gmt": "2025-04-14T02:17:46",
+          "date_modified": "2025-04-14T02:17:46",
+          "date_modified_gmt": "2025-04-14T02:17:46",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sd43a1ee933d4477496fa39076eb53cb2W.webp",
+          "name": "kf-Sd43a1ee933d4477496fa39076eb53cb2W",
+          "alt": ""
+        },
+        {
+          "id": 10592,
+          "date_created": "2025-04-14T02:17:46",
+          "date_created_gmt": "2025-04-14T02:17:46",
+          "date_modified": "2025-04-14T02:17:46",
+          "date_modified_gmt": "2025-04-14T02:17:46",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S7ac42a773c9d481197aa1790d1075f0dM.webp",
+          "name": "kf-S7ac42a773c9d481197aa1790d1075f0dM",
+          "alt": ""
+        }
+      ],
+      "attributes": [
+        {
+          "id": 1,
+          "name": "Color",
+          "slug": "pa_color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10",
+            "11 just married",
+            "12 just married",
+            "13 just married",
+            "14 just married",
+            "15 just married",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31",
+            "32",
+            "33",
+            "34",
+            "35",
+            "36",
+            "37",
+            "38",
+            "39",
+            "40",
+            "41",
+            "42",
+            "43"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        10537,
+        10538,
+        10540,
+        10541,
+        10543,
+        10545,
+        10546,
+        10548,
+        10549,
+        10551,
+        10552,
+        10554,
+        10556,
+        10557,
+        10559,
+        10560,
+        10562,
+        10564,
+        10565,
+        10566,
+        10567,
+        10568,
+        10569,
+        10570,
+        10571,
+        10572,
+        10573,
+        10574,
+        10575,
+        10576,
+        10577,
+        10578,
+        10579,
+        10580,
+        10581,
+        10582,
+        10583,
+        10584,
+        10585,
+        10586,
+        10587,
+        10588,
+        10589
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>15.17</bdi></span> &ndash; <span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>23.27</bdi></span>",
+      "related_ids": [
+        4792,
+        4817,
+        4768,
+        5798,
+        5632
+      ],
+      "meta_data": [
+        {
+          "id": 146691,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256806853212571"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/10533",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 10524,
+      "name": "Fashion Snowflake Shape Christmas Sunglasses Rimless Metal Frame Rave Christmas Eyeglasses Sun Glasses for Women & Men",
+      "slug": "fashion-snowflake-shape-christmas-sunglasses-rimless-metal-frame-rave-christmas-eyeglasses-sun-glasses-for-women-men",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/fashion-snowflake-shape-christmas-sunglasses-rimless-metal-frame-rave-christmas-eyeglasses-sun-glasses-for-women-men/",
+      "date_created": "2025-04-14T02:17:19",
+      "date_created_gmt": "2025-04-14T02:17:19",
+      "date_modified": "2025-04-14T02:21:12",
+      "date_modified_gmt": "2025-04-14T02:21:12",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<div class=\"detailmodule_text\">\n<p class=\"detail-desc-decorate-title\" style=\"font-family: 'OpenSans';color:'#000';font-weight: 900;font-size: 20px;line-height: 28px;color: #000;margin-bottom: 12px\">\n<p class=\"detail-desc-decorate-content\" style=\"font-family: 'OpenSans';color:'#000';font-weight: 300;font-size: 14px;line-height: 20px;color: #000;margin-bottom: 12px\">Product Name: Snowflake Shape Sunglasses<br />Style: Trendy, Retro Fashion<br />Color: 12 Colors for your choice<br />Lens Material: Polycarbonate<br />Frame Material: PC, Metal<br />Polarization Type: Non-Polarized<br />\nProduct Size:<br />Total Width: 141mm (5.55inch)<br />Lens Width: 60mm (2.36inch)<br />Lens Height: 60mm (2.36inch)<br />Nose Bridge Width: 18mm (0.71inch)<br />Temples Length: 141mm (5.55inch)<br />Weight: 22g (0.78oz)</p>\n<p>Package Included: <br />1 x Sunglasses</p>\n<p>Note:<br />    1. There is a 2-3% difference according to manual measurement.  Please check the size carefully before you buy the item.<br />    2. Please note that a slight color difference should be acceptable due to the light and screen.</p>\n</div>\n<div class=\"detailmodule_image\"><img src=\"https://ae01.alicdn.com/kf/S735a60ebaedd40eea7b87d5981bdd0d6w.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/Se03f570e7cb34700915385955746ce1fu.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/S85180b4364af4ebc92bc531b92c88364Z.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/Sf96d0d490e0a4d15b2b9843359d95c232.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/S451fd2fdbb0848b69ceb8b15ae412c9eC.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/S90c45f3685884ec6b2a19d68f18ddcd7K.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/S1178ece8603f46978448a80c8e8e94d0z.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/Scedd1940e77f446f820574c565a4f07cM.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/S428d0c0141ae4b559deb5c1afe1ed129r.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/S9f0882649cab44ff8d57417d555b20ceY.jpg\" class=\"detail-desc-decorate-image\"></div>\n<div class=\"detailmodule_image\"><img src=\"https://ae01.alicdn.com/kf/S77c6b4bfa21744f785a9a437039ff162S.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/S908d1454ca7d487d9aabe0f8834f9be6v.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/Sa1f2345592ec4567808479537b84d839f.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/S50d9fb0817214829a0c6300b3d5c76bbo.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/Sd02429b0afbc488b96bc067adf4a07463.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/S569623dcee3542d8b7c3bf8325ed760az.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/S10bdfb85d5124e66923098e3e6cbb24bb.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/S02b48444e4b84c21ac2bc8dccc1acb969.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/S8314a6fd9b594b22ae8cac24063ebe7cZ.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/Sa0d1999d0123424e84c05367f1251bb45.jpg\" class=\"detail-desc-decorate-image\"></div>\n<div class=\"detailmodule_image\"><img src=\"https://ae01.alicdn.com/kf/S2efe23ebfc864ff9954eaac41734bf822.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/Se3d37fd6b96e4f76956821afd45777469.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/Sbf63e84cf8404a8cb64f73cf5d613e3eD.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/Sb1bd597ed793413ea6dd4d55c7e552c6b.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/Sc0a2806cdb9c455e9e2b76577d6d33cai.jpg\" class=\"detail-desc-decorate-image\"><img src=\"https://ae01.alicdn.com/kf/S1c59d2ba031347feaccbb9190ecfcfc1R.jpg\" class=\"detail-desc-decorate-image\"></div>\n",
+      "short_description": "",
+      "sku": "3256808517071967",
+      "price": "11.44",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 361,
+          "name": "Accessories",
+          "slug": "accessories"
+        },
+        {
+          "id": 379,
+          "name": "Festival Rave Sunglasses",
+          "slug": "festival-rave-sunglasses"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 10526,
+          "date_created": "2025-04-14T02:17:20",
+          "date_created_gmt": "2025-04-14T02:17:20",
+          "date_modified": "2025-04-14T02:17:20",
+          "date_modified_gmt": "2025-04-14T02:17:20",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S00f6fbc044d84e3a99c983f8beed195eh.webp",
+          "name": "kf-S00f6fbc044d84e3a99c983f8beed195eh",
+          "alt": ""
+        },
+        {
+          "id": 10561,
+          "date_created": "2025-04-14T02:17:32",
+          "date_created_gmt": "2025-04-14T02:17:32",
+          "date_modified": "2025-04-14T02:17:32",
+          "date_modified_gmt": "2025-04-14T02:17:32",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sb278a4bc2b1848e196edf8fd1f439e33d.webp",
+          "name": "kf-Sb278a4bc2b1848e196edf8fd1f439e33d",
+          "alt": ""
+        }
+      ],
+      "attributes": [
+        {
+          "id": 1,
+          "name": "Color",
+          "slug": "pa_color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "Gradient Blue"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        10528
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>11.44</bdi></span>",
+      "related_ids": [
+        6171,
+        4752,
+        4823,
+        5646,
+        4725
+      ],
+      "meta_data": [
+        {
+          "id": 146620,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256808517071967"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/10524",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 10506,
+      "name": "Party Luxury Streetwear Eyewear UV400 Ladies Shades Trend Letter NO Sunglasses Women Sun Glasses",
+      "slug": "party-luxury-streetwear-eyewear-uv400-ladies-shades-trend-letter-no-sunglasses-women-sun-glasses",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/party-luxury-streetwear-eyewear-uv400-ladies-shades-trend-letter-no-sunglasses-women-sun-glasses/",
+      "date_created": "2025-04-14T02:17:13",
+      "date_created_gmt": "2025-04-14T02:17:13",
+      "date_modified": "2025-04-17T08:01:24",
+      "date_modified_gmt": "2025-04-17T08:01:24",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "\n<div class=\"product-specs-list-container\">\n<ul class=\"product-specs-list util-clearfix\">\n<li class=\"product-prop line-limit-length\"><span\n\t\t\t\t\t\t\t\t\tclass=\"property-title\">Hign-concerned Chemical:&nbsp;</span><span\n\t\t\t\t\t\t\t\t\tclass=\"property-desc line-limit-length\">None</span>\n\t\t\t\t\t\t</li>\n<li class=\"product-prop line-limit-length\"><span\n\t\t\t\t\t\t\t\t\tclass=\"property-title\">Element type:&nbsp;</span><span\n\t\t\t\t\t\t\t\t\tclass=\"property-desc line-limit-length\">Basic Classic</span>\n\t\t\t\t\t\t</li>\n<li class=\"product-prop line-limit-length\"><span\n\t\t\t\t\t\t\t\t\tclass=\"property-title\">Applicable Scenarios:&nbsp;</span><span\n\t\t\t\t\t\t\t\t\tclass=\"property-desc line-limit-length\">casual</span>\n\t\t\t\t\t\t</li>\n<li class=\"product-prop line-limit-length\"><span\n\t\t\t\t\t\t\t\t\tclass=\"property-title\">Product Type:&nbsp;</span><span\n\t\t\t\t\t\t\t\t\tclass=\"property-desc line-limit-length\">Sunscreen sunglasses</span>\n\t\t\t\t\t\t</li>\n<li class=\"product-prop line-limit-length\"><span\n\t\t\t\t\t\t\t\t\tclass=\"property-title\">Style type:&nbsp;</span><span\n\t\t\t\t\t\t\t\t\tclass=\"property-desc line-limit-length\">special-shaped</span>\n\t\t\t\t\t\t</li>\n<li class=\"product-prop line-limit-length\"><span\n\t\t\t\t\t\t\t\t\tclass=\"property-title\">Model Number:&nbsp;</span><span\n\t\t\t\t\t\t\t\t\tclass=\"property-desc line-limit-length\">Sunglasses</span>\n\t\t\t\t\t\t</li>\n<li class=\"product-prop line-limit-length\"><span\n\t\t\t\t\t\t\t\t\tclass=\"property-title\">Lens Width:&nbsp;</span><span\n\t\t\t\t\t\t\t\t\tclass=\"property-desc line-limit-length\">2.36 inch</span>\n\t\t\t\t\t\t</li>\n<li class=\"product-prop line-limit-length\"><span\n\t\t\t\t\t\t\t\t\tclass=\"property-title\">Lens Height:&nbsp;</span><span\n\t\t\t\t\t\t\t\t\tclass=\"property-desc line-limit-length\">2.28 inch</span>\n\t\t\t\t\t\t</li>\n<li class=\"product-prop line-limit-length\"><span\n\t\t\t\t\t\t\t\t\tclass=\"property-title\">Lenses Material:&nbsp;</span><span\n\t\t\t\t\t\t\t\t\tclass=\"property-desc line-limit-length\">Polycarbonate</span>\n\t\t\t\t\t\t</li>\n<li class=\"product-prop line-limit-length\"><span\n\t\t\t\t\t\t\t\t\tclass=\"property-title\">Department Name:&nbsp;</span><span\n\t\t\t\t\t\t\t\t\tclass=\"property-desc line-limit-length\">ADULT</span>\n\t\t\t\t\t\t</li>\n<li class=\"product-prop line-limit-length\"><span\n\t\t\t\t\t\t\t\t\tclass=\"property-title\">Gender:&nbsp;</span><span\n\t\t\t\t\t\t\t\t\tclass=\"property-desc line-limit-length\">WOMEN</span>\n\t\t\t\t\t\t</li>\n<li class=\"product-prop line-limit-length\"><span\n\t\t\t\t\t\t\t\t\tclass=\"property-title\">Frame Material:&nbsp;</span><span\n\t\t\t\t\t\t\t\t\tclass=\"property-desc line-limit-length\">Alloy</span>\n\t\t\t\t\t\t</li>\n<li class=\"product-prop line-limit-length\"><span\n\t\t\t\t\t\t\t\t\tclass=\"property-title\">Lenses Optical Attribute:&nbsp;</span><span\n\t\t\t\t\t\t\t\t\tclass=\"property-desc line-limit-length\">UV400</span>\n\t\t\t\t\t\t</li>\n<li class=\"product-prop line-limit-length\"><span\n\t\t\t\t\t\t\t\t\tclass=\"property-title\">Brand Name:&nbsp;</span><span\n\t\t\t\t\t\t\t\t\tclass=\"property-desc line-limit-length\">Qutzzmnd</span>\n\t\t\t\t\t\t</li>\n<li class=\"product-prop line-limit-length\"><span\n\t\t\t\t\t\t\t\t\tclass=\"property-title\">Origin:&nbsp;</span><span\n\t\t\t\t\t\t\t\t\tclass=\"property-desc line-limit-length\">Mainland China</span>\n\t\t\t\t\t\t</li>\n<li class=\"product-prop line-limit-length\"><span\n\t\t\t\t\t\t\t\t\tclass=\"property-title\">Item Type:&nbsp;</span><span\n\t\t\t\t\t\t\t\t\tclass=\"property-desc line-limit-length\">EYEWEAR</span>\n\t\t\t\t\t\t</li>\n<li class=\"product-prop line-limit-length\"><span\n\t\t\t\t\t\t\t\t\tclass=\"property-title\">Eyewear Type:&nbsp;</span><span\n\t\t\t\t\t\t\t\t\tclass=\"property-desc line-limit-length\">Sunglasses</span>\n\t\t\t\t\t\t</li>\n<li class=\"product-prop line-limit-length\"><span\n\t\t\t\t\t\t\t\t\tclass=\"property-title\">Certification:&nbsp;</span><span\n\t\t\t\t\t\t\t\t\tclass=\"property-desc line-limit-length\">None</span>\n\t\t\t\t\t\t</li>\n</ul></div>\n<div class=\"detailmodule_text\">\n<p class=\"detail-desc-decorate-title\" style=\"text-overflow: ellipsis;font-family: 'OpenSans';color:'#000';word-wrap: break-word;white-space: pre-wrap;font-weight: 900;font-size: 20px;line-height: 28px;color: #000;margin-bottom: 12px;\">\n<p class=\"detail-desc-decorate-content\" style=\"text-overflow: ellipsis;font-family: 'OpenSans';color:'#000';word-wrap: break-word;white-space: pre-wrap;font-weight: 300;font-size: 14px;line-height: 20px;color: #000;margin-bottom: 12px;\">Specifications:<br />100% Brand New, High Quality!<br />Type: Letter NO Sunglasses<br />Style: Fashion, Trend<br />Lens Material: Polycarbonate<br />Lens Technology: UV Protection, Anti-Reflective<br />Frame Material: Metal<br />Color: Gray, Green, Blue, Purple, Red, Yellow silver, Silver, Pink<br />Polarization Type: Non-Polarized<br />\nProduct Size:<br />Frame Width: 138mm (5.43inch) <br />Lens Width: 60mm (2.36inch) <br />Lens Height: 58mm (2.28inch) <br />Nose Bridge Width: 20mm (0.79inch) <br />Temples Length: 142mm (5.59inch) <br />Weight: 27.5g (0.97oz) </p>\n<p>Package Included: <br />1 x Sunglasses</p>\n<p>Note:<br />    1. There is a 2-3% difference according to manual measurement.  Please check the size carefully before you buy the item.<br />    2. Please note that a slight color difference should be acceptable due to the light and screen.</p>\n</div>\n<div class=\"detailmodule_image\"><img src=\"https://ae01.alicdn.com/kf/Se343ed767e214025aaf31068af39b7a2v.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/S43f76de2aa7c472189202862777011880.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/S3ea2c53be61d4a05aec41b06d6f7ffedU.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/S420341ae25a441d991d56a789c11d8b9U.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/Sc3965e0621a4461aa26ad238e8bef726A.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/Sdddca0ea338a4c59aaf08d8ca93b447cF.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/S3e7d1cdb19e24d19998b5cd69ab561dbD.jpg\"  class=\"detail-desc-decorate-image\" ></div>\n",
+      "short_description": "",
+      "sku": "3256807779015864",
+      "price": "5.16",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 361,
+          "name": "Accessories",
+          "slug": "accessories"
+        },
+        {
+          "id": 379,
+          "name": "Festival Rave Sunglasses",
+          "slug": "festival-rave-sunglasses"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 10508,
+          "date_created": "2025-04-14T02:17:14",
+          "date_created_gmt": "2025-04-14T02:17:14",
+          "date_modified": "2025-04-14T02:17:14",
+          "date_modified_gmt": "2025-04-14T02:17:14",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Scb4b31dc788a403a861fadf675655960C.webp",
+          "name": "kf-Scb4b31dc788a403a861fadf675655960C",
+          "alt": ""
+        },
+        {
+          "id": 10534,
+          "date_created": "2025-04-14T02:17:24",
+          "date_created_gmt": "2025-04-14T02:17:24",
+          "date_modified": "2025-04-14T02:17:24",
+          "date_modified_gmt": "2025-04-14T02:17:24",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S93c8ff36aafb44b38b92123f7e9505ccH.webp",
+          "name": "kf-S93c8ff36aafb44b38b92123f7e9505ccH",
+          "alt": ""
+        },
+        {
+          "id": 10536,
+          "date_created": "2025-04-14T02:17:25",
+          "date_created_gmt": "2025-04-14T02:17:25",
+          "date_modified": "2025-04-14T02:17:25",
+          "date_modified_gmt": "2025-04-14T02:17:25",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sfcaeb22f0c114c2790d81baa24d695911.webp",
+          "name": "kf-Sfcaeb22f0c114c2790d81baa24d695911",
+          "alt": ""
+        }
+      ],
+      "attributes": [
+        {
+          "id": 2,
+          "name": "lenses color",
+          "slug": "pa_lenses-color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "Blue",
+            "Gray",
+            "Green",
+            "Pink",
+            "Purple",
+            "Red",
+            "Silver",
+            "Yellow silver"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        10510,
+        10511,
+        10513,
+        10514,
+        10516,
+        10518,
+        10519,
+        10521
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>5.16</bdi></span>",
+      "related_ids": [
+        4784,
+        5951,
+        4823,
+        4752,
+        7231
+      ],
+      "meta_data": [
+        {
+          "id": 146387,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256807779015864"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/10506",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 10487,
+      "name": "KAMMPT 1/2 Pairs Heart Shaped Sunglasses with Rhinestones Women Fashion Rimless Rave Shades Trendy Original Design Sun Glasses",
+      "slug": "kammpt-1-2-pairs-heart-shaped-sunglasses-with-rhinestones-women-fashion-rimless-rave-shades-trendy-original-design-sun-glasses",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/kammpt-1-2-pairs-heart-shaped-sunglasses-with-rhinestones-women-fashion-rimless-rave-shades-trendy-original-design-sun-glasses/",
+      "date_created": "2025-04-14T02:17:04",
+      "date_created_gmt": "2025-04-14T02:17:04",
+      "date_modified": "2025-04-14T09:43:17",
+      "date_modified_gmt": "2025-04-14T09:43:17",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "",
+      "short_description": "",
+      "sku": "3256808072094685",
+      "price": "5.16",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 361,
+          "name": "Accessories",
+          "slug": "accessories"
+        },
+        {
+          "id": 379,
+          "name": "Festival Rave Sunglasses",
+          "slug": "festival-rave-sunglasses"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 10505,
+          "date_created": "2025-04-14T02:17:13",
+          "date_created_gmt": "2025-04-14T02:17:13",
+          "date_modified": "2025-04-14T02:17:13",
+          "date_modified_gmt": "2025-04-14T02:17:13",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S068295a68d1e46b09d537750abc83d9aQ.webp",
+          "name": "kf-S068295a68d1e46b09d537750abc83d9aQ",
+          "alt": ""
+        },
+        {
+          "id": 10502,
+          "date_created": "2025-04-14T02:17:11",
+          "date_created_gmt": "2025-04-14T02:17:11",
+          "date_modified": "2025-04-14T02:17:11",
+          "date_modified_gmt": "2025-04-14T02:17:11",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Scc2c5c644841455d83c1bcd6b2782745Y.webp",
+          "name": "kf-Scc2c5c644841455d83c1bcd6b2782745Y",
+          "alt": ""
+        },
+        {
+          "id": 10503,
+          "date_created": "2025-04-14T02:17:11",
+          "date_created_gmt": "2025-04-14T02:17:11",
+          "date_modified": "2025-04-14T02:17:11",
+          "date_modified_gmt": "2025-04-14T02:17:11",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sd67da760d17a4b84ba30138ce63efe1bL.webp",
+          "name": "kf-Sd67da760d17a4b84ba30138ce63efe1bL",
+          "alt": ""
+        },
+        {
+          "id": 10504,
+          "date_created": "2025-04-14T02:17:12",
+          "date_created_gmt": "2025-04-14T02:17:12",
+          "date_modified": "2025-04-14T02:17:12",
+          "date_modified_gmt": "2025-04-14T02:17:12",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Saa98899ad03c48d89e82ed15f4f3b443W.webp",
+          "name": "kf-Saa98899ad03c48d89e82ed15f4f3b443W",
+          "alt": ""
+        },
+        {
+          "id": 10505,
+          "date_created": "2025-04-14T02:17:13",
+          "date_created_gmt": "2025-04-14T02:17:13",
+          "date_modified": "2025-04-14T02:17:13",
+          "date_modified_gmt": "2025-04-14T02:17:13",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S068295a68d1e46b09d537750abc83d9aQ.webp",
+          "name": "kf-S068295a68d1e46b09d537750abc83d9aQ",
+          "alt": ""
+        },
+        {
+          "id": 10507,
+          "date_created": "2025-04-14T02:17:14",
+          "date_created_gmt": "2025-04-14T02:17:14",
+          "date_modified": "2025-04-14T02:17:14",
+          "date_modified_gmt": "2025-04-14T02:17:14",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Saf275ea5aabd4585a6c8428581dc65f5H.webp",
+          "name": "kf-Saf275ea5aabd4585a6c8428581dc65f5H",
+          "alt": ""
+        }
+      ],
+      "attributes": [
+        {
+          "id": 2,
+          "name": "lenses color",
+          "slug": "pa_lenses-color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "1 black 1 pink",
+            "1 green 1 blue",
+            "1 pink 1 blue",
+            "1 red 1 black",
+            "1 red 1 pink",
+            "1 yellow 1 purple",
+            "Black",
+            "Blue",
+            "Green",
+            "Pink",
+            "Purple",
+            "Red",
+            "Yellow"
+          ]
+        },
+        {
+          "id": 3,
+          "name": "frame color",
+          "slug": "pa_frame-color",
+          "position": 1,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "without case"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        10489,
+        10490,
+        10494,
+        10495,
+        10499,
+        10500,
+        10501
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>5.16</bdi></span>",
+      "related_ids": [
+        6055,
+        4800,
+        4768,
+        6727,
+        4725
+      ],
+      "meta_data": [
+        {
+          "id": 146051,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256808072094685"
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/10487",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    },
+    {
+      "id": 8251,
+      "name": "Star-Shaped Rave Sunglasses - Metallic Party Eyewear",
+      "slug": "star-shape-sun-glasses-funny-pentagram-eyewear-eyeglasses-christmas-decoration-party-glasses-rimless-sunglasses-driver-goggles",
+      "permalink": "https://ggbe.groovygallerydesigns.com/product/star-shape-sun-glasses-funny-pentagram-eyewear-eyeglasses-christmas-decoration-party-glasses-rimless-sunglasses-driver-goggles/",
+      "date_created": "2024-12-21T05:48:02",
+      "date_created_gmt": "2024-12-21T05:48:02",
+      "date_modified": "2025-02-02T07:27:23",
+      "date_modified_gmt": "2025-02-02T07:27:23",
+      "type": "variable",
+      "status": "publish",
+      "featured": false,
+      "catalog_visibility": "visible",
+      "description": "<p>Discover a bold statement piece with these novelty sunglasses, perfect for themed events and parties. Embodying a playful spirit, these stylish rave glasses feature: - Star-shaped lenses in vibrant colors like black, pink, and blue, tailored for those with a flair for unique festival eyewear. - Metallic-framed details provide an edgy contrast, with decorative small screws at the corners. - Ideal for adding fun to your festival outfit, these kaleidoscope festival shades highlight personal expression effortlessly. Ready to stand out? Explore your style today!</p>\n",
+      "short_description": "<p>&#8220;Star Shape Sunglasses: Fun Festival Gear for Rave &amp; Party Vibes!&#8221;</p>\n<p>Shine bright like a star at your next festival with our Star Shape Sunglasses! These playful pentagram eyewear pieces feature a chic rimless design, ensuring you stay stylish while turning heads. Crafted from durable materials, they promise comfort and a perfect fit for all-day wear. Ideal for festive celebrations or raving under neon lights, these glasses bring an element of fun to any outfit. Don&#8217;t blend in—stand out! Grab your pair today and elevate your festival gear essentials!</p>\n<p>✨ Shine bright like the star you are! Grab your Star Shape Sunglasses and unlock a universe where fun meets fierce! 🌌 Whether you’re vibing at a festival or dancing under the disco balls, these shades will elevate your party spirit! 🌈 Don’t just blend in—stand out in the crowd! Tap into your festival groove and snag your pair now! Let’s create some cosmic magic! 🌟 #FestivalFabulous</p>\n",
+      "sku": "3256803484237178",
+      "price": "9.99",
+      "regular_price": "",
+      "sale_price": "",
+      "date_on_sale_from": null,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to": null,
+      "date_on_sale_to_gmt": null,
+      "on_sale": false,
+      "purchasable": true,
+      "total_sales": 0,
+      "virtual": false,
+      "downloadable": false,
+      "downloads": [],
+      "download_limit": -1,
+      "download_expiry": -1,
+      "external_url": "",
+      "button_text": "",
+      "tax_status": "taxable",
+      "tax_class": "",
+      "manage_stock": false,
+      "stock_quantity": null,
+      "backorders": "no",
+      "backorders_allowed": false,
+      "backordered": false,
+      "low_stock_amount": null,
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "shipping_required": true,
+      "shipping_taxable": true,
+      "shipping_class": "",
+      "shipping_class_id": 0,
+      "reviews_allowed": true,
+      "average_rating": "0.00",
+      "rating_count": 0,
+      "upsell_ids": [],
+      "cross_sell_ids": [],
+      "parent_id": 0,
+      "purchase_note": "",
+      "categories": [
+        {
+          "id": 361,
+          "name": "Accessories",
+          "slug": "accessories"
+        },
+        {
+          "id": 379,
+          "name": "Festival Rave Sunglasses",
+          "slug": "festival-rave-sunglasses"
+        }
+      ],
+      "tags": [],
+      "images": [
+        {
+          "id": 8252,
+          "date_created": "2024-12-21T05:48:03",
+          "date_created_gmt": "2024-12-21T05:48:03",
+          "date_modified": "2024-12-21T05:48:03",
+          "date_modified_gmt": "2024-12-21T05:48:03",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2024/12/kf-S34a9e1fc7b5343cf9329a59d1b3c5b18a.webp",
+          "name": "kf-S34a9e1fc7b5343cf9329a59d1b3c5b18a",
+          "alt": ""
+        },
+        {
+          "id": 8283,
+          "date_created": "2024-12-21T05:48:06",
+          "date_created_gmt": "2024-12-21T05:48:06",
+          "date_modified": "2024-12-21T05:48:06",
+          "date_modified_gmt": "2024-12-21T05:48:06",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2024/12/kf-S2e435896bbef41adb697c2b74e0df2f75.webp",
+          "name": "kf-S2e435896bbef41adb697c2b74e0df2f75",
+          "alt": ""
+        },
+        {
+          "id": 8284,
+          "date_created": "2024-12-21T05:48:07",
+          "date_created_gmt": "2024-12-21T05:48:07",
+          "date_modified": "2024-12-21T05:48:07",
+          "date_modified_gmt": "2024-12-21T05:48:07",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2024/12/kf-Sb0e896db2d79405ba9840e1b31eadf98k.webp",
+          "name": "kf-Sb0e896db2d79405ba9840e1b31eadf98k",
+          "alt": ""
+        },
+        {
+          "id": 8285,
+          "date_created": "2024-12-21T05:48:08",
+          "date_created_gmt": "2024-12-21T05:48:08",
+          "date_modified": "2024-12-21T05:48:08",
+          "date_modified_gmt": "2024-12-21T05:48:08",
+          "src": "https://ggbe.groovygallerydesigns.com/wp-content/uploads/2024/12/kf-S60c9cf50e57f450a9553a1901b569864u.webp",
+          "name": "kf-S60c9cf50e57f450a9553a1901b569864u",
+          "alt": ""
+        }
+      ],
+      "attributes": [
+        {
+          "id": 2,
+          "name": "lenses color",
+          "slug": "pa_lenses-color",
+          "position": 0,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "Black",
+            "Blue",
+            "Blue pink",
+            "Brown",
+            "D33-1",
+            "D33-10",
+            "D33-11",
+            "D33-12",
+            "D33-2",
+            "D33-3",
+            "D33-4",
+            "D33-5",
+            "D33-6",
+            "D33-7",
+            "D33-8",
+            "D33-9",
+            "Dark Blue",
+            "glasses chain",
+            "Green",
+            "Green-heart",
+            "Light Purple-heart",
+            "Orange yellow",
+            "Pink",
+            "Pink-heart",
+            "Purple",
+            "Red",
+            "Red-heart",
+            "Silver",
+            "Yellow",
+            "Yellow-heart"
+          ]
+        },
+        {
+          "id": 3,
+          "name": "frame color",
+          "slug": "pa_frame-color",
+          "position": 1,
+          "visible": false,
+          "variation": true,
+          "options": [
+            "other"
+          ]
+        }
+      ],
+      "default_attributes": [],
+      "variations": [
+        8253,
+        8254,
+        8255,
+        8256,
+        8257,
+        8258,
+        8259,
+        8260,
+        8261,
+        8262,
+        8263,
+        8264,
+        8265,
+        8266,
+        8267,
+        8268,
+        8269,
+        8270,
+        8271,
+        8272,
+        8273,
+        8274,
+        8275,
+        8276,
+        8277,
+        8278,
+        8279,
+        8280,
+        8281,
+        8282
+      ],
+      "grouped_products": [],
+      "menu_order": 0,
+      "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>7.81</bdi></span> &ndash; <span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\">&#36;</span>11.72</bdi></span>",
+      "related_ids": [
+        7653,
+        4752,
+        7887,
+        4808,
+        4760
+      ],
+      "meta_data": [
+        {
+          "id": 115441,
+          "key": "_vi_wad_aliexpress_product_id",
+          "value": "3256803484237178"
+        },
+        {
+          "id": 116302,
+          "key": "_a2w_external_id",
+          "value": ""
+        },
+        {
+          "id": 116303,
+          "key": "_a2w_orders_count",
+          "value": ""
+        },
+        {
+          "id": 116304,
+          "key": "_a2w_disable_sync",
+          "value": "0"
+        },
+        {
+          "id": 116305,
+          "key": "_a2w_disable_var_price_change",
+          "value": "0"
+        },
+        {
+          "id": 116306,
+          "key": "_a2w_disable_var_quantity_change",
+          "value": "0"
+        },
+        {
+          "id": 116307,
+          "key": "_a2w_disable_add_new_variants",
+          "value": "0"
+        },
+        {
+          "id": 116308,
+          "key": "_vi_woo_product_variation_swatches_product_attribute",
+          "value": "{\"attribute_type\":{\"pa_lenses-color\":\"0\",\"pa_frame-color\":\"0\"},\"attribute_profile\":{\"pa_lenses-color\":\"0\",\"pa_frame-color\":\"0\"},\"attribute_color_separator\":{\"pa_lenses-color\":{\"93\":\"1\",\"166\":\"1\",\"109\":\"1\",\"81\":\"1\",\"391\":\"1\",\"400\":\"1\",\"403\":\"1\",\"404\":\"1\",\"392\":\"1\",\"393\":\"1\",\"394\":\"1\",\"395\":\"1\",\"396\":\"1\",\"397\":\"1\",\"398\":\"1\",\"399\":\"1\",\"145\":\"1\",\"405\":\"1\",\"82\":\"1\",\"389\":\"1\",\"402\":\"1\",\"116\":\"1\",\"122\":\"1\",\"390\":\"1\",\"97\":\"1\",\"94\":\"1\",\"388\":\"1\",\"387\":\"1\",\"95\":\"1\",\"401\":\"1\"},\"pa_frame-color\":{\"406\":\"1\"}},\"attribute_colors\":{\"pa_lenses-color\":{\"93\":[\"\"],\"166\":[\"\"],\"109\":[\"\"],\"81\":[\"\"],\"391\":[\"\"],\"400\":[\"\"],\"403\":[\"\"],\"404\":[\"\"],\"392\":[\"\"],\"393\":[\"\"],\"394\":[\"\"],\"395\":[\"\"],\"396\":[\"\"],\"397\":[\"\"],\"398\":[\"\"],\"399\":[\"\"],\"145\":[\"\"],\"405\":[\"\"],\"82\":[\"\"],\"389\":[\"\"],\"402\":[\"\"],\"116\":[\"\"],\"122\":[\"\"],\"390\":[\"\"],\"97\":[\"\"],\"94\":[\"\"],\"388\":[\"\"],\"387\":[\"\"],\"95\":[\"\"],\"401\":[\"\"]},\"pa_frame-color\":{\"406\":[\"\"]}},\"attribute_img_ids\":{\"pa_lenses-color\":{\"93\":\"\",\"166\":\"\",\"109\":\"\",\"81\":\"\",\"391\":\"\",\"400\":\"\",\"403\":\"\",\"404\":\"\",\"392\":\"\",\"393\":\"\",\"394\":\"\",\"395\":\"\",\"396\":\"\",\"397\":\"\",\"398\":\"\",\"399\":\"\",\"145\":\"\",\"405\":\"\",\"82\":\"\",\"389\":\"\",\"402\":\"\",\"116\":\"\",\"122\":\"\",\"390\":\"\",\"97\":\"\",\"94\":\"\",\"388\":\"\",\"387\":\"\",\"95\":\"\",\"401\":\"\"},\"pa_frame-color\":{\"406\":\"\"}},\"attribute_display_type\":{\"pa_lenses-color\":\"0\",\"pa_frame-color\":\"0\"}}"
+        },
+        {
+          "id": 116309,
+          "key": "_swatchly_product_meta",
+          "value": {
+            "pa_lenses-color": {
+              "swatch_type": "",
+              "shape_style": "",
+              "enable_shape_inset": "",
+              "tooltip": "",
+              "tooltip_text": "",
+              "tooltip_image": "",
+              "tooltip_image_size": "",
+              "terms": {
+                "405": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "94": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "145": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "95": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "82": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "166": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "122": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "97": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "402": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "93": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "81": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "401": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "393": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "394": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "395": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "396": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "397": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "398": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "399": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "400": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "403": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "404": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "388": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "116": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "387": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "109": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "390": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "389": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "391": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                },
+                "392": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                }
+              }
+            },
+            "pa_frame-color": {
+              "swatch_type": "",
+              "shape_style": "",
+              "enable_shape_inset": "",
+              "tooltip": "",
+              "tooltip_text": "",
+              "tooltip_image": "",
+              "tooltip_image_size": "",
+              "terms": {
+                "406": {
+                  "swatch_type": "",
+                  "tooltip": "",
+                  "tooltip_text": "",
+                  "tooltip_image": "",
+                  "tooltip_image_size": "",
+                  "color": "",
+                  "color_2": "",
+                  "image": "",
+                  "image_size": ""
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 116310,
+          "key": "_generated_timestamp",
+          "value": "2024-12-22T05:28:59.100085"
+        },
+        {
+          "id": 116489,
+          "key": "_crp_related_product_cats",
+          "value": [
+            377
+          ]
+        }
+      ],
+      "stock_status": "instock",
+      "has_options": true,
+      "post_password": "",
+      "global_unique_id": "",
+      "brands": [],
+      "_links": {
+        "self": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products/8251",
+            "targetHints": {
+              "allow": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://ggbe.groovygallerydesigns.com/wp-json/wc/v3/products"
+          }
+        ]
+      }
+    }
+  ]
+}

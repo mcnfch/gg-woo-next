@@ -1,0 +1,8 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_short_description": "Futuristic cyberpunk rave costume featuring LED lights, metallic accents, and vibrant neon colors, perfect for music festivals and EDM events to stand out and glow in the dark.",
+  "seo_optimized_long_description": "<p>Experience the ultimate in festival fashion with this <strong>futuristic cyberpunk rave costume</strong>, designed with eye-catching LED lights, metallic accents, and vibrant neon hues for an unforgettable glow at music festivals and EDM events.</p>"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_short_description': 'Futuristic cyberpunk rave costume featuring LED lights, metallic accents, and vibrant neon colors, perfect for music festivals and EDM events to stand out and glow in the dark.', 'seo_optimized_long_description': '<p>Experience the ultimate in festival fashion with this <strong>futuristic cyberpunk rave costume</strong>, designed with eye-catching LED lights, metallic accents, and vibrant neon hues for an unforgettable glow at music festivals and EDM events.</p>'}

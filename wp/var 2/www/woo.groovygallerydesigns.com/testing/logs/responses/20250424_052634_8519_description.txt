@@ -1,0 +1,8 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_short_description": "Illuminate your rave with this glow-in-the-dark neon bodysuit, perfect for festivals, parties, and night events. Stylish, comfortable, and eye-catching for ultimate rave experiences.",
+  "seo_optimized_long_description": "<p>Experience the vibrant glow of this neon body suit, ideal for festivals and rave parties. Crafted for comfort and style, it ensures you stand out in the crowd with luminous, eye-catching designs.</p>"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_short_description': 'Illuminate your rave with this glow-in-the-dark neon bodysuit, perfect for festivals, parties, and night events. Stylish, comfortable, and eye-catching for ultimate rave experiences.', 'seo_optimized_long_description': '<p>Experience the vibrant glow of this neon body suit, ideal for festivals and rave parties. Crafted for comfort and style, it ensures you stand out in the crowd with luminous, eye-catching designs.</p>'}

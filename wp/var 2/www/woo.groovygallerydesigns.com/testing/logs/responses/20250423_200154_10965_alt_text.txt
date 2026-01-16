@@ -1,0 +1,5 @@
+===== RAW RESPONSE =====
+{"seo_optimized_Alt_tag": "Futuristic neon rave bodysuit with LED-inspired geometric patterns, illuminated neon lights, stretchable breathable fabric, ideal for EDM festivals, electronic dance parties, and rave costumes, showcasing vibrant and high-tech festival fashion"}
+
+===== PARSED RESULT =====
+{'seo_optimized_Alt_tag': 'Futuristic neon rave bodysuit with LED-inspired geometric patterns, illuminated neon lights, stretchable breathable fabric, ideal for EDM festivals, electronic dance parties, and rave costumes, showcasing vibrant and high-tech festival fashion'}

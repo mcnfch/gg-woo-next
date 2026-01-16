@@ -1,0 +1,8 @@
+===== RAW RESPONSE =====
+{
+  "seo_optimized_short_description": "Vibrant star-shaped festival sunglasses perfect for rave, music festivals, and parties. Stylish, colorful, and eye-catching eyewear to elevate your festival look.",
+  "seo_optimized_long_description": "<p>Enjoy your festival experience with these <strong>vibrant star-shaped sunglasses</strong>, ideal for rave and music festivals, adding a fun and trendy touch to your outfit.</p>"
+}
+
+===== PARSED RESULT =====
+{'seo_optimized_short_description': 'Vibrant star-shaped festival sunglasses perfect for rave, music festivals, and parties. Stylish, colorful, and eye-catching eyewear to elevate your festival look.', 'seo_optimized_long_description': '<p>Enjoy your festival experience with these <strong>vibrant star-shaped sunglasses</strong>, ideal for rave and music festivals, adding a fun and trendy touch to your outfit.</p>'}

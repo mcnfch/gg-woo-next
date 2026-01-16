@@ -1,0 +1,5 @@
+===== RAW RESPONSE =====
+{ "seo_optimized_title": "Colorful Heart-Shaped Festival Sunglasses with Rhinestone Dangles for Rave Parties" }
+
+===== PARSED RESULT =====
+{'seo_optimized_title': 'Colorful Heart-Shaped Festival Sunglasses with Rhinestone Dangles for Rave Parties'}

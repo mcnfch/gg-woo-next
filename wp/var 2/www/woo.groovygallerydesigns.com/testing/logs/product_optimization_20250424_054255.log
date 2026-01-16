@@ -1,0 +1,880 @@
+2025-04-24 05:42:55,784 - INFO - Starting new optimization run at 20250424_054255
+2025-04-24 05:42:55,784 - INFO - Using input file from command line: data/festival-rave-sunglasses.json
+2025-04-24 05:42:55,785 - INFO - Using output file from command line: data/festival-rave-sunglasses-optimized.json
+2025-04-24 05:42:55,785 - INFO - Using backup file: data/festival-rave-sunglasses-backup.json
+2025-04-24 05:42:55,860 - INFO - Starting product optimization process
+2025-04-24 05:42:55,864 - INFO - Created backup at data/festival-rave-sunglasses-backup.json
+2025-04-24 05:42:55,864 - INFO - Found 14 products to process
+2025-04-24 05:42:55,864 - INFO - Processing product 1/14
+2025-04-24 05:42:55,864 - INFO - Processing product: 11850 - 1 pcs Punk Glasses Men Women Costumes Sunglasses Luminous Led Sunglasses Boys Girls Eyewear Halloween Christmas Decor Sunglasses
+2025-04-24 05:42:55,865 - INFO - Generating optimized title for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Scf36e6dbeb704d5cb187fb0f423475c8R.webp
+2025-04-24 05:42:55,865 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Scf36e6dbeb704d5cb187fb0f423475c8R.webp
+2025-04-24 05:42:55,869 - INFO - Uploading image to OpenAI: /tmp/tmp1l55l6pj.webp
+2025-04-24 05:42:56,636 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:42:56,888 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:42:57,246 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_He3W6V2Pcq2L1csmV6dQs2GI/messages "HTTP/1.1 200 OK"
+2025-04-24 05:42:59,164 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_He3W6V2Pcq2L1csmV6dQs2GI/runs "HTTP/1.1 200 OK"
+2025-04-24 05:42:59,469 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_He3W6V2Pcq2L1csmV6dQs2GI/runs/run_oEg1ldAeXxznSGPQgpGYhB8E "HTTP/1.1 200 OK"
+2025-04-24 05:43:02,279 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_He3W6V2Pcq2L1csmV6dQs2GI/runs/run_oEg1ldAeXxznSGPQgpGYhB8E "HTTP/1.1 200 OK"
+2025-04-24 05:43:04,538 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_He3W6V2Pcq2L1csmV6dQs2GI/runs/run_oEg1ldAeXxznSGPQgpGYhB8E "HTTP/1.1 200 OK"
+2025-04-24 05:43:07,049 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_He3W6V2Pcq2L1csmV6dQs2GI/runs/run_oEg1ldAeXxznSGPQgpGYhB8E "HTTP/1.1 200 OK"
+2025-04-24 05:43:07,207 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_He3W6V2Pcq2L1csmV6dQs2GI/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:43:07,208 - INFO - ===== RAW RESPONSE FROM TITLE ASSISTANT FOR PRODUCT 11850 =====
+2025-04-24 05:43:07,209 - INFO - {"seo_optimized_title": "Neon LED Spiked Festival Rave Sunglasses - Unisex Cyberpunk Party Accessories"}
+2025-04-24 05:43:07,209 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:43:07,209 - INFO - {'seo_optimized_title': 'Neon LED Spiked Festival Rave Sunglasses - Unisex Cyberpunk Party Accessories'}
+2025-04-24 05:43:07,209 - INFO - ================================================================================
+2025-04-24 05:43:07,603 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-9HhG5QfxiTmrRZdGZmzmcy "HTTP/1.1 200 OK"
+2025-04-24 05:43:07,603 - INFO - Generated title: Neon LED Spiked Festival Rave Sunglasses - Unisex Cyberpunk Party Accessories
+2025-04-24 05:43:07,603 - INFO - Generated slug: neon-led-spiked-festival-rave-sunglasses-unisex-cyberpunk-party-accessories
+2025-04-24 05:43:07,603 - INFO - Generated permalink: https://ggbe.groovygallerydesigns.com/product/neon-led-spiked-festival-rave-sunglasses-unisex-cyberpunk-party-accessories/
+2025-04-24 05:43:07,603 - INFO - Generating optimized descriptions for title: Neon LED Spiked Festival Rave Sunglasses - Unisex Cyberpunk Party Accessories
+2025-04-24 05:43:07,603 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Scf36e6dbeb704d5cb187fb0f423475c8R.webp
+2025-04-24 05:43:07,608 - INFO - Uploading image to OpenAI: /tmp/tmp5gkfcgpg.webp
+2025-04-24 05:43:08,398 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:43:08,591 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:43:09,009 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_XAKukwmLmlSunmqB0ZCGvK99/messages "HTTP/1.1 200 OK"
+2025-04-24 05:43:09,987 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_XAKukwmLmlSunmqB0ZCGvK99/runs "HTTP/1.1 200 OK"
+2025-04-24 05:43:10,218 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_XAKukwmLmlSunmqB0ZCGvK99/runs/run_FdmT28W22rI5wX2T5W8yS7pT "HTTP/1.1 200 OK"
+2025-04-24 05:43:12,665 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_XAKukwmLmlSunmqB0ZCGvK99/runs/run_FdmT28W22rI5wX2T5W8yS7pT "HTTP/1.1 200 OK"
+2025-04-24 05:43:14,919 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_XAKukwmLmlSunmqB0ZCGvK99/runs/run_FdmT28W22rI5wX2T5W8yS7pT "HTTP/1.1 200 OK"
+2025-04-24 05:43:15,051 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_XAKukwmLmlSunmqB0ZCGvK99/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:43:15,052 - INFO - ===== RAW RESPONSE FROM DESCRIPTION ASSISTANT FOR PRODUCT 11850 =====
+2025-04-24 05:43:15,052 - INFO - {
+  "seo_optimized_short_description": "Stylish neon LED spiked sunglasses, perfect for festivals and raves. Unisex cyberpunk accessories with vibrant glow for energetic party looks.",
+  "seo_optimized_long_description": "<p>Experience the ultimate festival vibe with neon LED spiked sunglasses, designed for unisex cyberpunk fashion lovers and rave enthusiasts.</p>"
+}
+2025-04-24 05:43:15,052 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:43:15,052 - INFO - {'seo_optimized_short_description': 'Stylish neon LED spiked sunglasses, perfect for festivals and raves. Unisex cyberpunk accessories with vibrant glow for energetic party looks.', 'seo_optimized_long_description': '<p>Experience the ultimate festival vibe with neon LED spiked sunglasses, designed for unisex cyberpunk fashion lovers and rave enthusiasts.</p>'}
+2025-04-24 05:43:15,052 - INFO - ================================================================================
+2025-04-24 05:43:15,408 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-S85Rxb28Ln2ey9PKFKFnk2 "HTTP/1.1 200 OK"
+2025-04-24 05:43:15,414 - INFO - Generated short description: Stylish neon LED spiked sunglasses, perfect for festivals and raves. Unisex cyberpunk accessories with vibrant glow for energetic party looks.
+2025-04-24 05:43:15,414 - INFO - Generated long description: <p>Experience the ultimate festival vibe with neon LED spiked sunglasses, designed for unisex cyberpunk fashion lovers and rave enthusiasts.</p>
+2025-04-24 05:43:15,414 - INFO - Generating optimized alt text for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Scf36e6dbeb704d5cb187fb0f423475c8R.webp
+2025-04-24 05:43:15,414 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Scf36e6dbeb704d5cb187fb0f423475c8R.webp
+2025-04-24 05:43:15,419 - INFO - Uploading image to OpenAI: /tmp/tmpu3cv34sr.webp
+2025-04-24 05:43:15,798 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:43:16,239 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:43:16,937 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_MvgF4xgnEsepAavWdzTd1s86/messages "HTTP/1.1 200 OK"
+2025-04-24 05:43:18,171 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_MvgF4xgnEsepAavWdzTd1s86/runs "HTTP/1.1 200 OK"
+2025-04-24 05:43:18,394 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_MvgF4xgnEsepAavWdzTd1s86/runs/run_8sR71suJTvtOuZfBolSe9Oew "HTTP/1.1 200 OK"
+2025-04-24 05:43:20,773 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_MvgF4xgnEsepAavWdzTd1s86/runs/run_8sR71suJTvtOuZfBolSe9Oew "HTTP/1.1 200 OK"
+2025-04-24 05:43:20,921 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_MvgF4xgnEsepAavWdzTd1s86/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:43:20,922 - INFO - ===== RAW RESPONSE FROM ALT_TEXT ASSISTANT FOR PRODUCT 11850 =====
+2025-04-24 05:43:20,922 - INFO - {"seo_optimized_Alt_tag": "Neon LED spiked festival rave sunglasses with vibrant glow, cyberpunk accessories for parties, festivals, and raves, unisex design"}
+2025-04-24 05:43:20,922 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:43:20,922 - INFO - {'seo_optimized_Alt_tag': 'Neon LED spiked festival rave sunglasses with vibrant glow, cyberpunk accessories for parties, festivals, and raves, unisex design'}
+2025-04-24 05:43:20,922 - INFO - ================================================================================
+2025-04-24 05:43:21,145 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-Tqd561Wdb66HrZpdKZHELh "HTTP/1.1 200 OK"
+2025-04-24 05:43:21,146 - INFO - Generated alt text: Neon LED spiked festival rave sunglasses with vibrant glow, cyberpunk accessories for parties, festivals, and raves, unisex design
+2025-04-24 05:43:21,146 - INFO - Processing product 2/14
+2025-04-24 05:43:21,146 - INFO - Processing product: 11829 - VIVIBEE Vintage Steampunk Red Sunglasses Men Round Punk Alloy Metal Retro Sun Glasses Women 2025 Goggles Gothic Style Shades
+2025-04-24 05:43:21,146 - INFO - Generating optimized title for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-H2ffb36e6d4434f7eadcc7a3e6df449adh.webp
+2025-04-24 05:43:21,146 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-H2ffb36e6d4434f7eadcc7a3e6df449adh.webp
+2025-04-24 05:43:21,150 - INFO - Uploading image to OpenAI: /tmp/tmp2ueeazj7.webp
+2025-04-24 05:43:21,598 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:43:21,850 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:43:22,228 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_N23cWuUxNckPfqDhFMaYcHzV/messages "HTTP/1.1 200 OK"
+2025-04-24 05:43:23,019 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_N23cWuUxNckPfqDhFMaYcHzV/runs "HTTP/1.1 200 OK"
+2025-04-24 05:43:23,266 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_N23cWuUxNckPfqDhFMaYcHzV/runs/run_m7eJYycepjsPqHL1ZY8WKE28 "HTTP/1.1 200 OK"
+2025-04-24 05:43:25,480 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_N23cWuUxNckPfqDhFMaYcHzV/runs/run_m7eJYycepjsPqHL1ZY8WKE28 "HTTP/1.1 200 OK"
+2025-04-24 05:43:25,649 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_N23cWuUxNckPfqDhFMaYcHzV/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:43:25,650 - INFO - ===== RAW RESPONSE FROM TITLE ASSISTANT FOR PRODUCT 11829 =====
+2025-04-24 05:43:25,650 - INFO - {"seo_optimized_title": "VIVIBEE Red Mirror Festival and Rave Sunglasses - Ultra Cool UV Protection Eyewear"}
+2025-04-24 05:43:25,650 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:43:25,650 - INFO - {'seo_optimized_title': 'VIVIBEE Red Mirror Festival and Rave Sunglasses - Ultra Cool UV Protection Eyewear'}
+2025-04-24 05:43:25,650 - INFO - ================================================================================
+2025-04-24 05:43:26,018 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-APYMM9L1F4zPjRSzZ4Mu1Y "HTTP/1.1 200 OK"
+2025-04-24 05:43:26,020 - INFO - Generated title: VIVIBEE Red Mirror Festival and Rave Sunglasses - Ultra Cool UV Protection Eyewear
+2025-04-24 05:43:26,020 - INFO - Generated slug: vivibee-red-mirror-festival-and-rave-sunglasses-ultra-cool-uv-protection-eyewear
+2025-04-24 05:43:26,020 - INFO - Generated permalink: https://ggbe.groovygallerydesigns.com/product/vivibee-red-mirror-festival-and-rave-sunglasses-ultra-cool-uv-protection-eyewear/
+2025-04-24 05:43:26,020 - INFO - Generating optimized descriptions for title: VIVIBEE Red Mirror Festival and Rave Sunglasses - Ultra Cool UV Protection Eyewear
+2025-04-24 05:43:26,021 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-H2ffb36e6d4434f7eadcc7a3e6df449adh.webp
+2025-04-24 05:43:26,027 - INFO - Uploading image to OpenAI: /tmp/tmpv8lwuxz9.webp
+2025-04-24 05:43:26,373 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:43:26,689 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:43:27,239 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_W8KT6QHZGKlkqdDZdul2xUgZ/messages "HTTP/1.1 200 OK"
+2025-04-24 05:43:27,991 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_W8KT6QHZGKlkqdDZdul2xUgZ/runs "HTTP/1.1 200 OK"
+2025-04-24 05:43:28,225 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_W8KT6QHZGKlkqdDZdul2xUgZ/runs/run_CwCnOzhUXaNSxm8K4Pyrfig5 "HTTP/1.1 200 OK"
+2025-04-24 05:43:30,556 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_W8KT6QHZGKlkqdDZdul2xUgZ/runs/run_CwCnOzhUXaNSxm8K4Pyrfig5 "HTTP/1.1 200 OK"
+2025-04-24 05:43:32,833 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_W8KT6QHZGKlkqdDZdul2xUgZ/runs/run_CwCnOzhUXaNSxm8K4Pyrfig5 "HTTP/1.1 200 OK"
+2025-04-24 05:43:32,962 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_W8KT6QHZGKlkqdDZdul2xUgZ/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:43:32,963 - INFO - ===== RAW RESPONSE FROM DESCRIPTION ASSISTANT FOR PRODUCT 11829 =====
+2025-04-24 05:43:32,963 - INFO - {
+  "seo_optimized_short_description": "Stylish VIVIBEE red mirror festival sunglasses with UV protection, perfect for rave and music festivals, offering ultra-cool, trendy eyewear with UV protection for outdoor events.",
+  "seo_optimized_long_description": "<p>Discover the VIVIBEE Red Mirror Festival and Rave Sunglasses, ideal for music festivals and raves. These ultra-cool, UV-protective eyewear combine style and functionality for outdoor fun.</p>"
+}
+2025-04-24 05:43:32,963 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:43:32,963 - INFO - {'seo_optimized_short_description': 'Stylish VIVIBEE red mirror festival sunglasses with UV protection, perfect for rave and music festivals, offering ultra-cool, trendy eyewear with UV protection for outdoor events.', 'seo_optimized_long_description': '<p>Discover the VIVIBEE Red Mirror Festival and Rave Sunglasses, ideal for music festivals and raves. These ultra-cool, UV-protective eyewear combine style and functionality for outdoor fun.</p>'}
+2025-04-24 05:43:32,963 - INFO - ================================================================================
+2025-04-24 05:43:33,253 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-Hh6weQjE8DSEqgYjKs1unA "HTTP/1.1 200 OK"
+2025-04-24 05:43:33,254 - INFO - Generated short description: Stylish VIVIBEE red mirror festival sunglasses with UV protection, perfect for rave and music festivals, offering ultra-cool, trendy eyewear with UV protection for outdoor events.
+2025-04-24 05:43:33,254 - INFO - Generated long description: <p>Discover the VIVIBEE Red Mirror Festival and Rave Sunglasses, ideal for music festivals and raves. These ultra-cool, UV-protective eyewear combine style and functionality for outdoor fun.</p>
+2025-04-24 05:43:33,254 - INFO - Generating optimized alt text for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-H2ffb36e6d4434f7eadcc7a3e6df449adh.webp
+2025-04-24 05:43:33,254 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-H2ffb36e6d4434f7eadcc7a3e6df449adh.webp
+2025-04-24 05:43:33,259 - INFO - Uploading image to OpenAI: /tmp/tmp6wynik93.webp
+2025-04-24 05:43:33,789 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:43:34,055 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:43:34,495 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_i3yc0fxjI27tmj0zZzweVXNc/messages "HTTP/1.1 200 OK"
+2025-04-24 05:43:37,646 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_i3yc0fxjI27tmj0zZzweVXNc/runs "HTTP/1.1 200 OK"
+2025-04-24 05:43:38,411 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_i3yc0fxjI27tmj0zZzweVXNc/runs/run_r4NnQms2fOyQmGyhpXmqQPtS "HTTP/1.1 200 OK"
+2025-04-24 05:43:40,662 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_i3yc0fxjI27tmj0zZzweVXNc/runs/run_r4NnQms2fOyQmGyhpXmqQPtS "HTTP/1.1 200 OK"
+2025-04-24 05:43:40,832 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_i3yc0fxjI27tmj0zZzweVXNc/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:43:40,833 - INFO - ===== RAW RESPONSE FROM ALT_TEXT ASSISTANT FOR PRODUCT 11829 =====
+2025-04-24 05:43:40,833 - INFO - {"seo_optimized_Alt_tag": "VIVIBEE red mirror festival sunglasses with UV protection, trendy rave eyewear for outdoor music festivals and parties"}
+2025-04-24 05:43:40,833 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:43:40,833 - INFO - {'seo_optimized_Alt_tag': 'VIVIBEE red mirror festival sunglasses with UV protection, trendy rave eyewear for outdoor music festivals and parties'}
+2025-04-24 05:43:40,833 - INFO - ================================================================================
+2025-04-24 05:43:41,047 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-9o3DZCVC1nktYitCmoXswa "HTTP/1.1 200 OK"
+2025-04-24 05:43:41,049 - INFO - Generated alt text: VIVIBEE red mirror festival sunglasses with UV protection, trendy rave eyewear for outdoor music festivals and parties
+2025-04-24 05:43:41,049 - INFO - Processing product 3/14
+2025-04-24 05:43:41,049 - INFO - Processing product: 11814 - Small Round Rock Punk Sunglasses for Women Men Ultra Metal Frame Hip Hop Sun Glasses Candy Color Fashion Shades Driving Eyewear
+2025-04-24 05:43:41,049 - INFO - Generating optimized title for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S160f4f1b8d1943a181c857754dc1e9fdW.webp
+2025-04-24 05:43:41,049 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S160f4f1b8d1943a181c857754dc1e9fdW.webp
+2025-04-24 05:43:41,053 - INFO - Uploading image to OpenAI: /tmp/tmp4bku92ly.webp
+2025-04-24 05:43:41,877 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:43:42,134 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:43:42,689 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_oKSCopLyG93jCjKfOjfioKhH/messages "HTTP/1.1 200 OK"
+2025-04-24 05:43:43,437 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_oKSCopLyG93jCjKfOjfioKhH/runs "HTTP/1.1 200 OK"
+2025-04-24 05:43:43,663 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_oKSCopLyG93jCjKfOjfioKhH/runs/run_8wsoFV27YL1dkPjeHBkroUnx "HTTP/1.1 200 OK"
+2025-04-24 05:43:45,963 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_oKSCopLyG93jCjKfOjfioKhH/runs/run_8wsoFV27YL1dkPjeHBkroUnx "HTTP/1.1 200 OK"
+2025-04-24 05:43:48,192 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_oKSCopLyG93jCjKfOjfioKhH/runs/run_8wsoFV27YL1dkPjeHBkroUnx "HTTP/1.1 200 OK"
+2025-04-24 05:43:48,351 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_oKSCopLyG93jCjKfOjfioKhH/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:43:48,352 - INFO - ===== RAW RESPONSE FROM TITLE ASSISTANT FOR PRODUCT 11814 =====
+2025-04-24 05:43:48,352 - INFO - {"seo_optimized_title": "Trendy Colorful Round Sunglasses for Festival and Rave Party Accessories"}
+2025-04-24 05:43:48,352 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:43:48,352 - INFO - {'seo_optimized_title': 'Trendy Colorful Round Sunglasses for Festival and Rave Party Accessories'}
+2025-04-24 05:43:48,352 - INFO - ================================================================================
+2025-04-24 05:43:48,825 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-XZWwQtQR3HQZUJWcupv47i "HTTP/1.1 200 OK"
+2025-04-24 05:43:48,825 - INFO - Generated title: Trendy Colorful Round Sunglasses for Festival and Rave Party Accessories
+2025-04-24 05:43:48,825 - INFO - Generated slug: trendy-colorful-round-sunglasses-for-festival-and-rave-party-accessories
+2025-04-24 05:43:48,825 - INFO - Generated permalink: https://ggbe.groovygallerydesigns.com/product/trendy-colorful-round-sunglasses-for-festival-and-rave-party-accessories/
+2025-04-24 05:43:48,826 - INFO - Generating optimized descriptions for title: Trendy Colorful Round Sunglasses for Festival and Rave Party Accessories
+2025-04-24 05:43:48,826 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S160f4f1b8d1943a181c857754dc1e9fdW.webp
+2025-04-24 05:43:48,830 - INFO - Uploading image to OpenAI: /tmp/tmp10vj2fx4.webp
+2025-04-24 05:43:50,399 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:43:50,979 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:43:51,392 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_Teeq63GNpb6AHpRF9wp2x2HI/messages "HTTP/1.1 200 OK"
+2025-04-24 05:43:52,623 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_Teeq63GNpb6AHpRF9wp2x2HI/runs "HTTP/1.1 200 OK"
+2025-04-24 05:43:52,863 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_Teeq63GNpb6AHpRF9wp2x2HI/runs/run_7uNK86Dw8mfbsHaNCUTetQty "HTTP/1.1 200 OK"
+2025-04-24 05:43:55,106 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_Teeq63GNpb6AHpRF9wp2x2HI/runs/run_7uNK86Dw8mfbsHaNCUTetQty "HTTP/1.1 200 OK"
+2025-04-24 05:43:57,523 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_Teeq63GNpb6AHpRF9wp2x2HI/runs/run_7uNK86Dw8mfbsHaNCUTetQty "HTTP/1.1 200 OK"
+2025-04-24 05:44:00,943 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_Teeq63GNpb6AHpRF9wp2x2HI/runs/run_7uNK86Dw8mfbsHaNCUTetQty "HTTP/1.1 200 OK"
+2025-04-24 05:44:01,173 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_Teeq63GNpb6AHpRF9wp2x2HI/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:44:01,174 - INFO - ===== RAW RESPONSE FROM DESCRIPTION ASSISTANT FOR PRODUCT 11814 =====
+2025-04-24 05:44:01,174 - INFO - {
+  "seo_optimized_short_description": "Vibrant round sunglasses perfect for festivals and rave parties, adding colorful flair to your festival accessories with trendy, eye-catching design.",
+  "seo_optimized_long_description": "<p>Upgrade your festival look with these trendy, colorful round sunglasses, ideal for rave parties, music festivals, and outdoor events.</p>"
+}
+2025-04-24 05:44:01,174 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:44:01,174 - INFO - {'seo_optimized_short_description': 'Vibrant round sunglasses perfect for festivals and rave parties, adding colorful flair to your festival accessories with trendy, eye-catching design.', 'seo_optimized_long_description': '<p>Upgrade your festival look with these trendy, colorful round sunglasses, ideal for rave parties, music festivals, and outdoor events.</p>'}
+2025-04-24 05:44:01,174 - INFO - ================================================================================
+2025-04-24 05:44:02,154 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-VrepEd3nfE6WDTSrxjsQLT "HTTP/1.1 200 OK"
+2025-04-24 05:44:02,165 - INFO - Generated short description: Vibrant round sunglasses perfect for festivals and rave parties, adding colorful flair to your festival accessories with trendy, eye-catching design.
+2025-04-24 05:44:02,165 - INFO - Generated long description: <p>Upgrade your festival look with these trendy, colorful round sunglasses, ideal for rave parties, music festivals, and outdoor events.</p>
+2025-04-24 05:44:02,165 - INFO - Generating optimized alt text for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S160f4f1b8d1943a181c857754dc1e9fdW.webp
+2025-04-24 05:44:02,165 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S160f4f1b8d1943a181c857754dc1e9fdW.webp
+2025-04-24 05:44:02,169 - INFO - Uploading image to OpenAI: /tmp/tmph09sl98c.webp
+2025-04-24 05:44:03,001 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:44:03,488 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:44:04,312 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_C0buatxqFuaJztUhLnmHHkeC/messages "HTTP/1.1 200 OK"
+2025-04-24 05:44:05,231 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_C0buatxqFuaJztUhLnmHHkeC/runs "HTTP/1.1 200 OK"
+2025-04-24 05:44:05,498 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_C0buatxqFuaJztUhLnmHHkeC/runs/run_zMQauNB9YxrXl01Zk28WbSan "HTTP/1.1 200 OK"
+2025-04-24 05:44:07,776 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_C0buatxqFuaJztUhLnmHHkeC/runs/run_zMQauNB9YxrXl01Zk28WbSan "HTTP/1.1 200 OK"
+2025-04-24 05:44:10,090 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_C0buatxqFuaJztUhLnmHHkeC/runs/run_zMQauNB9YxrXl01Zk28WbSan "HTTP/1.1 200 OK"
+2025-04-24 05:44:10,323 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_C0buatxqFuaJztUhLnmHHkeC/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:44:10,324 - INFO - ===== RAW RESPONSE FROM ALT_TEXT ASSISTANT FOR PRODUCT 11814 =====
+2025-04-24 05:44:10,324 - INFO - {"seo_optimized_Alt_tag": "Trendy colorful round sunglasses for festival and rave parties, vibrant accessory with eye-catching design and UV protection"}
+2025-04-24 05:44:10,324 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:44:10,324 - INFO - {'seo_optimized_Alt_tag': 'Trendy colorful round sunglasses for festival and rave parties, vibrant accessory with eye-catching design and UV protection'}
+2025-04-24 05:44:10,324 - INFO - ================================================================================
+2025-04-24 05:44:10,681 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-NYJWDxEyEMgMFEKdePak1k "HTTP/1.1 200 OK"
+2025-04-24 05:44:10,681 - INFO - Generated alt text: Trendy colorful round sunglasses for festival and rave parties, vibrant accessory with eye-catching design and UV protection
+2025-04-24 05:44:10,681 - INFO - Processing product 4/14
+2025-04-24 05:44:10,681 - INFO - Processing product: 11804 - Shades Funny Cloud Shaped Men and Women Disco Glasses Clouds Tassel Sunglasses Rimless Sunglasses Steampunk Sunglasses
+2025-04-24 05:44:10,681 - INFO - Generating optimized title for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S12e64f4fbfc74fb7a8843a66422175f0C.webp
+2025-04-24 05:44:10,681 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S12e64f4fbfc74fb7a8843a66422175f0C.webp
+2025-04-24 05:44:10,685 - INFO - Uploading image to OpenAI: /tmp/tmp4789a1bf.webp
+2025-04-24 05:44:11,125 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:44:11,476 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:44:11,976 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_ZQ6oCMHJyfrKnDW0Ud0Yl6Oy/messages "HTTP/1.1 200 OK"
+2025-04-24 05:44:12,917 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_ZQ6oCMHJyfrKnDW0Ud0Yl6Oy/runs "HTTP/1.1 200 OK"
+2025-04-24 05:44:13,358 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_ZQ6oCMHJyfrKnDW0Ud0Yl6Oy/runs/run_YnjNyBCt2deLDrIilSFLutM1 "HTTP/1.1 200 OK"
+2025-04-24 05:44:15,601 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_ZQ6oCMHJyfrKnDW0Ud0Yl6Oy/runs/run_YnjNyBCt2deLDrIilSFLutM1 "HTTP/1.1 200 OK"
+2025-04-24 05:44:18,052 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_ZQ6oCMHJyfrKnDW0Ud0Yl6Oy/runs/run_YnjNyBCt2deLDrIilSFLutM1 "HTTP/1.1 200 OK"
+2025-04-24 05:44:18,217 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_ZQ6oCMHJyfrKnDW0Ud0Yl6Oy/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:44:18,217 - INFO - ===== RAW RESPONSE FROM TITLE ASSISTANT FOR PRODUCT 11804 =====
+2025-04-24 05:44:18,217 - INFO - {
+  "seo_optimized_title": "Unique Cloud-Shaped Festival Sunglasses with Teardrop Dangles for Rave and Music Festivals"
+}
+2025-04-24 05:44:18,217 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:44:18,217 - INFO - {'seo_optimized_title': 'Unique Cloud-Shaped Festival Sunglasses with Teardrop Dangles for Rave and Music Festivals'}
+2025-04-24 05:44:18,217 - INFO - ================================================================================
+2025-04-24 05:44:18,437 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-JpiobUkASV3XW9vvPPHLEM "HTTP/1.1 200 OK"
+2025-04-24 05:44:18,437 - INFO - Generated title: Unique Cloud-Shaped Festival Sunglasses with Teardrop Dangles for Rave and Music Festivals
+2025-04-24 05:44:18,437 - INFO - Generated slug: unique-cloud-shaped-festival-sunglasses-with-teardrop-dangles-for-rave-and-music-festivals
+2025-04-24 05:44:18,437 - INFO - Generated permalink: https://ggbe.groovygallerydesigns.com/product/unique-cloud-shaped-festival-sunglasses-with-teardrop-dangles-for-rave-and-music-festivals/
+2025-04-24 05:44:18,437 - INFO - Generating optimized descriptions for title: Unique Cloud-Shaped Festival Sunglasses with Teardrop Dangles for Rave and Music Festivals
+2025-04-24 05:44:18,438 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S12e64f4fbfc74fb7a8843a66422175f0C.webp
+2025-04-24 05:44:18,442 - INFO - Uploading image to OpenAI: /tmp/tmpr529xcds.webp
+2025-04-24 05:44:18,745 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:44:19,054 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:44:19,417 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_vWAXCR1Llw2dSVsUblJAXEN2/messages "HTTP/1.1 200 OK"
+2025-04-24 05:44:20,473 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_vWAXCR1Llw2dSVsUblJAXEN2/runs "HTTP/1.1 200 OK"
+2025-04-24 05:44:20,771 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_vWAXCR1Llw2dSVsUblJAXEN2/runs/run_a3e3RFOrgsCtRXTapUkqrST9 "HTTP/1.1 200 OK"
+2025-04-24 05:44:23,151 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_vWAXCR1Llw2dSVsUblJAXEN2/runs/run_a3e3RFOrgsCtRXTapUkqrST9 "HTTP/1.1 200 OK"
+2025-04-24 05:44:25,400 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_vWAXCR1Llw2dSVsUblJAXEN2/runs/run_a3e3RFOrgsCtRXTapUkqrST9 "HTTP/1.1 200 OK"
+2025-04-24 05:44:26,604 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_vWAXCR1Llw2dSVsUblJAXEN2/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:44:26,604 - INFO - ===== RAW RESPONSE FROM DESCRIPTION ASSISTANT FOR PRODUCT 11804 =====
+2025-04-24 05:44:26,604 - INFO - {
+  "seo_optimized_short_description": "Unique cloud-shaped festival sunglasses with teardrop dangles, perfect for rave, music festivals, and concerts. Bold, stylish eyewear for a standout festival look.",
+  "seo_optimized_long_description": "<p>Explore vibrant cloud-shaped festival sunglasses with teardrop dangles, ideal for rave, music festivals, and parties. Elevate your festival style with these eye-catching accessories.</p>"
+}
+2025-04-24 05:44:26,605 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:44:26,605 - INFO - {'seo_optimized_short_description': 'Unique cloud-shaped festival sunglasses with teardrop dangles, perfect for rave, music festivals, and concerts. Bold, stylish eyewear for a standout festival look.', 'seo_optimized_long_description': '<p>Explore vibrant cloud-shaped festival sunglasses with teardrop dangles, ideal for rave, music festivals, and parties. Elevate your festival style with these eye-catching accessories.</p>'}
+2025-04-24 05:44:26,605 - INFO - ================================================================================
+2025-04-24 05:44:26,808 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-HBHTdQju7M4di5Xe2iXuDc "HTTP/1.1 200 OK"
+2025-04-24 05:44:26,815 - INFO - Generated short description: Unique cloud-shaped festival sunglasses with teardrop dangles, perfect for rave, music festivals, and concerts. Bold, stylish eyewear for a standout festival look.
+2025-04-24 05:44:26,816 - INFO - Generated long description: <p>Explore vibrant cloud-shaped festival sunglasses with teardrop dangles, ideal for rave, music festivals, and parties. Elevate your festival style with these eye-catching accessories.</p>
+2025-04-24 05:44:26,816 - INFO - Generating optimized alt text for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S12e64f4fbfc74fb7a8843a66422175f0C.webp
+2025-04-24 05:44:26,816 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S12e64f4fbfc74fb7a8843a66422175f0C.webp
+2025-04-24 05:44:26,820 - INFO - Uploading image to OpenAI: /tmp/tmpg88xggt7.webp
+2025-04-24 05:44:27,322 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:44:27,523 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:44:27,960 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_1pPW4AfXTC9eGStJL3N2DsUe/messages "HTTP/1.1 200 OK"
+2025-04-24 05:44:29,071 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_1pPW4AfXTC9eGStJL3N2DsUe/runs "HTTP/1.1 200 OK"
+2025-04-24 05:44:29,318 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_1pPW4AfXTC9eGStJL3N2DsUe/runs/run_O9nSUdBihsaBRXBJ7RoqSiAL "HTTP/1.1 200 OK"
+2025-04-24 05:44:31,846 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_1pPW4AfXTC9eGStJL3N2DsUe/runs/run_O9nSUdBihsaBRXBJ7RoqSiAL "HTTP/1.1 200 OK"
+2025-04-24 05:44:31,982 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_1pPW4AfXTC9eGStJL3N2DsUe/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:44:31,982 - INFO - ===== RAW RESPONSE FROM ALT_TEXT ASSISTANT FOR PRODUCT 11804 =====
+2025-04-24 05:44:31,982 - INFO - {"seo_optimized_Alt_tag": "Unique cloud-shaped festival sunglasses with teardrop dangles, perfect for rave, music festivals, and concerts. Bold and stylish festival eyewear."}
+2025-04-24 05:44:31,982 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:44:31,982 - INFO - {'seo_optimized_Alt_tag': 'Unique cloud-shaped festival sunglasses with teardrop dangles, perfect for rave, music festivals, and concerts. Bold and stylish festival eyewear.'}
+2025-04-24 05:44:31,982 - INFO - ================================================================================
+2025-04-24 05:44:32,223 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-2eHKxYpyH1eKatLQY8qfNF "HTTP/1.1 200 OK"
+2025-04-24 05:44:32,228 - INFO - Generated alt text: Unique cloud-shaped festival sunglasses with teardrop dangles, perfect for rave, music festivals, and concerts. Bold and stylish festival eyewear.
+2025-04-24 05:44:32,228 - INFO - Processing product 5/14
+2025-04-24 05:44:32,228 - INFO - Processing product: 11792 - Fashion Fire Flame Sunglasses Women Men Rimless Wave Sun Glasses UV 400 Eyewear Luxury Trending Narrow Sunglasses Streetwear
+2025-04-24 05:44:32,228 - INFO - Generating optimized title for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S43f2cbbda8c741ddb29bd01928b6adb5H.webp
+2025-04-24 05:44:32,228 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S43f2cbbda8c741ddb29bd01928b6adb5H.webp
+2025-04-24 05:44:32,232 - INFO - Uploading image to OpenAI: /tmp/tmp_55ydb7m.webp
+2025-04-24 05:44:33,114 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:44:33,337 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:44:33,753 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_KIDMKs0Ybmz1FCsnduPSpeUT/messages "HTTP/1.1 200 OK"
+2025-04-24 05:44:34,562 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_KIDMKs0Ybmz1FCsnduPSpeUT/runs "HTTP/1.1 200 OK"
+2025-04-24 05:44:34,790 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_KIDMKs0Ybmz1FCsnduPSpeUT/runs/run_Je6Xg2ixjAvMdW6Dhe96yt3X "HTTP/1.1 200 OK"
+2025-04-24 05:44:37,345 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_KIDMKs0Ybmz1FCsnduPSpeUT/runs/run_Je6Xg2ixjAvMdW6Dhe96yt3X "HTTP/1.1 200 OK"
+2025-04-24 05:44:37,488 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_KIDMKs0Ybmz1FCsnduPSpeUT/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:44:37,488 - INFO - ===== RAW RESPONSE FROM TITLE ASSISTANT FOR PRODUCT 11792 =====
+2025-04-24 05:44:37,489 - INFO - {"seo_optimized_title": "Unique Flame-Shaped Festival & Rave Sunglasses for Ultimate Party Style"}
+2025-04-24 05:44:37,489 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:44:37,489 - INFO - {'seo_optimized_title': 'Unique Flame-Shaped Festival & Rave Sunglasses for Ultimate Party Style'}
+2025-04-24 05:44:37,489 - INFO - ================================================================================
+2025-04-24 05:44:38,343 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-XJwzsXKnc8ja6TFtUDpsA2 "HTTP/1.1 200 OK"
+2025-04-24 05:44:38,343 - INFO - Generated title: Unique Flame-Shaped Festival & Rave Sunglasses for Ultimate Party Style
+2025-04-24 05:44:38,343 - INFO - Generated slug: unique-flame-shaped-festival-rave-sunglasses-for-ultimate-party-style
+2025-04-24 05:44:38,343 - INFO - Generated permalink: https://ggbe.groovygallerydesigns.com/product/unique-flame-shaped-festival-rave-sunglasses-for-ultimate-party-style/
+2025-04-24 05:44:38,343 - INFO - Generating optimized descriptions for title: Unique Flame-Shaped Festival & Rave Sunglasses for Ultimate Party Style
+2025-04-24 05:44:38,343 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S43f2cbbda8c741ddb29bd01928b6adb5H.webp
+2025-04-24 05:44:38,348 - INFO - Uploading image to OpenAI: /tmp/tmp8vtmoql8.webp
+2025-04-24 05:44:38,763 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:44:39,022 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:44:39,480 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_QU0B8O77vnwzK89bFfpGnRwC/messages "HTTP/1.1 200 OK"
+2025-04-24 05:44:41,063 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_QU0B8O77vnwzK89bFfpGnRwC/runs "HTTP/1.1 200 OK"
+2025-04-24 05:44:41,304 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_QU0B8O77vnwzK89bFfpGnRwC/runs/run_6NtOLdxVdgZuI5BxnryJXAIO "HTTP/1.1 200 OK"
+2025-04-24 05:44:43,553 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_QU0B8O77vnwzK89bFfpGnRwC/runs/run_6NtOLdxVdgZuI5BxnryJXAIO "HTTP/1.1 200 OK"
+2025-04-24 05:44:43,714 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_QU0B8O77vnwzK89bFfpGnRwC/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:44:43,715 - INFO - ===== RAW RESPONSE FROM DESCRIPTION ASSISTANT FOR PRODUCT 11792 =====
+2025-04-24 05:44:43,715 - INFO - {
+  "seo_optimized_short_description": "Vibrant flame-shaped sunglasses perfect for festivals and raves, designed to enhance your party style with bold, colorful, and eye-catching accessories for music festivals and nightlife events.",
+  "seo_optimized_long_description": "<p>Stand out at festivals and raves with these <strong>unique flame-shaped sunglasses</strong>, adding fiery style and vibrant color to your party look for unforgettable nights.</p>"
+}
+2025-04-24 05:44:43,715 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:44:43,715 - INFO - {'seo_optimized_short_description': 'Vibrant flame-shaped sunglasses perfect for festivals and raves, designed to enhance your party style with bold, colorful, and eye-catching accessories for music festivals and nightlife events.', 'seo_optimized_long_description': '<p>Stand out at festivals and raves with these <strong>unique flame-shaped sunglasses</strong>, adding fiery style and vibrant color to your party look for unforgettable nights.</p>'}
+2025-04-24 05:44:43,715 - INFO - ================================================================================
+2025-04-24 05:44:43,906 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-DuYHLJyWHMucqHJp6eswJT "HTTP/1.1 200 OK"
+2025-04-24 05:44:43,912 - INFO - Generated short description: Vibrant flame-shaped sunglasses perfect for festivals and raves, designed to enhance your party style with bold, colorful, and eye-catching accessories for music festivals and nightlife events.
+2025-04-24 05:44:43,912 - INFO - Generated long description: <p>Stand out at festivals and raves with these <strong>unique flame-shaped sunglasses</strong>, adding fiery style and vibrant color to your party look for unforgettable nights.</p>
+2025-04-24 05:44:43,912 - INFO - Generating optimized alt text for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S43f2cbbda8c741ddb29bd01928b6adb5H.webp
+2025-04-24 05:44:43,912 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S43f2cbbda8c741ddb29bd01928b6adb5H.webp
+2025-04-24 05:44:43,916 - INFO - Uploading image to OpenAI: /tmp/tmp0625w6kx.webp
+2025-04-24 05:44:44,268 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:44:44,495 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:44:45,111 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_cSYdstotW8PKnffZDZzUfPzA/messages "HTTP/1.1 200 OK"
+2025-04-24 05:44:46,093 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_cSYdstotW8PKnffZDZzUfPzA/runs "HTTP/1.1 200 OK"
+2025-04-24 05:44:46,482 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_cSYdstotW8PKnffZDZzUfPzA/runs/run_pr6dSepfZ298iK2lqIlU32Ua "HTTP/1.1 200 OK"
+2025-04-24 05:44:48,721 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_cSYdstotW8PKnffZDZzUfPzA/runs/run_pr6dSepfZ298iK2lqIlU32Ua "HTTP/1.1 200 OK"
+2025-04-24 05:44:50,964 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_cSYdstotW8PKnffZDZzUfPzA/runs/run_pr6dSepfZ298iK2lqIlU32Ua "HTTP/1.1 200 OK"
+2025-04-24 05:44:51,085 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_cSYdstotW8PKnffZDZzUfPzA/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:44:51,085 - INFO - ===== RAW RESPONSE FROM ALT_TEXT ASSISTANT FOR PRODUCT 11792 =====
+2025-04-24 05:44:51,086 - INFO - {"seo_optimized_Alt_tag": "Vibrant flame-shaped festival and rave sunglasses for bold party style, colorful accessories for music festivals and nightlife events."}
+2025-04-24 05:44:51,086 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:44:51,086 - INFO - {'seo_optimized_Alt_tag': 'Vibrant flame-shaped festival and rave sunglasses for bold party style, colorful accessories for music festivals and nightlife events.'}
+2025-04-24 05:44:51,086 - INFO - ================================================================================
+2025-04-24 05:44:51,319 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-YF3LDadNKkR6Znv6sGdz1b "HTTP/1.1 200 OK"
+2025-04-24 05:44:51,320 - INFO - Generated alt text: Vibrant flame-shaped festival and rave sunglasses for bold party style, colorful accessories for music festivals and nightlife events.
+2025-04-24 05:44:51,320 - INFO - Processing product 6/14
+2025-04-24 05:44:51,320 - INFO - Processing product: 10675 - Led Luminous Heart Hen Night Shaped Glasses Bride To Be Decoration Party Rave Glasses Wedding Light Up Heart Sunglasses LED toy
+2025-04-24 05:44:51,320 - INFO - Generating optimized title for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sc9f4011801b244dba3ecc5a88f8b3bcfz.webp
+2025-04-24 05:44:51,320 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sc9f4011801b244dba3ecc5a88f8b3bcfz.webp
+2025-04-24 05:44:51,324 - INFO - Uploading image to OpenAI: /tmp/tmpxcq23kdu.webp
+2025-04-24 05:44:51,772 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:44:51,989 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:44:52,330 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_ZFPVTiOxOXIoJ5B9vDtsMgRu/messages "HTTP/1.1 200 OK"
+2025-04-24 05:44:55,461 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_ZFPVTiOxOXIoJ5B9vDtsMgRu/runs "HTTP/1.1 200 OK"
+2025-04-24 05:44:55,757 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_ZFPVTiOxOXIoJ5B9vDtsMgRu/runs/run_EoqCNZcN9SIgd6IwEszKwNa8 "HTTP/1.1 200 OK"
+2025-04-24 05:44:58,000 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_ZFPVTiOxOXIoJ5B9vDtsMgRu/runs/run_EoqCNZcN9SIgd6IwEszKwNa8 "HTTP/1.1 200 OK"
+2025-04-24 05:45:00,475 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_ZFPVTiOxOXIoJ5B9vDtsMgRu/runs/run_EoqCNZcN9SIgd6IwEszKwNa8 "HTTP/1.1 200 OK"
+2025-04-24 05:45:00,653 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_ZFPVTiOxOXIoJ5B9vDtsMgRu/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:45:00,654 - INFO - ===== RAW RESPONSE FROM TITLE ASSISTANT FOR PRODUCT 10675 =====
+2025-04-24 05:45:00,654 - INFO - {
+  "seo_optimized_title": "Neon Heart-Shaped Glitter Sunglasses for Festivals and Raves"
+}
+2025-04-24 05:45:00,654 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:45:00,654 - INFO - {'seo_optimized_title': 'Neon Heart-Shaped Glitter Sunglasses for Festivals and Raves'}
+2025-04-24 05:45:00,654 - INFO - ================================================================================
+2025-04-24 05:45:01,061 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-8boDfmfLb4KgxoTmyQaUSo "HTTP/1.1 200 OK"
+2025-04-24 05:45:01,066 - INFO - Generated title: Neon Heart-Shaped Glitter Sunglasses for Festivals and Raves
+2025-04-24 05:45:01,066 - INFO - Generated slug: neon-heart-shaped-glitter-sunglasses-for-festivals-and-raves
+2025-04-24 05:45:01,066 - INFO - Generated permalink: https://ggbe.groovygallerydesigns.com/product/neon-heart-shaped-glitter-sunglasses-for-festivals-and-raves/
+2025-04-24 05:45:01,066 - INFO - Generating optimized descriptions for title: Neon Heart-Shaped Glitter Sunglasses for Festivals and Raves
+2025-04-24 05:45:01,066 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sc9f4011801b244dba3ecc5a88f8b3bcfz.webp
+2025-04-24 05:45:01,070 - INFO - Uploading image to OpenAI: /tmp/tmpuofxjgrf.webp
+2025-04-24 05:45:01,549 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:45:01,845 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:45:02,235 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_OFa5d7e44oJAz4fPd8A8ih5c/messages "HTTP/1.1 200 OK"
+2025-04-24 05:45:03,078 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_OFa5d7e44oJAz4fPd8A8ih5c/runs "HTTP/1.1 200 OK"
+2025-04-24 05:45:03,363 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_OFa5d7e44oJAz4fPd8A8ih5c/runs/run_ArPoC9oRSkpkStWAfLDuceqT "HTTP/1.1 200 OK"
+2025-04-24 05:45:05,603 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_OFa5d7e44oJAz4fPd8A8ih5c/runs/run_ArPoC9oRSkpkStWAfLDuceqT "HTTP/1.1 200 OK"
+2025-04-24 05:45:05,758 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_OFa5d7e44oJAz4fPd8A8ih5c/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:45:05,758 - INFO - ===== RAW RESPONSE FROM DESCRIPTION ASSISTANT FOR PRODUCT 10675 =====
+2025-04-24 05:45:05,758 - INFO - {
+  "seo_optimized_short_description": "Bright neon heart-shaped glitter sunglasses perfect for festivals and raves, adding a fun and stylish glow to your party look.",
+  "seo_optimized_long_description": "<p>Illuminate your festival experience with these vibrant neon heart-shaped glitter sunglasses, ideal for raves and parties, making your outfit stand out.</p>"
+}
+2025-04-24 05:45:05,758 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:45:05,758 - INFO - {'seo_optimized_short_description': 'Bright neon heart-shaped glitter sunglasses perfect for festivals and raves, adding a fun and stylish glow to your party look.', 'seo_optimized_long_description': '<p>Illuminate your festival experience with these vibrant neon heart-shaped glitter sunglasses, ideal for raves and parties, making your outfit stand out.</p>'}
+2025-04-24 05:45:05,758 - INFO - ================================================================================
+2025-04-24 05:45:06,152 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-V1bKoUdGyWuWcWoyVj1m7c "HTTP/1.1 200 OK"
+2025-04-24 05:45:06,164 - INFO - Generated short description: Bright neon heart-shaped glitter sunglasses perfect for festivals and raves, adding a fun and stylish glow to your party look.
+2025-04-24 05:45:06,164 - INFO - Generated long description: <p>Illuminate your festival experience with these vibrant neon heart-shaped glitter sunglasses, ideal for raves and parties, making your outfit stand out.</p>
+2025-04-24 05:45:06,164 - INFO - Generating optimized alt text for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sc9f4011801b244dba3ecc5a88f8b3bcfz.webp
+2025-04-24 05:45:06,164 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Sc9f4011801b244dba3ecc5a88f8b3bcfz.webp
+2025-04-24 05:45:06,169 - INFO - Uploading image to OpenAI: /tmp/tmp8jfuplmg.webp
+2025-04-24 05:45:06,620 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:45:06,851 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:45:07,428 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_K6snk5P9eAMi7NpbrYtDGWdQ/messages "HTTP/1.1 200 OK"
+2025-04-24 05:45:08,367 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_K6snk5P9eAMi7NpbrYtDGWdQ/runs "HTTP/1.1 200 OK"
+2025-04-24 05:45:08,791 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_K6snk5P9eAMi7NpbrYtDGWdQ/runs/run_fCjC4dOMO7guQZnPVfKHH5bH "HTTP/1.1 200 OK"
+2025-04-24 05:45:11,036 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_K6snk5P9eAMi7NpbrYtDGWdQ/runs/run_fCjC4dOMO7guQZnPVfKHH5bH "HTTP/1.1 200 OK"
+2025-04-24 05:45:11,216 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_K6snk5P9eAMi7NpbrYtDGWdQ/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:45:11,217 - INFO - ===== RAW RESPONSE FROM ALT_TEXT ASSISTANT FOR PRODUCT 10675 =====
+2025-04-24 05:45:11,217 - INFO - {"seo_optimized_Alt_tag": "Bright neon heart-shaped glitter sunglasses for festivals and raves, perfect for party glow, style, and fun, with vibrant LED illumination."}
+2025-04-24 05:45:11,217 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:45:11,217 - INFO - {'seo_optimized_Alt_tag': 'Bright neon heart-shaped glitter sunglasses for festivals and raves, perfect for party glow, style, and fun, with vibrant LED illumination.'}
+2025-04-24 05:45:11,217 - INFO - ================================================================================
+2025-04-24 05:45:11,598 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-46B2Paw45We1Cp9EgpuFCM "HTTP/1.1 200 OK"
+2025-04-24 05:45:11,598 - INFO - Generated alt text: Bright neon heart-shaped glitter sunglasses for festivals and raves, perfect for party glow, style, and fun, with vibrant LED illumination.
+2025-04-24 05:45:11,599 - INFO - Processing product 7/14
+2025-04-24 05:45:11,599 - INFO - Processing product: 10666 - Individually quirky irregular sunglasses women men 2024 High quality trending product rave party festival funny glasses uv400
+2025-04-24 05:45:11,599 - INFO - Generating optimized title for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Secdfb781490049579c547a67b9df8aecX.webp
+2025-04-24 05:45:11,599 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Secdfb781490049579c547a67b9df8aecX.webp
+2025-04-24 05:45:11,602 - INFO - Uploading image to OpenAI: /tmp/tmpvt039i_7.webp
+2025-04-24 05:45:11,967 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:45:12,336 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:45:12,721 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_gd8kiWdVFG4dn07EeQMrcYLL/messages "HTTP/1.1 200 OK"
+2025-04-24 05:45:16,457 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_gd8kiWdVFG4dn07EeQMrcYLL/runs "HTTP/1.1 200 OK"
+2025-04-24 05:45:16,690 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_gd8kiWdVFG4dn07EeQMrcYLL/runs/run_gtw5CKfYRZKVjNHgqsd7NLg5 "HTTP/1.1 200 OK"
+2025-04-24 05:45:18,984 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_gd8kiWdVFG4dn07EeQMrcYLL/runs/run_gtw5CKfYRZKVjNHgqsd7NLg5 "HTTP/1.1 200 OK"
+2025-04-24 05:45:19,113 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_gd8kiWdVFG4dn07EeQMrcYLL/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:45:19,114 - INFO - ===== RAW RESPONSE FROM TITLE ASSISTANT FOR PRODUCT 10666 =====
+2025-04-24 05:45:19,114 - INFO - {"seo_optimized_title": "Unique Batman Logo Sunglasses for Festival and Rave Parties"}
+2025-04-24 05:45:19,114 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:45:19,114 - INFO - {'seo_optimized_title': 'Unique Batman Logo Sunglasses for Festival and Rave Parties'}
+2025-04-24 05:45:19,114 - INFO - ================================================================================
+2025-04-24 05:45:19,376 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-4nyBjHGBHCwRJT3VEQoYuc "HTTP/1.1 200 OK"
+2025-04-24 05:45:19,377 - INFO - Generated title: Unique Batman Logo Sunglasses for Festival and Rave Parties
+2025-04-24 05:45:19,377 - INFO - Generated slug: unique-batman-logo-sunglasses-for-festival-and-rave-parties
+2025-04-24 05:45:19,377 - INFO - Generated permalink: https://ggbe.groovygallerydesigns.com/product/unique-batman-logo-sunglasses-for-festival-and-rave-parties/
+2025-04-24 05:45:19,377 - INFO - Generating optimized descriptions for title: Unique Batman Logo Sunglasses for Festival and Rave Parties
+2025-04-24 05:45:19,377 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Secdfb781490049579c547a67b9df8aecX.webp
+2025-04-24 05:45:19,381 - INFO - Uploading image to OpenAI: /tmp/tmpy0767q4d.webp
+2025-04-24 05:45:20,304 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:45:20,497 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:45:20,846 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_dgNKmP2ilk3cDAT2ZNtHM8to/messages "HTTP/1.1 200 OK"
+2025-04-24 05:45:22,227 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_dgNKmP2ilk3cDAT2ZNtHM8to/runs "HTTP/1.1 200 OK"
+2025-04-24 05:45:22,508 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_dgNKmP2ilk3cDAT2ZNtHM8to/runs/run_tzbYwkLUlh74NL9SiG2GQx9E "HTTP/1.1 200 OK"
+2025-04-24 05:45:24,751 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_dgNKmP2ilk3cDAT2ZNtHM8to/runs/run_tzbYwkLUlh74NL9SiG2GQx9E "HTTP/1.1 200 OK"
+2025-04-24 05:45:28,549 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_dgNKmP2ilk3cDAT2ZNtHM8to/runs/run_tzbYwkLUlh74NL9SiG2GQx9E "HTTP/1.1 200 OK"
+2025-04-24 05:45:28,723 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_dgNKmP2ilk3cDAT2ZNtHM8to/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:45:28,724 - INFO - ===== RAW RESPONSE FROM DESCRIPTION ASSISTANT FOR PRODUCT 10666 =====
+2025-04-24 05:45:28,724 - INFO - {
+  "seo_optimized_short_description": "Unique Batman logo sunglasses perfect for festivals and raves, featuring bold design and vibrant yellow lenses for an edgy party look.",
+  "seo_optimized_long_description": "<p>Stand out at festivals and raves with these <strong>Batman logo sunglasses</strong>, combining <em>stylish design</em> and <em>bright yellow lenses</em> for an eye-catching appearance.</p>"
+}
+2025-04-24 05:45:28,724 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:45:28,724 - INFO - {'seo_optimized_short_description': 'Unique Batman logo sunglasses perfect for festivals and raves, featuring bold design and vibrant yellow lenses for an edgy party look.', 'seo_optimized_long_description': '<p>Stand out at festivals and raves with these <strong>Batman logo sunglasses</strong>, combining <em>stylish design</em> and <em>bright yellow lenses</em> for an eye-catching appearance.</p>'}
+2025-04-24 05:45:28,724 - INFO - ================================================================================
+2025-04-24 05:45:29,006 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-TMmVV18KpFzafNsLob2Pyo "HTTP/1.1 200 OK"
+2025-04-24 05:45:29,011 - INFO - Generated short description: Unique Batman logo sunglasses perfect for festivals and raves, featuring bold design and vibrant yellow lenses for an edgy party look.
+2025-04-24 05:45:29,011 - INFO - Generated long description: <p>Stand out at festivals and raves with these <strong>Batman logo sunglasses</strong>, combining <em>stylish design</em> and <em>bright yellow lenses</em> for an eye-catching appearance.</p>
+2025-04-24 05:45:29,011 - INFO - Generating optimized alt text for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Secdfb781490049579c547a67b9df8aecX.webp
+2025-04-24 05:45:29,011 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Secdfb781490049579c547a67b9df8aecX.webp
+2025-04-24 05:45:29,015 - INFO - Uploading image to OpenAI: /tmp/tmpjoo8nx_b.webp
+2025-04-24 05:45:29,371 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:45:30,190 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:45:31,801 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_DIKQagWcasAacQ3GKWTUYR0X/messages "HTTP/1.1 200 OK"
+2025-04-24 05:45:32,901 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_DIKQagWcasAacQ3GKWTUYR0X/runs "HTTP/1.1 200 OK"
+2025-04-24 05:45:33,131 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_DIKQagWcasAacQ3GKWTUYR0X/runs/run_yG1lcHagQpa7An8I9NbyU5Do "HTTP/1.1 200 OK"
+2025-04-24 05:45:35,451 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_DIKQagWcasAacQ3GKWTUYR0X/runs/run_yG1lcHagQpa7An8I9NbyU5Do "HTTP/1.1 200 OK"
+2025-04-24 05:45:37,771 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_DIKQagWcasAacQ3GKWTUYR0X/runs/run_yG1lcHagQpa7An8I9NbyU5Do "HTTP/1.1 200 OK"
+2025-04-24 05:45:37,973 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_DIKQagWcasAacQ3GKWTUYR0X/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:45:37,973 - INFO - ===== RAW RESPONSE FROM ALT_TEXT ASSISTANT FOR PRODUCT 10666 =====
+2025-04-24 05:45:37,974 - INFO - { "seo_optimized_Alt_tag": "Unique Batman logo sunglasses with vibrant yellow lenses, perfect for festivals and rave parties, edgy party accessory." }
+2025-04-24 05:45:37,974 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:45:37,974 - INFO - {'seo_optimized_Alt_tag': 'Unique Batman logo sunglasses with vibrant yellow lenses, perfect for festivals and rave parties, edgy party accessory.'}
+2025-04-24 05:45:37,974 - INFO - ================================================================================
+2025-04-24 05:45:38,256 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-SCF24UR2fDhD5Xs75b4yfd "HTTP/1.1 200 OK"
+2025-04-24 05:45:38,257 - INFO - Generated alt text: Unique Batman logo sunglasses with vibrant yellow lenses, perfect for festivals and rave parties, edgy party accessory.
+2025-04-24 05:45:38,257 - INFO - Processing product 8/14
+2025-04-24 05:45:38,257 - INFO - Processing product: 10626 - Unique Rave Festival Christmas Decorations Strawberry Sunglasses Sun Glasses Eyewear
+2025-04-24 05:45:38,257 - INFO - Generating optimized title for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S1a0ef581e9f24259b54458b2085e81abY.webp
+2025-04-24 05:45:38,257 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S1a0ef581e9f24259b54458b2085e81abY.webp
+2025-04-24 05:45:38,261 - INFO - Uploading image to OpenAI: /tmp/tmpep55_tyh.webp
+2025-04-24 05:45:38,594 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:45:38,812 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:45:39,125 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_gLIZgW88rC5eQPU6fSNgBeHK/messages "HTTP/1.1 200 OK"
+2025-04-24 05:45:40,088 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_gLIZgW88rC5eQPU6fSNgBeHK/runs "HTTP/1.1 200 OK"
+2025-04-24 05:45:40,355 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_gLIZgW88rC5eQPU6fSNgBeHK/runs/run_ZJXWPJSgwtaFK0mLiVKduXVN "HTTP/1.1 200 OK"
+2025-04-24 05:45:42,705 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_gLIZgW88rC5eQPU6fSNgBeHK/runs/run_ZJXWPJSgwtaFK0mLiVKduXVN "HTTP/1.1 200 OK"
+2025-04-24 05:45:42,816 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_gLIZgW88rC5eQPU6fSNgBeHK/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:45:42,817 - INFO - ===== RAW RESPONSE FROM TITLE ASSISTANT FOR PRODUCT 10626 =====
+2025-04-24 05:45:42,817 - INFO - {
+  "seo_optimized_title": "Colorful Strawberry-Shaped Sunglasses for Festivals and Raves"
+}
+2025-04-24 05:45:42,817 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:45:42,817 - INFO - {'seo_optimized_title': 'Colorful Strawberry-Shaped Sunglasses for Festivals and Raves'}
+2025-04-24 05:45:42,817 - INFO - ================================================================================
+2025-04-24 05:45:43,075 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-QtsfSECxN28uxHnEvL8iGw "HTTP/1.1 200 OK"
+2025-04-24 05:45:43,076 - INFO - Generated title: Colorful Strawberry-Shaped Sunglasses for Festivals and Raves
+2025-04-24 05:45:43,076 - INFO - Generated slug: colorful-strawberry-shaped-sunglasses-for-festivals-and-raves
+2025-04-24 05:45:43,076 - INFO - Generated permalink: https://ggbe.groovygallerydesigns.com/product/colorful-strawberry-shaped-sunglasses-for-festivals-and-raves/
+2025-04-24 05:45:43,076 - INFO - Generating optimized descriptions for title: Colorful Strawberry-Shaped Sunglasses for Festivals and Raves
+2025-04-24 05:45:43,076 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S1a0ef581e9f24259b54458b2085e81abY.webp
+2025-04-24 05:45:43,080 - INFO - Uploading image to OpenAI: /tmp/tmpejx0fnr1.webp
+2025-04-24 05:45:43,515 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:45:44,225 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:45:44,757 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_QNzVWhWMlfuc2not3zmouYE8/messages "HTTP/1.1 200 OK"
+2025-04-24 05:45:46,792 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_QNzVWhWMlfuc2not3zmouYE8/runs "HTTP/1.1 200 OK"
+2025-04-24 05:45:47,033 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_QNzVWhWMlfuc2not3zmouYE8/runs/run_WBX7ez6NhBFwWmgJK2jRbJRW "HTTP/1.1 200 OK"
+2025-04-24 05:45:49,305 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_QNzVWhWMlfuc2not3zmouYE8/runs/run_WBX7ez6NhBFwWmgJK2jRbJRW "HTTP/1.1 200 OK"
+2025-04-24 05:45:51,694 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_QNzVWhWMlfuc2not3zmouYE8/runs/run_WBX7ez6NhBFwWmgJK2jRbJRW "HTTP/1.1 200 OK"
+2025-04-24 05:45:54,291 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_QNzVWhWMlfuc2not3zmouYE8/runs/run_WBX7ez6NhBFwWmgJK2jRbJRW "HTTP/1.1 200 OK"
+2025-04-24 05:45:54,458 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_QNzVWhWMlfuc2not3zmouYE8/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:45:54,459 - INFO - ===== RAW RESPONSE FROM DESCRIPTION ASSISTANT FOR PRODUCT 10626 =====
+2025-04-24 05:45:54,459 - INFO - {
+  "seo_optimized_short_description": "Bright strawberry-shaped sunglasses perfect for festivals and raves, adding a fun, colorful touch to your festival look. Lightweight and stylish for outdoor events.",
+  "seo_optimized_long_description": "<p>Colorful strawberry-shaped sunglasses designed for festivals and raves, these quirky accessories offer a fun and vibrant addition to your festival attire. Perfect for outdoor music events and parties, they combine style and comfort in a playful design.</p>"
+}
+2025-04-24 05:45:54,459 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:45:54,459 - INFO - {'seo_optimized_short_description': 'Bright strawberry-shaped sunglasses perfect for festivals and raves, adding a fun, colorful touch to your festival look. Lightweight and stylish for outdoor events.', 'seo_optimized_long_description': '<p>Colorful strawberry-shaped sunglasses designed for festivals and raves, these quirky accessories offer a fun and vibrant addition to your festival attire. Perfect for outdoor music events and parties, they combine style and comfort in a playful design.</p>'}
+2025-04-24 05:45:54,459 - INFO - ================================================================================
+2025-04-24 05:45:54,670 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-9rM4udztwFFbtUqjZQd4jr "HTTP/1.1 200 OK"
+2025-04-24 05:45:54,679 - INFO - Generated short description: Bright strawberry-shaped sunglasses perfect for festivals and raves, adding a fun, colorful touch to your festival look. Lightweight and stylish for outdoor events.
+2025-04-24 05:45:54,679 - INFO - Generated long description: <p>Colorful strawberry-shaped sunglasses designed for festivals and raves, these quirky accessories offer a fun and vibrant addition to your festival attire. Perfect for outdoor music events and parties, they combine style and comfort in a playful design.</p>
+2025-04-24 05:45:54,679 - INFO - Generating optimized alt text for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S1a0ef581e9f24259b54458b2085e81abY.webp
+2025-04-24 05:45:54,679 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S1a0ef581e9f24259b54458b2085e81abY.webp
+2025-04-24 05:45:54,683 - INFO - Uploading image to OpenAI: /tmp/tmpz3e27neq.webp
+2025-04-24 05:45:55,390 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:45:55,646 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:45:55,994 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_jNI2v9iWD77jYFadNuFG1wge/messages "HTTP/1.1 200 OK"
+2025-04-24 05:45:56,898 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_jNI2v9iWD77jYFadNuFG1wge/runs "HTTP/1.1 200 OK"
+2025-04-24 05:45:57,115 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_jNI2v9iWD77jYFadNuFG1wge/runs/run_Yi4nz0ikpNUwQN5KnDr0lnoL "HTTP/1.1 200 OK"
+2025-04-24 05:45:59,375 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_jNI2v9iWD77jYFadNuFG1wge/runs/run_Yi4nz0ikpNUwQN5KnDr0lnoL "HTTP/1.1 200 OK"
+2025-04-24 05:46:01,705 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_jNI2v9iWD77jYFadNuFG1wge/runs/run_Yi4nz0ikpNUwQN5KnDr0lnoL "HTTP/1.1 200 OK"
+2025-04-24 05:46:01,875 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_jNI2v9iWD77jYFadNuFG1wge/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:46:01,875 - INFO - ===== RAW RESPONSE FROM ALT_TEXT ASSISTANT FOR PRODUCT 10626 =====
+2025-04-24 05:46:01,875 - INFO - {"seo_optimized_Alt_tag": "Colorful strawberry-shaped sunglasses for festivals and raves, fun and trendy outdoor festival eyewear, lightweight and vibrant"}
+2025-04-24 05:46:01,875 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:46:01,875 - INFO - {'seo_optimized_Alt_tag': 'Colorful strawberry-shaped sunglasses for festivals and raves, fun and trendy outdoor festival eyewear, lightweight and vibrant'}
+2025-04-24 05:46:01,875 - INFO - ================================================================================
+2025-04-24 05:46:02,442 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-Eqk1dwQQm1C7tPFgoKCJxY "HTTP/1.1 200 OK"
+2025-04-24 05:46:02,442 - INFO - Generated alt text: Colorful strawberry-shaped sunglasses for festivals and raves, fun and trendy outdoor festival eyewear, lightweight and vibrant
+2025-04-24 05:46:02,442 - INFO - Processing product 9/14
+2025-04-24 05:46:02,442 - INFO - Processing product: 10596 - Vintage Triangle Diamond Shaped Sunglasses for Women Men Rimless Sun Glasses Retro Rave Party Halloween Eyeglasses
+2025-04-24 05:46:02,442 - INFO - Generating optimized title for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S43701331b1f24175a1af67c0da2c52e69.webp
+2025-04-24 05:46:02,442 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S43701331b1f24175a1af67c0da2c52e69.webp
+2025-04-24 05:46:02,446 - INFO - Uploading image to OpenAI: /tmp/tmp3scagtqa.webp
+2025-04-24 05:46:03,162 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:46:03,356 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:46:03,666 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_x0Pwj7ccuxljuscpmhbVMVgw/messages "HTTP/1.1 200 OK"
+2025-04-24 05:46:05,131 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_x0Pwj7ccuxljuscpmhbVMVgw/runs "HTTP/1.1 200 OK"
+2025-04-24 05:46:05,405 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_x0Pwj7ccuxljuscpmhbVMVgw/runs/run_hU5DblihJw1sIKSaiGUii6v0 "HTTP/1.1 200 OK"
+2025-04-24 05:46:07,648 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_x0Pwj7ccuxljuscpmhbVMVgw/runs/run_hU5DblihJw1sIKSaiGUii6v0 "HTTP/1.1 200 OK"
+2025-04-24 05:46:09,896 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_x0Pwj7ccuxljuscpmhbVMVgw/runs/run_hU5DblihJw1sIKSaiGUii6v0 "HTTP/1.1 200 OK"
+2025-04-24 05:46:10,028 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_x0Pwj7ccuxljuscpmhbVMVgw/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:46:10,029 - INFO - ===== RAW RESPONSE FROM TITLE ASSISTANT FOR PRODUCT 10596 =====
+2025-04-24 05:46:10,029 - INFO - {
+  "seo_optimized_title": "Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events"
+}
+2025-04-24 05:46:10,029 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:46:10,029 - INFO - {'seo_optimized_title': 'Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events'}
+2025-04-24 05:46:10,029 - INFO - ================================================================================
+2025-04-24 05:46:10,236 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-Rz7fdvyYJMmDghadV2Q2Nb "HTTP/1.1 200 OK"
+2025-04-24 05:46:10,237 - INFO - Generated title: Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events
+2025-04-24 05:46:10,237 - INFO - Generated slug: vibrant-festival-and-rave-sunglasses-bold-colored-shades-for-edm-events
+2025-04-24 05:46:10,237 - INFO - Generated permalink: https://ggbe.groovygallerydesigns.com/product/vibrant-festival-and-rave-sunglasses-bold-colored-shades-for-edm-events/
+2025-04-24 05:46:10,237 - INFO - Generating optimized descriptions for title: Vibrant Festival and Rave Sunglasses - Bold Colored Shades for EDM Events
+2025-04-24 05:46:10,237 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S43701331b1f24175a1af67c0da2c52e69.webp
+2025-04-24 05:46:10,241 - INFO - Uploading image to OpenAI: /tmp/tmpfcfhhwy7.webp
+2025-04-24 05:46:10,547 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:46:10,833 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:46:11,122 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_yjuaZZ0OCnBYKXJ6ZWHpsypJ/messages "HTTP/1.1 200 OK"
+2025-04-24 05:46:11,878 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_yjuaZZ0OCnBYKXJ6ZWHpsypJ/runs "HTTP/1.1 200 OK"
+2025-04-24 05:46:12,145 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_yjuaZZ0OCnBYKXJ6ZWHpsypJ/runs/run_cnFX1RbQm7ryA6ck7RfvKMyR "HTTP/1.1 200 OK"
+2025-04-24 05:46:14,445 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_yjuaZZ0OCnBYKXJ6ZWHpsypJ/runs/run_cnFX1RbQm7ryA6ck7RfvKMyR "HTTP/1.1 200 OK"
+2025-04-24 05:46:14,592 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_yjuaZZ0OCnBYKXJ6ZWHpsypJ/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:46:14,593 - INFO - ===== RAW RESPONSE FROM DESCRIPTION ASSISTANT FOR PRODUCT 10596 =====
+2025-04-24 05:46:14,593 - INFO - {
+  "seo_optimized_short_description": "Bright, bold colored festival sunglasses perfect for EDM events, outdoor parties, and rave festivals. Trendy, UV-protected shades for vibrant festival style.",
+  "seo_optimized_long_description": "<p>Stylish, colorful sunglasses ideal for EDM festivals, rave parties, and outdoor music events. Enhance your festival look with bold shades designed for a vibrant, energetic vibe.</p>"
+}
+2025-04-24 05:46:14,593 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:46:14,593 - INFO - {'seo_optimized_short_description': 'Bright, bold colored festival sunglasses perfect for EDM events, outdoor parties, and rave festivals. Trendy, UV-protected shades for vibrant festival style.', 'seo_optimized_long_description': '<p>Stylish, colorful sunglasses ideal for EDM festivals, rave parties, and outdoor music events. Enhance your festival look with bold shades designed for a vibrant, energetic vibe.</p>'}
+2025-04-24 05:46:14,593 - INFO - ================================================================================
+2025-04-24 05:46:14,800 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-1JbeXwdTDhW8ki3AufvDeW "HTTP/1.1 200 OK"
+2025-04-24 05:46:14,800 - INFO - Generated short description: Bright, bold colored festival sunglasses perfect for EDM events, outdoor parties, and rave festivals. Trendy, UV-protected shades for vibrant festival style.
+2025-04-24 05:46:14,800 - INFO - Generated long description: <p>Stylish, colorful sunglasses ideal for EDM festivals, rave parties, and outdoor music events. Enhance your festival look with bold shades designed for a vibrant, energetic vibe.</p>
+2025-04-24 05:46:14,800 - INFO - Generating optimized alt text for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S43701331b1f24175a1af67c0da2c52e69.webp
+2025-04-24 05:46:14,800 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S43701331b1f24175a1af67c0da2c52e69.webp
+2025-04-24 05:46:14,805 - INFO - Uploading image to OpenAI: /tmp/tmpkf8t47qf.webp
+2025-04-24 05:46:15,274 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:46:15,618 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:46:16,116 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_0YIf2VPKIQxgmmzRUo5DMhJ5/messages "HTTP/1.1 200 OK"
+2025-04-24 05:46:17,756 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_0YIf2VPKIQxgmmzRUo5DMhJ5/runs "HTTP/1.1 200 OK"
+2025-04-24 05:46:17,987 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_0YIf2VPKIQxgmmzRUo5DMhJ5/runs/run_BCLZwFgCqw1YtTMRNYfDbBb6 "HTTP/1.1 200 OK"
+2025-04-24 05:46:20,239 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_0YIf2VPKIQxgmmzRUo5DMhJ5/runs/run_BCLZwFgCqw1YtTMRNYfDbBb6 "HTTP/1.1 200 OK"
+2025-04-24 05:46:22,566 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_0YIf2VPKIQxgmmzRUo5DMhJ5/runs/run_BCLZwFgCqw1YtTMRNYfDbBb6 "HTTP/1.1 200 OK"
+2025-04-24 05:46:22,703 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_0YIf2VPKIQxgmmzRUo5DMhJ5/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:46:22,704 - INFO - ===== RAW RESPONSE FROM ALT_TEXT ASSISTANT FOR PRODUCT 10596 =====
+2025-04-24 05:46:22,704 - INFO - {
+  "seo_optimized_Alt_tag": "Colorful festival sunglasses with bold red and yellow tinted lenses, UV-protected trendy shades for rave festivals and EDM events"
+}
+2025-04-24 05:46:22,704 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:46:22,704 - INFO - {'seo_optimized_Alt_tag': 'Colorful festival sunglasses with bold red and yellow tinted lenses, UV-protected trendy shades for rave festivals and EDM events'}
+2025-04-24 05:46:22,704 - INFO - ================================================================================
+2025-04-24 05:46:23,035 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-4NwiXvESr2eGAXq8SBgbBv "HTTP/1.1 200 OK"
+2025-04-24 05:46:23,035 - INFO - Generated alt text: Colorful festival sunglasses with bold red and yellow tinted lenses, UV-protected trendy shades for rave festivals and EDM events
+2025-04-24 05:46:23,035 - INFO - Processing product 10/14
+2025-04-24 05:46:23,035 - INFO - Processing product: 10533 - Rave Bar Glowing Glasses With Light Neon Party Decor LED Sunglasses For Men Women Birthday Luminous Glasses Festival Supplies
+2025-04-24 05:46:23,035 - INFO - Generating optimized title for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S7d811143470e4af3bac81447e05b1b26X.webp
+2025-04-24 05:46:23,036 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S7d811143470e4af3bac81447e05b1b26X.webp
+2025-04-24 05:46:23,040 - INFO - Uploading image to OpenAI: /tmp/tmp6tiuh7qc.webp
+2025-04-24 05:46:23,376 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:46:23,619 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:46:24,641 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_GhtU1dQi8bBCIvuZ706gHSeu/messages "HTTP/1.1 200 OK"
+2025-04-24 05:46:25,461 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_GhtU1dQi8bBCIvuZ706gHSeu/runs "HTTP/1.1 200 OK"
+2025-04-24 05:46:25,768 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_GhtU1dQi8bBCIvuZ706gHSeu/runs/run_R3N6gAMZMTZygXJZneDoRXNi "HTTP/1.1 200 OK"
+2025-04-24 05:46:28,037 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_GhtU1dQi8bBCIvuZ706gHSeu/runs/run_R3N6gAMZMTZygXJZneDoRXNi "HTTP/1.1 200 OK"
+2025-04-24 05:46:28,194 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_GhtU1dQi8bBCIvuZ706gHSeu/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:46:28,195 - INFO - ===== RAW RESPONSE FROM TITLE ASSISTANT FOR PRODUCT 10533 =====
+2025-04-24 05:46:28,195 - INFO - {
+  "seo_optimized_title": "Neon LED Glasses for Festivals and Raves - Colorful Glowing Sunglasses with Light-Up Frames"
+}
+2025-04-24 05:46:28,195 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:46:28,195 - INFO - {'seo_optimized_title': 'Neon LED Glasses for Festivals and Raves - Colorful Glowing Sunglasses with Light-Up Frames'}
+2025-04-24 05:46:28,195 - INFO - ================================================================================
+2025-04-24 05:46:28,443 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-JBxgMNsgeYNPwxwktBd2d6 "HTTP/1.1 200 OK"
+2025-04-24 05:46:28,444 - INFO - Generated title: Neon LED Glasses for Festivals and Raves - Colorful Glowing Sunglasses with Light-Up Frames
+2025-04-24 05:46:28,444 - INFO - Generated slug: neon-led-glasses-for-festivals-and-raves-colorful-glowing-sunglasses-with-light-up-frames
+2025-04-24 05:46:28,444 - INFO - Generated permalink: https://ggbe.groovygallerydesigns.com/product/neon-led-glasses-for-festivals-and-raves-colorful-glowing-sunglasses-with-light-up-frames/
+2025-04-24 05:46:28,444 - INFO - Generating optimized descriptions for title: Neon LED Glasses for Festivals and Raves - Colorful Glowing Sunglasses with Light-Up Frames
+2025-04-24 05:46:28,444 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S7d811143470e4af3bac81447e05b1b26X.webp
+2025-04-24 05:46:28,448 - INFO - Uploading image to OpenAI: /tmp/tmpcebnb7nn.webp
+2025-04-24 05:46:28,953 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:46:29,167 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:46:29,760 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_yHsZr8VpKxgFyotqtCXDyHk3/messages "HTTP/1.1 200 OK"
+2025-04-24 05:46:30,563 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_yHsZr8VpKxgFyotqtCXDyHk3/runs "HTTP/1.1 200 OK"
+2025-04-24 05:46:30,794 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_yHsZr8VpKxgFyotqtCXDyHk3/runs/run_d1Kj065sN2LtLnWRgFwFj16K "HTTP/1.1 200 OK"
+2025-04-24 05:46:33,142 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_yHsZr8VpKxgFyotqtCXDyHk3/runs/run_d1Kj065sN2LtLnWRgFwFj16K "HTTP/1.1 200 OK"
+2025-04-24 05:46:35,388 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_yHsZr8VpKxgFyotqtCXDyHk3/runs/run_d1Kj065sN2LtLnWRgFwFj16K "HTTP/1.1 200 OK"
+2025-04-24 05:46:35,614 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_yHsZr8VpKxgFyotqtCXDyHk3/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:46:35,615 - INFO - ===== RAW RESPONSE FROM DESCRIPTION ASSISTANT FOR PRODUCT 10533 =====
+2025-04-24 05:46:35,615 - INFO - {
+  "seo_optimized_short_description": "Vibrant neon LED glasses perfect for festivals and raves, featuring colorful glow-up frames for an electrifying party experience.",
+  "seo_optimized_long_description": "<p>Experience the ultimate festival accessory with neon LED glasses that glow in vibrant colors, creating a stunning visual impact at raves and parties.</p> <p>Light-up frames enhance your style while ensuring you stand out in any crowd.</p>"
+}
+2025-04-24 05:46:35,615 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:46:35,615 - INFO - {'seo_optimized_short_description': 'Vibrant neon LED glasses perfect for festivals and raves, featuring colorful glow-up frames for an electrifying party experience.', 'seo_optimized_long_description': '<p>Experience the ultimate festival accessory with neon LED glasses that glow in vibrant colors, creating a stunning visual impact at raves and parties.</p> <p>Light-up frames enhance your style while ensuring you stand out in any crowd.</p>'}
+2025-04-24 05:46:35,615 - INFO - ================================================================================
+2025-04-24 05:46:35,980 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-TDWUjd5oyozqtemkwCiZHA "HTTP/1.1 200 OK"
+2025-04-24 05:46:36,000 - INFO - Generated short description: Vibrant neon LED glasses perfect for festivals and raves, featuring colorful glow-up frames for an electrifying party experience.
+2025-04-24 05:46:36,000 - INFO - Generated long description: <p>Experience the ultimate festival accessory with neon LED glasses that glow in vibrant colors, creating a stunning visual impact at raves and parties.</p> <p>Light-up frames enhance your style while ensuring you stand out in any crowd.</p>
+2025-04-24 05:46:36,000 - INFO - Generating optimized alt text for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S7d811143470e4af3bac81447e05b1b26X.webp
+2025-04-24 05:46:36,000 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S7d811143470e4af3bac81447e05b1b26X.webp
+2025-04-24 05:46:36,005 - INFO - Uploading image to OpenAI: /tmp/tmp0yp0st7q.webp
+2025-04-24 05:46:36,323 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:46:36,525 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:46:36,878 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_dB3dv8n8ZCPnqtrIbeq9X0sO/messages "HTTP/1.1 200 OK"
+2025-04-24 05:46:38,238 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_dB3dv8n8ZCPnqtrIbeq9X0sO/runs "HTTP/1.1 200 OK"
+2025-04-24 05:46:38,494 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_dB3dv8n8ZCPnqtrIbeq9X0sO/runs/run_IA5S5xYbXgIqIjcWmVDA6m8G "HTTP/1.1 200 OK"
+2025-04-24 05:46:40,751 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_dB3dv8n8ZCPnqtrIbeq9X0sO/runs/run_IA5S5xYbXgIqIjcWmVDA6m8G "HTTP/1.1 200 OK"
+2025-04-24 05:46:43,077 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_dB3dv8n8ZCPnqtrIbeq9X0sO/runs/run_IA5S5xYbXgIqIjcWmVDA6m8G "HTTP/1.1 200 OK"
+2025-04-24 05:46:44,966 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_dB3dv8n8ZCPnqtrIbeq9X0sO/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:46:44,976 - INFO - ===== RAW RESPONSE FROM ALT_TEXT ASSISTANT FOR PRODUCT 10533 =====
+2025-04-24 05:46:44,976 - INFO - { "seo_optimized_Alt_tag": "Colorful neon LED glasses with glowing frames, perfect for festivals and raves, featuring vibrant light-up sunglasses for party fun." }
+2025-04-24 05:46:44,976 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:46:44,976 - INFO - {'seo_optimized_Alt_tag': 'Colorful neon LED glasses with glowing frames, perfect for festivals and raves, featuring vibrant light-up sunglasses for party fun.'}
+2025-04-24 05:46:44,976 - INFO - ================================================================================
+2025-04-24 05:46:45,191 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-6UunggaWBa1jHAnGS1HkGN "HTTP/1.1 200 OK"
+2025-04-24 05:46:45,191 - INFO - Generated alt text: Colorful neon LED glasses with glowing frames, perfect for festivals and raves, featuring vibrant light-up sunglasses for party fun.
+2025-04-24 05:46:45,191 - INFO - Processing product 11/14
+2025-04-24 05:46:45,191 - INFO - Processing product: 10524 - Fashion Snowflake Shape Christmas Sunglasses Rimless Metal Frame Rave Christmas Eyeglasses Sun Glasses for Women & Men
+2025-04-24 05:46:45,191 - INFO - Generating optimized title for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S00f6fbc044d84e3a99c983f8beed195eh.webp
+2025-04-24 05:46:45,191 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S00f6fbc044d84e3a99c983f8beed195eh.webp
+2025-04-24 05:46:45,196 - INFO - Uploading image to OpenAI: /tmp/tmp6iresan3.webp
+2025-04-24 05:46:45,615 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:46:45,811 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:46:46,521 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_WnDrGoyDONC83lcktUUsWrLo/messages "HTTP/1.1 200 OK"
+2025-04-24 05:46:48,307 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_WnDrGoyDONC83lcktUUsWrLo/runs "HTTP/1.1 200 OK"
+2025-04-24 05:46:48,759 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_WnDrGoyDONC83lcktUUsWrLo/runs/run_9h5RDyjz8GXFbvSvSomJhejE "HTTP/1.1 200 OK"
+2025-04-24 05:46:51,112 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_WnDrGoyDONC83lcktUUsWrLo/runs/run_9h5RDyjz8GXFbvSvSomJhejE "HTTP/1.1 200 OK"
+2025-04-24 05:46:51,277 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_WnDrGoyDONC83lcktUUsWrLo/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:46:51,277 - INFO - ===== RAW RESPONSE FROM TITLE ASSISTANT FOR PRODUCT 10524 =====
+2025-04-24 05:46:51,277 - INFO - {
+  "seo_optimized_title": "Colorful Snowflake-Shaped Sunglasses for Winter Festivals and Raves"
+}
+2025-04-24 05:46:51,277 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:46:51,277 - INFO - {'seo_optimized_title': 'Colorful Snowflake-Shaped Sunglasses for Winter Festivals and Raves'}
+2025-04-24 05:46:51,278 - INFO - ================================================================================
+2025-04-24 05:46:51,518 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-PLfjs4KDDuSAMRXNYkzVB2 "HTTP/1.1 200 OK"
+2025-04-24 05:46:51,523 - INFO - Generated title: Colorful Snowflake-Shaped Sunglasses for Winter Festivals and Raves
+2025-04-24 05:46:51,523 - INFO - Generated slug: colorful-snowflake-shaped-sunglasses-for-winter-festivals-and-raves
+2025-04-24 05:46:51,523 - INFO - Generated permalink: https://ggbe.groovygallerydesigns.com/product/colorful-snowflake-shaped-sunglasses-for-winter-festivals-and-raves/
+2025-04-24 05:46:51,523 - INFO - Generating optimized descriptions for title: Colorful Snowflake-Shaped Sunglasses for Winter Festivals and Raves
+2025-04-24 05:46:51,523 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S00f6fbc044d84e3a99c983f8beed195eh.webp
+2025-04-24 05:46:51,528 - INFO - Uploading image to OpenAI: /tmp/tmpm9t8cx1j.webp
+2025-04-24 05:46:52,127 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:46:52,707 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:46:53,124 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_ooDll4dhloADPrumQPC0Yj6c/messages "HTTP/1.1 200 OK"
+2025-04-24 05:46:53,959 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_ooDll4dhloADPrumQPC0Yj6c/runs "HTTP/1.1 200 OK"
+2025-04-24 05:46:54,179 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_ooDll4dhloADPrumQPC0Yj6c/runs/run_Ntuyo8so87NTfsgujcWVd0Xf "HTTP/1.1 200 OK"
+2025-04-24 05:46:56,443 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_ooDll4dhloADPrumQPC0Yj6c/runs/run_Ntuyo8so87NTfsgujcWVd0Xf "HTTP/1.1 200 OK"
+2025-04-24 05:46:58,699 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_ooDll4dhloADPrumQPC0Yj6c/runs/run_Ntuyo8so87NTfsgujcWVd0Xf "HTTP/1.1 200 OK"
+2025-04-24 05:46:58,924 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_ooDll4dhloADPrumQPC0Yj6c/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:46:58,932 - INFO - ===== RAW RESPONSE FROM DESCRIPTION ASSISTANT FOR PRODUCT 10524 =====
+2025-04-24 05:46:58,932 - INFO - {
+  "seo_optimized_short_description": "Bright, colorful snowflake-shaped sunglasses perfect for winter festivals and raves, making a bold style statement while protecting your eyes and enhancing your festival experience.",
+  "seo_optimized_long_description": "<p>Enjoy winter festivals and raves with these vibrant, snowflake-shaped sunglasses designed to add flair to your festival attire and ensure eye protection in style.</p>"
+}
+2025-04-24 05:46:58,932 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:46:58,932 - INFO - {'seo_optimized_short_description': 'Bright, colorful snowflake-shaped sunglasses perfect for winter festivals and raves, making a bold style statement while protecting your eyes and enhancing your festival experience.', 'seo_optimized_long_description': '<p>Enjoy winter festivals and raves with these vibrant, snowflake-shaped sunglasses designed to add flair to your festival attire and ensure eye protection in style.</p>'}
+2025-04-24 05:46:58,932 - INFO - ================================================================================
+2025-04-24 05:46:59,180 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-P89U9mcicioScFaNAxZqWm "HTTP/1.1 200 OK"
+2025-04-24 05:46:59,180 - INFO - Generated short description: Bright, colorful snowflake-shaped sunglasses perfect for winter festivals and raves, making a bold style statement while protecting your eyes and enhancing your festival experience.
+2025-04-24 05:46:59,180 - INFO - Generated long description: <p>Enjoy winter festivals and raves with these vibrant, snowflake-shaped sunglasses designed to add flair to your festival attire and ensure eye protection in style.</p>
+2025-04-24 05:46:59,180 - INFO - Generating optimized alt text for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S00f6fbc044d84e3a99c983f8beed195eh.webp
+2025-04-24 05:46:59,180 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S00f6fbc044d84e3a99c983f8beed195eh.webp
+2025-04-24 05:46:59,184 - INFO - Uploading image to OpenAI: /tmp/tmpm2fkzuvb.webp
+2025-04-24 05:46:59,510 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:46:59,751 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:47:00,068 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_3id5lSMlNXuOqG0a5y6Gi3JJ/messages "HTTP/1.1 200 OK"
+2025-04-24 05:47:00,855 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_3id5lSMlNXuOqG0a5y6Gi3JJ/runs "HTTP/1.1 200 OK"
+2025-04-24 05:47:01,156 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_3id5lSMlNXuOqG0a5y6Gi3JJ/runs/run_2n3L26N4NJdVMp5oOkMxu6DO "HTTP/1.1 200 OK"
+2025-04-24 05:47:03,448 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_3id5lSMlNXuOqG0a5y6Gi3JJ/runs/run_2n3L26N4NJdVMp5oOkMxu6DO "HTTP/1.1 200 OK"
+2025-04-24 05:47:05,682 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_3id5lSMlNXuOqG0a5y6Gi3JJ/runs/run_2n3L26N4NJdVMp5oOkMxu6DO "HTTP/1.1 200 OK"
+2025-04-24 05:47:05,845 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_3id5lSMlNXuOqG0a5y6Gi3JJ/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:47:05,846 - INFO - ===== RAW RESPONSE FROM ALT_TEXT ASSISTANT FOR PRODUCT 10524 =====
+2025-04-24 05:47:05,846 - INFO - { "seo_optimized_Alt_tag": "Colorful snowflake-shaped sunglasses for winter festivals and raves, block sunlight, and make a bold style statement at parties." }
+2025-04-24 05:47:05,846 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:47:05,846 - INFO - {'seo_optimized_Alt_tag': 'Colorful snowflake-shaped sunglasses for winter festivals and raves, block sunlight, and make a bold style statement at parties.'}
+2025-04-24 05:47:05,846 - INFO - ================================================================================
+2025-04-24 05:47:06,043 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-NMJJRVwffCGPm6UoMVphjN "HTTP/1.1 200 OK"
+2025-04-24 05:47:06,043 - INFO - Generated alt text: Colorful snowflake-shaped sunglasses for winter festivals and raves, block sunlight, and make a bold style statement at parties.
+2025-04-24 05:47:06,044 - INFO - Processing product 12/14
+2025-04-24 05:47:06,044 - INFO - Processing product: 10506 - Party Luxury Streetwear Eyewear UV400 Ladies Shades Trend Letter NO Sunglasses Women Sun Glasses
+2025-04-24 05:47:06,044 - INFO - Generating optimized title for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Scb4b31dc788a403a861fadf675655960C.webp
+2025-04-24 05:47:06,044 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Scb4b31dc788a403a861fadf675655960C.webp
+2025-04-24 05:47:06,048 - INFO - Uploading image to OpenAI: /tmp/tmpks65gc9x.webp
+2025-04-24 05:47:06,359 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:47:08,540 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:47:09,107 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_ORHsJ6qua55VWUITSyvkO2rt/messages "HTTP/1.1 200 OK"
+2025-04-24 05:47:13,093 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_ORHsJ6qua55VWUITSyvkO2rt/runs "HTTP/1.1 200 OK"
+2025-04-24 05:47:13,504 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_ORHsJ6qua55VWUITSyvkO2rt/runs/run_x1MPiosHo6tmIei2T2EFWPCx "HTTP/1.1 200 OK"
+2025-04-24 05:47:15,723 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_ORHsJ6qua55VWUITSyvkO2rt/runs/run_x1MPiosHo6tmIei2T2EFWPCx "HTTP/1.1 200 OK"
+2025-04-24 05:47:17,986 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_ORHsJ6qua55VWUITSyvkO2rt/runs/run_x1MPiosHo6tmIei2T2EFWPCx "HTTP/1.1 200 OK"
+2025-04-24 05:47:18,145 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_ORHsJ6qua55VWUITSyvkO2rt/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:47:18,146 - INFO - ===== RAW RESPONSE FROM TITLE ASSISTANT FOR PRODUCT 10506 =====
+2025-04-24 05:47:18,147 - INFO - {"seo_optimized_title": "Colorful Neon Festival Sunglasses for Raves and Music Festivals"}
+2025-04-24 05:47:18,147 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:47:18,147 - INFO - {'seo_optimized_title': 'Colorful Neon Festival Sunglasses for Raves and Music Festivals'}
+2025-04-24 05:47:18,147 - INFO - ================================================================================
+2025-04-24 05:47:18,338 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-VnTMJrfWjux6bc1EVB9NjN "HTTP/1.1 200 OK"
+2025-04-24 05:47:18,338 - INFO - Generated title: Colorful Neon Festival Sunglasses for Raves and Music Festivals
+2025-04-24 05:47:18,338 - INFO - Generated slug: colorful-neon-festival-sunglasses-for-raves-and-music-festivals
+2025-04-24 05:47:18,338 - INFO - Generated permalink: https://ggbe.groovygallerydesigns.com/product/colorful-neon-festival-sunglasses-for-raves-and-music-festivals/
+2025-04-24 05:47:18,338 - INFO - Generating optimized descriptions for title: Colorful Neon Festival Sunglasses for Raves and Music Festivals
+2025-04-24 05:47:18,338 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Scb4b31dc788a403a861fadf675655960C.webp
+2025-04-24 05:47:18,342 - INFO - Uploading image to OpenAI: /tmp/tmp0dfcfrd4.webp
+2025-04-24 05:47:18,995 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:47:19,297 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:47:19,784 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_X9WnUjYMdEgseAuvk6YbvIww/messages "HTTP/1.1 200 OK"
+2025-04-24 05:47:20,570 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_X9WnUjYMdEgseAuvk6YbvIww/runs "HTTP/1.1 200 OK"
+2025-04-24 05:47:20,804 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_X9WnUjYMdEgseAuvk6YbvIww/runs/run_5O6er2IyKQ2ot2TKQQli4lJL "HTTP/1.1 200 OK"
+2025-04-24 05:47:23,136 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_X9WnUjYMdEgseAuvk6YbvIww/runs/run_5O6er2IyKQ2ot2TKQQli4lJL "HTTP/1.1 200 OK"
+2025-04-24 05:47:23,277 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_X9WnUjYMdEgseAuvk6YbvIww/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:47:23,278 - INFO - ===== RAW RESPONSE FROM DESCRIPTION ASSISTANT FOR PRODUCT 10506 =====
+2025-04-24 05:47:23,278 - INFO - {
+  "seo_optimized_short_description": "Vibrant neon festival sunglasses perfect for raves and music festivals. Bright, reflective, and stylish eyewear for an unforgettable party experience.",
+  "seo_optimized_long_description": "<p>Colorful neon sunglasses designed for raves and festivals, offering a bold style statement and eye protection with reflective lenses and vibrant colors.</p>"
+}
+2025-04-24 05:47:23,278 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:47:23,278 - INFO - {'seo_optimized_short_description': 'Vibrant neon festival sunglasses perfect for raves and music festivals. Bright, reflective, and stylish eyewear for an unforgettable party experience.', 'seo_optimized_long_description': '<p>Colorful neon sunglasses designed for raves and festivals, offering a bold style statement and eye protection with reflective lenses and vibrant colors.</p>'}
+2025-04-24 05:47:23,278 - INFO - ================================================================================
+2025-04-24 05:47:23,669 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-XJhouEWbNgf2KPL5L7VuAC "HTTP/1.1 200 OK"
+2025-04-24 05:47:23,670 - INFO - Generated short description: Vibrant neon festival sunglasses perfect for raves and music festivals. Bright, reflective, and stylish eyewear for an unforgettable party experience.
+2025-04-24 05:47:23,670 - INFO - Generated long description: <p>Colorful neon sunglasses designed for raves and festivals, offering a bold style statement and eye protection with reflective lenses and vibrant colors.</p>
+2025-04-24 05:47:23,670 - INFO - Generating optimized alt text for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Scb4b31dc788a403a861fadf675655960C.webp
+2025-04-24 05:47:23,670 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-Scb4b31dc788a403a861fadf675655960C.webp
+2025-04-24 05:47:23,674 - INFO - Uploading image to OpenAI: /tmp/tmpoxm8xdmr.webp
+2025-04-24 05:47:24,545 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:47:24,778 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:47:25,189 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_fa2rLbdwZeH0HEidUaC03hQH/messages "HTTP/1.1 200 OK"
+2025-04-24 05:47:26,907 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_fa2rLbdwZeH0HEidUaC03hQH/runs "HTTP/1.1 200 OK"
+2025-04-24 05:47:27,235 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_fa2rLbdwZeH0HEidUaC03hQH/runs/run_eYKBQZMTfaEOdimi6W3GAeRT "HTTP/1.1 200 OK"
+2025-04-24 05:47:29,479 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_fa2rLbdwZeH0HEidUaC03hQH/runs/run_eYKBQZMTfaEOdimi6W3GAeRT "HTTP/1.1 200 OK"
+2025-04-24 05:47:29,686 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_fa2rLbdwZeH0HEidUaC03hQH/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:47:29,686 - INFO - ===== RAW RESPONSE FROM ALT_TEXT ASSISTANT FOR PRODUCT 10506 =====
+2025-04-24 05:47:29,687 - INFO - {"seo_optimized_Alt_tag": "Colorful neon festival sunglasses with reflective, vibrant lenses perfect for raves, music festivals, and party celebrations."}
+2025-04-24 05:47:29,687 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:47:29,687 - INFO - {'seo_optimized_Alt_tag': 'Colorful neon festival sunglasses with reflective, vibrant lenses perfect for raves, music festivals, and party celebrations.'}
+2025-04-24 05:47:29,687 - INFO - ================================================================================
+2025-04-24 05:47:30,114 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-HcLWN696MALM9ncP4XjmAk "HTTP/1.1 200 OK"
+2025-04-24 05:47:30,114 - INFO - Generated alt text: Colorful neon festival sunglasses with reflective, vibrant lenses perfect for raves, music festivals, and party celebrations.
+2025-04-24 05:47:30,115 - INFO - Processing product 13/14
+2025-04-24 05:47:30,115 - INFO - Processing product: 10487 - KAMMPT 1/2 Pairs Heart Shaped Sunglasses with Rhinestones Women Fashion Rimless Rave Shades Trendy Original Design Sun Glasses
+2025-04-24 05:47:30,115 - INFO - Generating optimized title for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S068295a68d1e46b09d537750abc83d9aQ.webp
+2025-04-24 05:47:30,115 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S068295a68d1e46b09d537750abc83d9aQ.webp
+2025-04-24 05:47:30,119 - INFO - Uploading image to OpenAI: /tmp/tmpozrvvsj0.webp
+2025-04-24 05:47:30,496 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:47:30,734 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:47:31,108 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_LKhLX83jkeAL9oi7fxkkweIM/messages "HTTP/1.1 200 OK"
+2025-04-24 05:47:32,105 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_LKhLX83jkeAL9oi7fxkkweIM/runs "HTTP/1.1 200 OK"
+2025-04-24 05:47:32,325 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_LKhLX83jkeAL9oi7fxkkweIM/runs/run_mtz8PtKnmFZw5zj3kEtG6Wky "HTTP/1.1 200 OK"
+2025-04-24 05:47:34,588 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_LKhLX83jkeAL9oi7fxkkweIM/runs/run_mtz8PtKnmFZw5zj3kEtG6Wky "HTTP/1.1 200 OK"
+2025-04-24 05:47:36,893 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_LKhLX83jkeAL9oi7fxkkweIM/runs/run_mtz8PtKnmFZw5zj3kEtG6Wky "HTTP/1.1 200 OK"
+2025-04-24 05:47:37,091 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_LKhLX83jkeAL9oi7fxkkweIM/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:47:37,092 - INFO - ===== RAW RESPONSE FROM TITLE ASSISTANT FOR PRODUCT 10487 =====
+2025-04-24 05:47:37,092 - INFO - { "seo_optimized_title": "Colorful Heart-Shaped Festival Sunglasses with Rhinestone Dangles for Rave Parties" }
+2025-04-24 05:47:37,092 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:47:37,092 - INFO - {'seo_optimized_title': 'Colorful Heart-Shaped Festival Sunglasses with Rhinestone Dangles for Rave Parties'}
+2025-04-24 05:47:37,092 - INFO - ================================================================================
+2025-04-24 05:47:37,333 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-VW9vaf51qkmpXZztojqLYQ "HTTP/1.1 200 OK"
+2025-04-24 05:47:37,334 - INFO - Generated title: Colorful Heart-Shaped Festival Sunglasses with Rhinestone Dangles for Rave Parties
+2025-04-24 05:47:37,334 - INFO - Generated slug: colorful-heart-shaped-festival-sunglasses-with-rhinestone-dangles-for-rave-parties
+2025-04-24 05:47:37,334 - INFO - Generated permalink: https://ggbe.groovygallerydesigns.com/product/colorful-heart-shaped-festival-sunglasses-with-rhinestone-dangles-for-rave-parties/
+2025-04-24 05:47:37,334 - INFO - Generating optimized descriptions for title: Colorful Heart-Shaped Festival Sunglasses with Rhinestone Dangles for Rave Parties
+2025-04-24 05:47:37,334 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S068295a68d1e46b09d537750abc83d9aQ.webp
+2025-04-24 05:47:37,339 - INFO - Uploading image to OpenAI: /tmp/tmpb8zidxea.webp
+2025-04-24 05:47:37,931 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:47:38,201 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:47:38,552 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_cH9MXsQB94xTsFGrTSC4CTu1/messages "HTTP/1.1 200 OK"
+2025-04-24 05:47:39,474 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_cH9MXsQB94xTsFGrTSC4CTu1/runs "HTTP/1.1 200 OK"
+2025-04-24 05:47:39,855 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_cH9MXsQB94xTsFGrTSC4CTu1/runs/run_HjU9aMSWRmV2qBxvx4IPrM5C "HTTP/1.1 200 OK"
+2025-04-24 05:47:42,127 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_cH9MXsQB94xTsFGrTSC4CTu1/runs/run_HjU9aMSWRmV2qBxvx4IPrM5C "HTTP/1.1 200 OK"
+2025-04-24 05:47:44,541 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_cH9MXsQB94xTsFGrTSC4CTu1/runs/run_HjU9aMSWRmV2qBxvx4IPrM5C "HTTP/1.1 200 OK"
+2025-04-24 05:47:44,668 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_cH9MXsQB94xTsFGrTSC4CTu1/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:47:44,669 - INFO - ===== RAW RESPONSE FROM DESCRIPTION ASSISTANT FOR PRODUCT 10487 =====
+2025-04-24 05:47:44,669 - INFO - {
+  "seo_optimized_short_description": "Bright, colorful heart-shaped festival sunglasses with rhinestone dangles, perfect for rave parties, concerts, and music festivals to enhance your festival look and stand out.",
+  "seo_optimized_long_description": "<p>Stylish heart-shaped sunglasses in vibrant colors with rhinestone accents, ideal for rave parties, festivals, and concerts to add sparkle to your festival attire.</p>"
+}
+2025-04-24 05:47:44,669 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:47:44,669 - INFO - {'seo_optimized_short_description': 'Bright, colorful heart-shaped festival sunglasses with rhinestone dangles, perfect for rave parties, concerts, and music festivals to enhance your festival look and stand out.', 'seo_optimized_long_description': '<p>Stylish heart-shaped sunglasses in vibrant colors with rhinestone accents, ideal for rave parties, festivals, and concerts to add sparkle to your festival attire.</p>'}
+2025-04-24 05:47:44,669 - INFO - ================================================================================
+2025-04-24 05:47:45,090 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-LQCNKdwHpZJ9VRXp9tyUxZ "HTTP/1.1 200 OK"
+2025-04-24 05:47:45,090 - INFO - Generated short description: Bright, colorful heart-shaped festival sunglasses with rhinestone dangles, perfect for rave parties, concerts, and music festivals to enhance your festival look and stand out.
+2025-04-24 05:47:45,090 - INFO - Generated long description: <p>Stylish heart-shaped sunglasses in vibrant colors with rhinestone accents, ideal for rave parties, festivals, and concerts to add sparkle to your festival attire.</p>
+2025-04-24 05:47:45,090 - INFO - Generating optimized alt text for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S068295a68d1e46b09d537750abc83d9aQ.webp
+2025-04-24 05:47:45,090 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2025/04/kf-S068295a68d1e46b09d537750abc83d9aQ.webp
+2025-04-24 05:47:45,095 - INFO - Uploading image to OpenAI: /tmp/tmp250r41mn.webp
+2025-04-24 05:47:45,556 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:47:45,927 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:47:46,336 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_B6w84fH1Vv9lgFzeCZMHPdFn/messages "HTTP/1.1 200 OK"
+2025-04-24 05:47:47,155 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_B6w84fH1Vv9lgFzeCZMHPdFn/runs "HTTP/1.1 200 OK"
+2025-04-24 05:47:47,388 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_B6w84fH1Vv9lgFzeCZMHPdFn/runs/run_kf2Y7p1OYuKLYXhEXuhksZaQ "HTTP/1.1 200 OK"
+2025-04-24 05:47:49,641 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_B6w84fH1Vv9lgFzeCZMHPdFn/runs/run_kf2Y7p1OYuKLYXhEXuhksZaQ "HTTP/1.1 200 OK"
+2025-04-24 05:47:52,008 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_B6w84fH1Vv9lgFzeCZMHPdFn/runs/run_kf2Y7p1OYuKLYXhEXuhksZaQ "HTTP/1.1 200 OK"
+2025-04-24 05:47:52,135 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_B6w84fH1Vv9lgFzeCZMHPdFn/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:47:52,135 - INFO - ===== RAW RESPONSE FROM ALT_TEXT ASSISTANT FOR PRODUCT 10487 =====
+2025-04-24 05:47:52,135 - INFO - {
+  "seo_optimized_Alt_tag": "Colorful heart-shaped festival sunglasses with rhinestone dangles, perfect for rave parties, music festivals, and concerts."
+}
+2025-04-24 05:47:52,135 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:47:52,135 - INFO - {'seo_optimized_Alt_tag': 'Colorful heart-shaped festival sunglasses with rhinestone dangles, perfect for rave parties, music festivals, and concerts.'}
+2025-04-24 05:47:52,136 - INFO - ================================================================================
+2025-04-24 05:47:52,305 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-WSXo3MD6BPygLH5C5eYhru "HTTP/1.1 200 OK"
+2025-04-24 05:47:52,310 - INFO - Generated alt text: Colorful heart-shaped festival sunglasses with rhinestone dangles, perfect for rave parties, music festivals, and concerts.
+2025-04-24 05:47:52,310 - INFO - Processing product 14/14
+2025-04-24 05:47:52,310 - INFO - Processing product: 8251 - Star-Shaped Rave Sunglasses - Metallic Party Eyewear
+2025-04-24 05:47:52,310 - INFO - Generating optimized title for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2024/12/kf-S34a9e1fc7b5343cf9329a59d1b3c5b18a.webp
+2025-04-24 05:47:52,310 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2024/12/kf-S34a9e1fc7b5343cf9329a59d1b3c5b18a.webp
+2025-04-24 05:47:52,315 - INFO - Uploading image to OpenAI: /tmp/tmp9zg7_4_b.webp
+2025-04-24 05:47:52,855 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:47:53,067 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:47:53,465 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_6D2EKSdkQFAYmP7BVshyRoMB/messages "HTTP/1.1 200 OK"
+2025-04-24 05:47:54,571 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_6D2EKSdkQFAYmP7BVshyRoMB/runs "HTTP/1.1 200 OK"
+2025-04-24 05:47:54,806 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_6D2EKSdkQFAYmP7BVshyRoMB/runs/run_6QDvp3sVZmN28rrxkQjMVk3K "HTTP/1.1 200 OK"
+2025-04-24 05:47:57,050 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_6D2EKSdkQFAYmP7BVshyRoMB/runs/run_6QDvp3sVZmN28rrxkQjMVk3K "HTTP/1.1 200 OK"
+2025-04-24 05:47:59,325 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_6D2EKSdkQFAYmP7BVshyRoMB/runs/run_6QDvp3sVZmN28rrxkQjMVk3K "HTTP/1.1 200 OK"
+2025-04-24 05:47:59,451 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_6D2EKSdkQFAYmP7BVshyRoMB/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:47:59,452 - INFO - ===== RAW RESPONSE FROM TITLE ASSISTANT FOR PRODUCT 8251 =====
+2025-04-24 05:47:59,452 - INFO - {"seo_optimized_title": "Vibrant Star-Shaped Festival Sunglasses for Rave and Music Festivals" }
+2025-04-24 05:47:59,452 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:47:59,452 - INFO - {'seo_optimized_title': 'Vibrant Star-Shaped Festival Sunglasses for Rave and Music Festivals'}
+2025-04-24 05:47:59,452 - INFO - ================================================================================
+2025-04-24 05:47:59,842 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-UgtbFRK94JAZi9YX28iwJM "HTTP/1.1 200 OK"
+2025-04-24 05:47:59,849 - INFO - Generated title: Vibrant Star-Shaped Festival Sunglasses for Rave and Music Festivals
+2025-04-24 05:47:59,850 - INFO - Generated slug: vibrant-star-shaped-festival-sunglasses-for-rave-and-music-festivals
+2025-04-24 05:47:59,850 - INFO - Generated permalink: https://ggbe.groovygallerydesigns.com/product/vibrant-star-shaped-festival-sunglasses-for-rave-and-music-festivals/
+2025-04-24 05:47:59,850 - INFO - Generating optimized descriptions for title: Vibrant Star-Shaped Festival Sunglasses for Rave and Music Festivals
+2025-04-24 05:47:59,850 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2024/12/kf-S34a9e1fc7b5343cf9329a59d1b3c5b18a.webp
+2025-04-24 05:47:59,854 - INFO - Uploading image to OpenAI: /tmp/tmpkoks7g8q.webp
+2025-04-24 05:48:00,335 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:48:00,563 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:48:00,916 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_hRoI1Ca2p4AU90Fta9sE6W2W/messages "HTTP/1.1 200 OK"
+2025-04-24 05:48:02,036 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_hRoI1Ca2p4AU90Fta9sE6W2W/runs "HTTP/1.1 200 OK"
+2025-04-24 05:48:02,383 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_hRoI1Ca2p4AU90Fta9sE6W2W/runs/run_5FDQgJ8sSJZF3JJ4QacOJHuD "HTTP/1.1 200 OK"
+2025-04-24 05:48:04,629 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_hRoI1Ca2p4AU90Fta9sE6W2W/runs/run_5FDQgJ8sSJZF3JJ4QacOJHuD "HTTP/1.1 200 OK"
+2025-04-24 05:48:04,819 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_hRoI1Ca2p4AU90Fta9sE6W2W/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:48:04,820 - INFO - ===== RAW RESPONSE FROM DESCRIPTION ASSISTANT FOR PRODUCT 8251 =====
+2025-04-24 05:48:04,820 - INFO - {
+  "seo_optimized_short_description": "Vibrant star-shaped festival sunglasses perfect for rave, music festivals, and parties. Stylish, colorful, and eye-catching eyewear to elevate your festival look.",
+  "seo_optimized_long_description": "<p>Enjoy your festival experience with these <strong>vibrant star-shaped sunglasses</strong>, ideal for rave and music festivals, adding a fun and trendy touch to your outfit.</p>"
+}
+2025-04-24 05:48:04,820 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:48:04,820 - INFO - {'seo_optimized_short_description': 'Vibrant star-shaped festival sunglasses perfect for rave, music festivals, and parties. Stylish, colorful, and eye-catching eyewear to elevate your festival look.', 'seo_optimized_long_description': '<p>Enjoy your festival experience with these <strong>vibrant star-shaped sunglasses</strong>, ideal for rave and music festivals, adding a fun and trendy touch to your outfit.</p>'}
+2025-04-24 05:48:04,820 - INFO - ================================================================================
+2025-04-24 05:48:05,137 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-7Kc4qoahpp4VFRHNqRoMaS "HTTP/1.1 200 OK"
+2025-04-24 05:48:05,139 - INFO - Generated short description: Vibrant star-shaped festival sunglasses perfect for rave, music festivals, and parties. Stylish, colorful, and eye-catching eyewear to elevate your festival look.
+2025-04-24 05:48:05,139 - INFO - Generated long description: <p>Enjoy your festival experience with these <strong>vibrant star-shaped sunglasses</strong>, ideal for rave and music festivals, adding a fun and trendy touch to your outfit.</p>
+2025-04-24 05:48:05,139 - INFO - Generating optimized alt text for image: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2024/12/kf-S34a9e1fc7b5343cf9329a59d1b3c5b18a.webp
+2025-04-24 05:48:05,139 - INFO - Downloading image from URL: https://ggbe.groovygallerydesigns.com/wp-content/uploads/2024/12/kf-S34a9e1fc7b5343cf9329a59d1b3c5b18a.webp
+2025-04-24 05:48:05,143 - INFO - Uploading image to OpenAI: /tmp/tmpkbqa7huy.webp
+2025-04-24 05:48:05,933 - INFO - HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2025-04-24 05:48:06,614 - INFO - HTTP Request: POST https://api.openai.com/v1/threads "HTTP/1.1 200 OK"
+2025-04-24 05:48:07,047 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_rGdZgY3tfScKP7gyJ6PmkuzY/messages "HTTP/1.1 200 OK"
+2025-04-24 05:48:08,317 - INFO - HTTP Request: POST https://api.openai.com/v1/threads/thread_rGdZgY3tfScKP7gyJ6PmkuzY/runs "HTTP/1.1 200 OK"
+2025-04-24 05:48:08,547 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_rGdZgY3tfScKP7gyJ6PmkuzY/runs/run_7mIirnKsNdhIGIA2awM7Hkcr "HTTP/1.1 200 OK"
+2025-04-24 05:48:10,820 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_rGdZgY3tfScKP7gyJ6PmkuzY/runs/run_7mIirnKsNdhIGIA2awM7Hkcr "HTTP/1.1 200 OK"
+2025-04-24 05:48:13,132 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_rGdZgY3tfScKP7gyJ6PmkuzY/runs/run_7mIirnKsNdhIGIA2awM7Hkcr "HTTP/1.1 200 OK"
+2025-04-24 05:48:13,257 - INFO - HTTP Request: GET https://api.openai.com/v1/threads/thread_rGdZgY3tfScKP7gyJ6PmkuzY/messages?limit=1&order=desc "HTTP/1.1 200 OK"
+2025-04-24 05:48:13,258 - INFO - ===== RAW RESPONSE FROM ALT_TEXT ASSISTANT FOR PRODUCT 8251 =====
+2025-04-24 05:48:13,258 - INFO - {"seo_optimized_Alt_tag": "Colorful star-shaped festival sunglasses perfect for rave, music festivals, and parties, with vibrant, eye-catching design."}
+2025-04-24 05:48:13,258 - INFO - ===== PARSED RESULT =====
+2025-04-24 05:48:13,258 - INFO - {'seo_optimized_Alt_tag': 'Colorful star-shaped festival sunglasses perfect for rave, music festivals, and parties, with vibrant, eye-catching design.'}
+2025-04-24 05:48:13,258 - INFO - ================================================================================
+2025-04-24 05:48:13,694 - INFO - HTTP Request: DELETE https://api.openai.com/v1/files/file-JMQD8rpa8GiDe3ZcHEJu7q "HTTP/1.1 200 OK"
+2025-04-24 05:48:13,698 - INFO - Generated alt text: Colorful star-shaped festival sunglasses perfect for rave, music festivals, and parties, with vibrant, eye-catching design.
+2025-04-24 05:48:13,701 - INFO - Optimization complete. Saved to data/festival-rave-sunglasses-optimized.json
+2025-04-24 05:48:13,704 - INFO - Updated original file at data/festival-rave-sunglasses.json

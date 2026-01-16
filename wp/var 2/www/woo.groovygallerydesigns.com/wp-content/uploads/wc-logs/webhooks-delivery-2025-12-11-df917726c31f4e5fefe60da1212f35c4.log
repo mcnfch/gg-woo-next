@@ -1,0 +1,835 @@
+2025-12-11T20:51:08+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => ea158756e51555f7607e8a154ba68d4a
+            [Date] => Dec 11, 2025 @ 20:51
+            [URL] => https://dashboard.jetprintapp.com/wooapi/webhook/886/order/created
+            [Duration] => 0.51838
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/10.4.0 Hookshot (WordPress/6.9)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ggbe.groovygallerydesigns.com/
+                            [X-WC-Webhook-Topic] => order.created
+                            [X-WC-Webhook-Resource] => order
+                            [X-WC-Webhook-Event] => created
+                            [X-WC-Webhook-Signature] => 81XcXHDXgQuXhcjN4ryB0F8a97l+hZG2085TRn8xAjM=
+                            [X-WC-Webhook-ID] => 37
+                            [X-WC-Webhook-Delivery-ID] => ea158756e51555f7607e8a154ba68d4a
+                        )
+
+                )
+
+            [Body] => {\"code\":\"woocommerce_rest_invalid_shop_order_id\",\"message\":\"Invalid ID.\",\"data\":{\"status\":404}}
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [date] => Thu, 11 Dec 2025 20:51:08 GMT
+                                    [content-type] => application/json;charset=UTF-8
+                                    [server] => cloudflare
+                                    [report-to] => {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=pwycYkk3NKlM8KyVXO8YM4U3ihv5%2Fkid%2B9d73Nppwy4JuPRSsr6mbexYFF%2FFeoBo1p5xhqdhjkEdel2g6PwTDSnXNLWUBJ9%2B46CqD1x5yp7Dqmz1f%2BmT"}]}
+                                    [nel] => {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+                                    [vary] => Array
+                                        (
+                                            [0] => Origin
+                                            [1] => Access-Control-Request-Method
+                                            [2] => Access-Control-Request-Headers
+                                        )
+
+                                    [set-cookie] => SESSION=YTcxYTNiMDctZjQ2Ni00ZjI1LWFkMzctN2ViYWRhZWIzZmE5; Path=/; HttpOnly; SameSite=Lax
+                                    [cf-cache-status] => DYNAMIC
+                                    [content-encoding] => zstd
+                                    [cf-ray] => 9ac7dbb98d921377-ATL
+                                    [alt-svc] => h3=":443"; ma=86400
+                                )
+
+                        )
+
+                    [Body] => {"code":200,"msg":"success","requestId":"1999220428460843010"}
+                )
+
+        )
+
+)
+2025-12-11T20:51:10+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => 15233b83c00f333bc3536850712a6c88
+            [Date] => Dec 11, 2025 @ 20:51
+            [URL] => https://www.yoycol.com/api/store/webhook/woocommerce/order?storeId=45959
+            [Duration] => 1.07809
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/10.4.0 Hookshot (WordPress/6.9)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ggbe.groovygallerydesigns.com/
+                            [X-WC-Webhook-Topic] => order.created
+                            [X-WC-Webhook-Resource] => order
+                            [X-WC-Webhook-Event] => created
+                            [X-WC-Webhook-Signature] => St3yBAdTsGjVBGm48oam4VdoXB4phEwhA1IdtStmwOM=
+                            [X-WC-Webhook-ID] => 34
+                            [X-WC-Webhook-Delivery-ID] => 15233b83c00f333bc3536850712a6c88
+                        )
+
+                )
+
+            [Body] => {\"id\":13165,\"parent_id\":0,\"status\":\"processing\",\"currency\":\"USD\",\"version\":\"10.4.0\",\"prices_include_tax\":false,\"date_created\":\"2025-12-11T20:49:48\",\"date_modified\":\"2025-12-11T20:49:52\",\"discount_total\":\"0.00\",\"discount_tax\":\"0.00\",\"shipping_total\":\"0.00\",\"shipping_tax\":\"0.00\",\"cart_tax\":\"0.00\",\"total\":\"79.38\",\"total_tax\":\"0.00\",\"customer_id\":0,\"order_key\":\"wc_order_C56e7DCiRejem\",\"billing\":{\"first_name\":\"Theodore\",\"last_name\":\"Sutter\",\"company\":\"\",\"address_1\":\"14410 46th Ave N\",\"address_2\":\"\",\"city\":\"Minneapolis\",\"state\":\"MN\",\"postcode\":\"55446\",\"country\":\"US\",\"email\":\"thetsutter@yahoo.com\",\"phone\":\"\"},\"shipping\":{\"first_name\":\"Theodore\",\"last_name\":\"Sutter\",\"company\":\"\",\"address_1\":\"14410 46th Ave N\",\"address_2\":\"\",\"city\":\"Minneapolis\",\"state\":\"MN\",\"postcode\":\"55446\",\"country\":\"US\",\"phone\":\"\"},\"payment_method\":\"stripe\",\"payment_method_title\":\"Credit Card (Stripe)\",\"transaction_id\":\"\",\"customer_ip_address\":\"\",\"customer_user_agent\":\"\",\"created_via\":\"rest-api\",\"customer_note\":\"\",\"date_completed\":null,\"date_paid\":\"2025-12-11T20:49:49\",\"cart_hash\":\"\",\"number\":\"13165\",\"meta_data\":[{\"id\":2293,\"key\":\"cart_session_id\",\"value\":\"bc818709-21e5-4917-956d-b1d48af85213\"},{\"id\":2291,\"key\":\"stripe_payment_intent_id\",\"value\":\"pi_3SdGnyKjv4zJvSsv1eLH2nuj\"},{\"id\":2292,\"key\":\"stripe_session_id\",\"value\":\"cs_live_b17cDeWGRWGItwxNzwjACRHTtOx2e2681x878Gv59csDPI1VyeW3O14ESd\"}],\"line_items\":[{\"id\":540,\"name\":\"Men\'s Psychedelic Swirl Tie-Dye Festival Boots \\u2013 Ideal for Rave Adventures - US11 (EU45)\",\"product_id\":11626,\"variation_id\":11634,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"79.38\",\"subtotal_tax\":\"0.00\",\"total\":\"79.38\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5406,\"key\":\"size\",\"value\":\"US11 (EU45)\",\"display_key\":\"Size\",\"display_value\":\"US11 (EU45)\"}],\"sku\":\"YP7V033W-8\",\"global_unique_id\":\"\",\"price\":79.38,\"image\":{\"id\":11615,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/1723922190-1-cuakvdcM05-1.jpeg\"},\"parent_name\":\"Men\'s Psychedelic Swirl Tie-Dye Festival Boots \\u2013 Ideal for Rave Adventures\"}],\"tax_lines\":[],\"shipping_lines\":[],\"fee_lines\":[],\"coupon_lines\":[],\"refunds\":[],\"payment_url\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/order-pay\\/13165\\/?pay_for_order=true&key=wc_order_C56e7DCiRejem\",\"is_editable\":false,\"needs_payment\":false,\"needs_processing\":true,\"date_created_gmt\":\"2025-12-11T20:49:48\",\"date_modified_gmt\":\"2025-12-11T20:49:52\",\"date_completed_gmt\":null,\"date_paid_gmt\":\"2025-12-11T20:49:49\",\"currency_symbol\":\"$\",\"_links\":{\"self\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\\/13165\",\"targetHints\":{\"allow\":[\"GET\",\"POST\",\"PUT\",\"PATCH\",\"DELETE\"]}}],\"collection\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\"}],\"email_templates\":[{\"embeddable\":true,\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\\/13165\\/actions\\/email_templates\"}]}}
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [date] => Thu, 11 Dec 2025 20:51:10 GMT
+                                    [content-length] => 0
+                                    [set-cookie] => acw_tc=1a16d6fe17654862700347242e6ea9206d7399a8b7e3cf90bdefc8538e827a;path=/;HttpOnly;Max-Age=1800
+                                    [vary] => Array
+                                        (
+                                            [0] => Origin
+                                            [1] => Access-Control-Request-Method
+                                            [2] => Access-Control-Request-Headers
+                                        )
+
+                                    [x-request-id] => b882e2dc88fe4b6dbb9ff61dbf6d482c
+                                    [x-trace-id] => 7332a1a58a4a49cf8772528b27dea9b6
+                                    [access-control-allow-origin] => *
+                                    [access-control-allow-headers] => User-Agent,Origin,Cache-Control,Content-type,Date,Server,withCredentials,AccessToken,username,offlineticket,Authorization
+                                    [access-control-allow-credentials] => true
+                                    [access-control-allow-methods] => GET, POST, PUT, DELETE, OPTIONS, HEAD
+                                )
+
+                        )
+
+                    [Body] => 
+                )
+
+        )
+
+)
+2025-12-11T20:51:10+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => a439b4f8e3abbc6809a0212a118c6f1b
+            [Date] => Dec 11, 2025 @ 20:51
+            [URL] => https://ff.spreadconnect.app/fulfillment/woo-commerce/webhook/order-created?pointOfSaleId=772803
+            [Duration] => 0.26631
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/10.4.0 Hookshot (WordPress/6.9)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ggbe.groovygallerydesigns.com/
+                            [X-WC-Webhook-Topic] => order.created
+                            [X-WC-Webhook-Resource] => order
+                            [X-WC-Webhook-Event] => created
+                            [X-WC-Webhook-Signature] => g3AofGif1wLByHietXLY2JLwpjWHd/ssgSE7gUSD0wQ=
+                            [X-WC-Webhook-ID] => 25
+                            [X-WC-Webhook-Delivery-ID] => a439b4f8e3abbc6809a0212a118c6f1b
+                        )
+
+                )
+
+            [Body] => {\"id\":13165,\"parent_id\":0,\"status\":\"processing\",\"currency\":\"USD\",\"version\":\"10.4.0\",\"prices_include_tax\":false,\"date_created\":\"2025-12-11T20:49:48\",\"date_modified\":\"2025-12-11T20:49:52\",\"discount_total\":\"0.00\",\"discount_tax\":\"0.00\",\"shipping_total\":\"0.00\",\"shipping_tax\":\"0.00\",\"cart_tax\":\"0.00\",\"total\":\"79.38\",\"total_tax\":\"0.00\",\"customer_id\":0,\"order_key\":\"wc_order_C56e7DCiRejem\",\"billing\":{\"first_name\":\"Theodore\",\"last_name\":\"Sutter\",\"company\":\"\",\"address_1\":\"14410 46th Ave N\",\"address_2\":\"\",\"city\":\"Minneapolis\",\"state\":\"MN\",\"postcode\":\"55446\",\"country\":\"US\",\"email\":\"thetsutter@yahoo.com\",\"phone\":\"\"},\"shipping\":{\"first_name\":\"Theodore\",\"last_name\":\"Sutter\",\"company\":\"\",\"address_1\":\"14410 46th Ave N\",\"address_2\":\"\",\"city\":\"Minneapolis\",\"state\":\"MN\",\"postcode\":\"55446\",\"country\":\"US\",\"phone\":\"\"},\"payment_method\":\"stripe\",\"payment_method_title\":\"Credit Card (Stripe)\",\"transaction_id\":\"\",\"customer_ip_address\":\"\",\"customer_user_agent\":\"\",\"created_via\":\"rest-api\",\"customer_note\":\"\",\"date_completed\":null,\"date_paid\":\"2025-12-11T20:49:49\",\"cart_hash\":\"\",\"number\":\"13165\",\"meta_data\":[{\"id\":2293,\"key\":\"cart_session_id\",\"value\":\"bc818709-21e5-4917-956d-b1d48af85213\"},{\"id\":2291,\"key\":\"stripe_payment_intent_id\",\"value\":\"pi_3SdGnyKjv4zJvSsv1eLH2nuj\"},{\"id\":2292,\"key\":\"stripe_session_id\",\"value\":\"cs_live_b17cDeWGRWGItwxNzwjACRHTtOx2e2681x878Gv59csDPI1VyeW3O14ESd\"}],\"line_items\":[{\"id\":540,\"name\":\"Men\'s Psychedelic Swirl Tie-Dye Festival Boots \\u2013 Ideal for Rave Adventures - US11 (EU45)\",\"product_id\":11626,\"variation_id\":11634,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"79.38\",\"subtotal_tax\":\"0.00\",\"total\":\"79.38\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5406,\"key\":\"size\",\"value\":\"US11 (EU45)\",\"display_key\":\"Size\",\"display_value\":\"US11 (EU45)\"}],\"sku\":\"YP7V033W-8\",\"global_unique_id\":\"\",\"price\":79.38,\"image\":{\"id\":11615,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/1723922190-1-cuakvdcM05-1.jpeg\"},\"parent_name\":\"Men\'s Psychedelic Swirl Tie-Dye Festival Boots \\u2013 Ideal for Rave Adventures\"}],\"tax_lines\":[],\"shipping_lines\":[],\"fee_lines\":[],\"coupon_lines\":[],\"refunds\":[],\"payment_url\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/order-pay\\/13165\\/?pay_for_order=true&key=wc_order_C56e7DCiRejem\",\"is_editable\":false,\"needs_payment\":false,\"needs_processing\":true,\"date_created_gmt\":\"2025-12-11T20:49:48\",\"date_modified_gmt\":\"2025-12-11T20:49:52\",\"date_completed_gmt\":null,\"date_paid_gmt\":\"2025-12-11T20:49:49\",\"currency_symbol\":\"$\",\"_links\":{\"self\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\\/13165\",\"targetHints\":{\"allow\":[\"GET\",\"POST\",\"PUT\",\"PATCH\",\"DELETE\"]}}],\"collection\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\"}],\"email_templates\":[{\"embeddable\":true,\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\\/13165\\/actions\\/email_templates\"}]}}
+            [Response] => Array
+                (
+                    [Code] => 202
+                    [Message] => Accepted
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [content-length] => 0
+                                    [strict-transport-security] => max-age=31536000 ; includeSubDomains
+                                    [server] => haproxy
+                                    [expires] => 0
+                                    [accept-ranges] => bytes
+                                    [x-xss-protection] => 1; mode=block
+                                    [pragma] => no-cache
+                                    [x-frame-options] => DENY
+                                    [x-content-type-options] => nosniff
+                                    [via] => 1.1 varnish, 1.1 varnish, 1.1 varnish
+                                    [cache-control] => no-cache, no-store, max-age=0, must-revalidate
+                                    [date] => Thu, 11 Dec 2025 20:51:10 GMT
+                                    [x-served-by] => cache-dfw-kdfw8210168-DFW, cache-dfw-kdfw8210130-DFW, cache-pdk-kfty8610082-PDK
+                                    [x-cache] => MISS, MISS, MISS
+                                    [x-cache-hits] => 0, 0, 0
+                                    [x-timer] => S1765486270.394802,VS0,VE106
+                                    [vary] => Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+                                    [x-trace-id] => be6f84774176853e6b10010af8b13189
+                                )
+
+                        )
+
+                    [Body] => 
+                )
+
+        )
+
+)
+2025-12-11T20:51:10+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => 8cf68ac77fc22a9544001c26362b6e5d
+            [Date] => Dec 11, 2025 @ 20:51
+            [URL] => https://dashboard.jetprintapp.com/wooapi/webhook/886/order/updated
+            [Duration] => 0.31716
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/10.4.0 Hookshot (WordPress/6.9)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ggbe.groovygallerydesigns.com/
+                            [X-WC-Webhook-Topic] => order.updated
+                            [X-WC-Webhook-Resource] => order
+                            [X-WC-Webhook-Event] => updated
+                            [X-WC-Webhook-Signature] => 81XcXHDXgQuXhcjN4ryB0F8a97l+hZG2085TRn8xAjM=
+                            [X-WC-Webhook-ID] => 38
+                            [X-WC-Webhook-Delivery-ID] => 8cf68ac77fc22a9544001c26362b6e5d
+                        )
+
+                )
+
+            [Body] => {\"code\":\"woocommerce_rest_invalid_shop_order_id\",\"message\":\"Invalid ID.\",\"data\":{\"status\":404}}
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [date] => Thu, 11 Dec 2025 20:51:10 GMT
+                                    [content-type] => application/json;charset=UTF-8
+                                    [server] => cloudflare
+                                    [report-to] => {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=3zOawBajcsrOFVkEsghbQ3jrdzbb1IDuV0%2FsfjbltLuJb3iQe93Ee2SzXfirqgZM5H6oEr1oWF%2FmZ70axQgY01K3vRQDfFHadtkSqxw85r%2Bob7V9Rkfo7Rg%3D"}]}
+                                    [nel] => {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+                                    [vary] => Array
+                                        (
+                                            [0] => Origin
+                                            [1] => Access-Control-Request-Method
+                                            [2] => Access-Control-Request-Headers
+                                        )
+
+                                    [set-cookie] => SESSION=Nzg4OGNhYWQtZjZhZS00ZmE2LTgwYjAtZjA5YmQ5YmU3MDlk; Path=/; HttpOnly; SameSite=Lax
+                                    [cf-cache-status] => DYNAMIC
+                                    [content-encoding] => zstd
+                                    [cf-ray] => 9ac7dbc838f82080-ATL
+                                    [alt-svc] => h3=":443"; ma=86400
+                                )
+
+                        )
+
+                    [Body] => {"code":200,"msg":"success","requestId":"1999220438287482882"}
+                )
+
+        )
+
+)
+2025-12-11T20:51:12+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => 878ff9cd8868bdff50b10e4763ee573a
+            [Date] => Dec 11, 2025 @ 20:51
+            [URL] => https://www.yoycol.com/api/store/webhook/woocommerce/order?storeId=45959
+            [Duration] => 0.96631
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/10.4.0 Hookshot (WordPress/6.9)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ggbe.groovygallerydesigns.com/
+                            [X-WC-Webhook-Topic] => order.updated
+                            [X-WC-Webhook-Resource] => order
+                            [X-WC-Webhook-Event] => updated
+                            [X-WC-Webhook-Signature] => St3yBAdTsGjVBGm48oam4VdoXB4phEwhA1IdtStmwOM=
+                            [X-WC-Webhook-ID] => 35
+                            [X-WC-Webhook-Delivery-ID] => 878ff9cd8868bdff50b10e4763ee573a
+                        )
+
+                )
+
+            [Body] => {\"id\":13165,\"parent_id\":0,\"status\":\"processing\",\"currency\":\"USD\",\"version\":\"10.4.0\",\"prices_include_tax\":false,\"date_created\":\"2025-12-11T20:49:48\",\"date_modified\":\"2025-12-11T20:49:52\",\"discount_total\":\"0.00\",\"discount_tax\":\"0.00\",\"shipping_total\":\"0.00\",\"shipping_tax\":\"0.00\",\"cart_tax\":\"0.00\",\"total\":\"79.38\",\"total_tax\":\"0.00\",\"customer_id\":0,\"order_key\":\"wc_order_C56e7DCiRejem\",\"billing\":{\"first_name\":\"Theodore\",\"last_name\":\"Sutter\",\"company\":\"\",\"address_1\":\"14410 46th Ave N\",\"address_2\":\"\",\"city\":\"Minneapolis\",\"state\":\"MN\",\"postcode\":\"55446\",\"country\":\"US\",\"email\":\"thetsutter@yahoo.com\",\"phone\":\"\"},\"shipping\":{\"first_name\":\"Theodore\",\"last_name\":\"Sutter\",\"company\":\"\",\"address_1\":\"14410 46th Ave N\",\"address_2\":\"\",\"city\":\"Minneapolis\",\"state\":\"MN\",\"postcode\":\"55446\",\"country\":\"US\",\"phone\":\"\"},\"payment_method\":\"stripe\",\"payment_method_title\":\"Credit Card (Stripe)\",\"transaction_id\":\"\",\"customer_ip_address\":\"\",\"customer_user_agent\":\"\",\"created_via\":\"rest-api\",\"customer_note\":\"\",\"date_completed\":null,\"date_paid\":\"2025-12-11T20:49:49\",\"cart_hash\":\"\",\"number\":\"13165\",\"meta_data\":[{\"id\":2293,\"key\":\"cart_session_id\",\"value\":\"bc818709-21e5-4917-956d-b1d48af85213\"},{\"id\":2291,\"key\":\"stripe_payment_intent_id\",\"value\":\"pi_3SdGnyKjv4zJvSsv1eLH2nuj\"},{\"id\":2292,\"key\":\"stripe_session_id\",\"value\":\"cs_live_b17cDeWGRWGItwxNzwjACRHTtOx2e2681x878Gv59csDPI1VyeW3O14ESd\"}],\"line_items\":[{\"id\":540,\"name\":\"Men\'s Psychedelic Swirl Tie-Dye Festival Boots \\u2013 Ideal for Rave Adventures - US11 (EU45)\",\"product_id\":11626,\"variation_id\":11634,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"79.38\",\"subtotal_tax\":\"0.00\",\"total\":\"79.38\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5406,\"key\":\"size\",\"value\":\"US11 (EU45)\",\"display_key\":\"Size\",\"display_value\":\"US11 (EU45)\"}],\"sku\":\"YP7V033W-8\",\"global_unique_id\":\"\",\"price\":79.38,\"image\":{\"id\":11615,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/1723922190-1-cuakvdcM05-1.jpeg\"},\"parent_name\":\"Men\'s Psychedelic Swirl Tie-Dye Festival Boots \\u2013 Ideal for Rave Adventures\"}],\"tax_lines\":[],\"shipping_lines\":[],\"fee_lines\":[],\"coupon_lines\":[],\"refunds\":[],\"payment_url\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/order-pay\\/13165\\/?pay_for_order=true&key=wc_order_C56e7DCiRejem\",\"is_editable\":false,\"needs_payment\":false,\"needs_processing\":true,\"date_created_gmt\":\"2025-12-11T20:49:48\",\"date_modified_gmt\":\"2025-12-11T20:49:52\",\"date_completed_gmt\":null,\"date_paid_gmt\":\"2025-12-11T20:49:49\",\"currency_symbol\":\"$\",\"_links\":{\"self\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\\/13165\",\"targetHints\":{\"allow\":[\"GET\",\"POST\",\"PUT\",\"PATCH\",\"DELETE\"]}}],\"collection\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\"}],\"email_templates\":[{\"embeddable\":true,\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\\/13165\\/actions\\/email_templates\"}]}}
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [date] => Thu, 11 Dec 2025 20:51:11 GMT
+                                    [content-length] => 0
+                                    [set-cookie] => acw_tc=1a16d6fe17654862719615600e6ec3f2ceb510644c4571d00f2b4b5fa345f0;path=/;HttpOnly;Max-Age=1800
+                                    [vary] => Array
+                                        (
+                                            [0] => Origin
+                                            [1] => Access-Control-Request-Method
+                                            [2] => Access-Control-Request-Headers
+                                        )
+
+                                    [x-request-id] => 04a68cbe85f845a2873d2292bc55694f
+                                    [x-trace-id] => 13773cdaf4c142a6ac9b6ce6663b5828
+                                    [access-control-allow-origin] => *
+                                    [access-control-allow-headers] => User-Agent,Origin,Cache-Control,Content-type,Date,Server,withCredentials,AccessToken,username,offlineticket,Authorization
+                                    [access-control-allow-credentials] => true
+                                    [access-control-allow-methods] => GET, POST, PUT, DELETE, OPTIONS, HEAD
+                                )
+
+                        )
+
+                    [Body] => 
+                )
+
+        )
+
+)
+2025-12-11T20:51:12+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => a4c5ccd0e952683e24f1946ff774a43a
+            [Date] => Dec 11, 2025 @ 20:51
+            [URL] => https://i.popcustoms.com/api/v1/stores/25636/webhooks/orders
+            [Duration] => 0.75418
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/10.4.0 Hookshot (WordPress/6.9)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ggbe.groovygallerydesigns.com/
+                            [X-WC-Webhook-Topic] => order.updated
+                            [X-WC-Webhook-Resource] => order
+                            [X-WC-Webhook-Event] => updated
+                            [X-WC-Webhook-Signature] => T9sbGMFTE1V63r3OADjumnMXZkhRfw67gThVIwsplfM=
+                            [X-WC-Webhook-ID] => 30
+                            [X-WC-Webhook-Delivery-ID] => a4c5ccd0e952683e24f1946ff774a43a
+                        )
+
+                )
+
+            [Body] => {\"id\":13165,\"parent_id\":0,\"status\":\"processing\",\"currency\":\"USD\",\"version\":\"10.4.0\",\"prices_include_tax\":false,\"date_created\":\"2025-12-11T20:49:48\",\"date_modified\":\"2025-12-11T20:49:52\",\"discount_total\":\"0.00\",\"discount_tax\":\"0.00\",\"shipping_total\":\"0.00\",\"shipping_tax\":\"0.00\",\"cart_tax\":\"0.00\",\"total\":\"79.38\",\"total_tax\":\"0.00\",\"customer_id\":0,\"order_key\":\"wc_order_C56e7DCiRejem\",\"billing\":{\"first_name\":\"Theodore\",\"last_name\":\"Sutter\",\"company\":\"\",\"address_1\":\"14410 46th Ave N\",\"address_2\":\"\",\"city\":\"Minneapolis\",\"state\":\"MN\",\"postcode\":\"55446\",\"country\":\"US\",\"email\":\"thetsutter@yahoo.com\",\"phone\":\"\"},\"shipping\":{\"first_name\":\"Theodore\",\"last_name\":\"Sutter\",\"company\":\"\",\"address_1\":\"14410 46th Ave N\",\"address_2\":\"\",\"city\":\"Minneapolis\",\"state\":\"MN\",\"postcode\":\"55446\",\"country\":\"US\",\"phone\":\"\"},\"payment_method\":\"stripe\",\"payment_method_title\":\"Credit Card (Stripe)\",\"transaction_id\":\"\",\"customer_ip_address\":\"\",\"customer_user_agent\":\"\",\"created_via\":\"rest-api\",\"customer_note\":\"\",\"date_completed\":null,\"date_paid\":\"2025-12-11T20:49:49\",\"cart_hash\":\"\",\"number\":\"13165\",\"meta_data\":[{\"id\":2293,\"key\":\"cart_session_id\",\"value\":\"bc818709-21e5-4917-956d-b1d48af85213\"},{\"id\":2291,\"key\":\"stripe_payment_intent_id\",\"value\":\"pi_3SdGnyKjv4zJvSsv1eLH2nuj\"},{\"id\":2292,\"key\":\"stripe_session_id\",\"value\":\"cs_live_b17cDeWGRWGItwxNzwjACRHTtOx2e2681x878Gv59csDPI1VyeW3O14ESd\"}],\"line_items\":[{\"id\":540,\"name\":\"Men\'s Psychedelic Swirl Tie-Dye Festival Boots \\u2013 Ideal for Rave Adventures - US11 (EU45)\",\"product_id\":11626,\"variation_id\":11634,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"79.38\",\"subtotal_tax\":\"0.00\",\"total\":\"79.38\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5406,\"key\":\"size\",\"value\":\"US11 (EU45)\",\"display_key\":\"Size\",\"display_value\":\"US11 (EU45)\"}],\"sku\":\"YP7V033W-8\",\"global_unique_id\":\"\",\"price\":79.38,\"image\":{\"id\":11615,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/1723922190-1-cuakvdcM05-1.jpeg\"},\"parent_name\":\"Men\'s Psychedelic Swirl Tie-Dye Festival Boots \\u2013 Ideal for Rave Adventures\"}],\"tax_lines\":[],\"shipping_lines\":[],\"fee_lines\":[],\"coupon_lines\":[],\"refunds\":[],\"payment_url\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/order-pay\\/13165\\/?pay_for_order=true&key=wc_order_C56e7DCiRejem\",\"is_editable\":false,\"needs_payment\":false,\"needs_processing\":true,\"date_created_gmt\":\"2025-12-11T20:49:48\",\"date_modified_gmt\":\"2025-12-11T20:49:52\",\"date_completed_gmt\":null,\"date_paid_gmt\":\"2025-12-11T20:49:49\",\"currency_symbol\":\"$\",\"_links\":{\"self\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\\/13165\",\"targetHints\":{\"allow\":[\"GET\",\"POST\",\"PUT\",\"PATCH\",\"DELETE\"]}}],\"collection\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\"}],\"email_templates\":[{\"embeddable\":true,\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\\/13165\\/actions\\/email_templates\"}]}}
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [server] => nginx
+                                    [content-type] => application/json
+                                    [vary] => Accept-Encoding
+                                    [cache-control] => no-cache, private
+                                    [date] => Thu, 11 Dec 2025 20:51:12 GMT
+                                    [x-execution-time] => 48ms
+                                    [access-control-allow-origin] => *
+                                    [access-control-expose-headers] => *
+                                    [x-total-execution-time] => 57ms
+                                    [x-bootstrap-time] => 8ms
+                                    [x-telescope-uuid] => a091ee37-10bc-476e-858c-5a7fabd3c311
+                                    [x-robots-tag] => noindex, nofollow, nosnippet, noarchive
+                                    [strict-transport-security] => max-age=31536000; includeSubdomains; preload
+                                    [x-content-type-options] => nosniff
+                                    [x-frame-options] => Deny
+                                    [content-encoding] => gzip
+                                )
+
+                        )
+
+                    [Body] => {"data":[]}
+                )
+
+        )
+
+)
+2025-12-11T20:51:13+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => f1b95e7dbab8ee895c0c00d8a1dda01b
+            [Date] => Dec 11, 2025 @ 20:51
+            [URL] => https://ff.spreadconnect.app/fulfillment/woo-commerce/webhook/order-updated?pointOfSaleId=772803
+            [Duration] => 0.28861
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/10.4.0 Hookshot (WordPress/6.9)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ggbe.groovygallerydesigns.com/
+                            [X-WC-Webhook-Topic] => order.updated
+                            [X-WC-Webhook-Resource] => order
+                            [X-WC-Webhook-Event] => updated
+                            [X-WC-Webhook-Signature] => g3AofGif1wLByHietXLY2JLwpjWHd/ssgSE7gUSD0wQ=
+                            [X-WC-Webhook-ID] => 26
+                            [X-WC-Webhook-Delivery-ID] => f1b95e7dbab8ee895c0c00d8a1dda01b
+                        )
+
+                )
+
+            [Body] => {\"id\":13165,\"parent_id\":0,\"status\":\"processing\",\"currency\":\"USD\",\"version\":\"10.4.0\",\"prices_include_tax\":false,\"date_created\":\"2025-12-11T20:49:48\",\"date_modified\":\"2025-12-11T20:49:52\",\"discount_total\":\"0.00\",\"discount_tax\":\"0.00\",\"shipping_total\":\"0.00\",\"shipping_tax\":\"0.00\",\"cart_tax\":\"0.00\",\"total\":\"79.38\",\"total_tax\":\"0.00\",\"customer_id\":0,\"order_key\":\"wc_order_C56e7DCiRejem\",\"billing\":{\"first_name\":\"Theodore\",\"last_name\":\"Sutter\",\"company\":\"\",\"address_1\":\"14410 46th Ave N\",\"address_2\":\"\",\"city\":\"Minneapolis\",\"state\":\"MN\",\"postcode\":\"55446\",\"country\":\"US\",\"email\":\"thetsutter@yahoo.com\",\"phone\":\"\"},\"shipping\":{\"first_name\":\"Theodore\",\"last_name\":\"Sutter\",\"company\":\"\",\"address_1\":\"14410 46th Ave N\",\"address_2\":\"\",\"city\":\"Minneapolis\",\"state\":\"MN\",\"postcode\":\"55446\",\"country\":\"US\",\"phone\":\"\"},\"payment_method\":\"stripe\",\"payment_method_title\":\"Credit Card (Stripe)\",\"transaction_id\":\"\",\"customer_ip_address\":\"\",\"customer_user_agent\":\"\",\"created_via\":\"rest-api\",\"customer_note\":\"\",\"date_completed\":null,\"date_paid\":\"2025-12-11T20:49:49\",\"cart_hash\":\"\",\"number\":\"13165\",\"meta_data\":[{\"id\":2293,\"key\":\"cart_session_id\",\"value\":\"bc818709-21e5-4917-956d-b1d48af85213\"},{\"id\":2291,\"key\":\"stripe_payment_intent_id\",\"value\":\"pi_3SdGnyKjv4zJvSsv1eLH2nuj\"},{\"id\":2292,\"key\":\"stripe_session_id\",\"value\":\"cs_live_b17cDeWGRWGItwxNzwjACRHTtOx2e2681x878Gv59csDPI1VyeW3O14ESd\"}],\"line_items\":[{\"id\":540,\"name\":\"Men\'s Psychedelic Swirl Tie-Dye Festival Boots \\u2013 Ideal for Rave Adventures - US11 (EU45)\",\"product_id\":11626,\"variation_id\":11634,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"79.38\",\"subtotal_tax\":\"0.00\",\"total\":\"79.38\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5406,\"key\":\"size\",\"value\":\"US11 (EU45)\",\"display_key\":\"Size\",\"display_value\":\"US11 (EU45)\"}],\"sku\":\"YP7V033W-8\",\"global_unique_id\":\"\",\"price\":79.38,\"image\":{\"id\":11615,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/1723922190-1-cuakvdcM05-1.jpeg\"},\"parent_name\":\"Men\'s Psychedelic Swirl Tie-Dye Festival Boots \\u2013 Ideal for Rave Adventures\"}],\"tax_lines\":[],\"shipping_lines\":[],\"fee_lines\":[],\"coupon_lines\":[],\"refunds\":[],\"payment_url\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/order-pay\\/13165\\/?pay_for_order=true&key=wc_order_C56e7DCiRejem\",\"is_editable\":false,\"needs_payment\":false,\"needs_processing\":true,\"date_created_gmt\":\"2025-12-11T20:49:48\",\"date_modified_gmt\":\"2025-12-11T20:49:52\",\"date_completed_gmt\":null,\"date_paid_gmt\":\"2025-12-11T20:49:49\",\"currency_symbol\":\"$\",\"_links\":{\"self\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\\/13165\",\"targetHints\":{\"allow\":[\"GET\",\"POST\",\"PUT\",\"PATCH\",\"DELETE\"]}}],\"collection\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\"}],\"email_templates\":[{\"embeddable\":true,\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\\/13165\\/actions\\/email_templates\"}]}}
+            [Response] => Array
+                (
+                    [Code] => 202
+                    [Message] => Accepted
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [content-length] => 0
+                                    [strict-transport-security] => max-age=31536000 ; includeSubDomains
+                                    [server] => haproxy
+                                    [expires] => 0
+                                    [accept-ranges] => bytes
+                                    [x-xss-protection] => 1; mode=block
+                                    [pragma] => no-cache
+                                    [x-frame-options] => DENY
+                                    [x-content-type-options] => nosniff
+                                    [via] => 1.1 varnish, 1.1 varnish, 1.1 varnish
+                                    [cache-control] => no-cache, no-store, max-age=0, must-revalidate
+                                    [date] => Thu, 11 Dec 2025 20:51:13 GMT
+                                    [x-served-by] => cache-dfw-kdfw8210067-DFW, cache-dfw-kdfw8210142-DFW, cache-pdk-kfty8610075-PDK
+                                    [x-cache] => MISS, MISS, MISS
+                                    [x-cache-hits] => 0, 0, 0
+                                    [x-timer] => S1765486273.181911,VS0,VE108
+                                    [vary] => Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+                                    [x-trace-id] => 792aef893f2802545e2798c3af7813c8
+                                )
+
+                        )
+
+                    [Body] => 
+                )
+
+        )
+
+)
+2025-12-11T20:51:13+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => 89cd6f9338ffefc8d8d978bcaa797cb3
+            [Date] => Dec 11, 2025 @ 20:51
+            [URL] => https://i.popcustoms.com/api/v1/stores/24780/webhooks/orders
+            [Duration] => 0.46789
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/10.4.0 Hookshot (WordPress/6.9)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ggbe.groovygallerydesigns.com/
+                            [X-WC-Webhook-Topic] => order.updated
+                            [X-WC-Webhook-Resource] => order
+                            [X-WC-Webhook-Event] => updated
+                            [X-WC-Webhook-Signature] => VDA9CPv+WXukqIM+rKdPvChE4P5atfXqeP+dzjaz+f8=
+                            [X-WC-Webhook-ID] => 10
+                            [X-WC-Webhook-Delivery-ID] => 89cd6f9338ffefc8d8d978bcaa797cb3
+                        )
+
+                )
+
+            [Body] => {\"id\":13165,\"parent_id\":0,\"status\":\"processing\",\"currency\":\"USD\",\"version\":\"10.4.0\",\"prices_include_tax\":false,\"date_created\":\"2025-12-11T20:49:48\",\"date_modified\":\"2025-12-11T20:49:52\",\"discount_total\":\"0.00\",\"discount_tax\":\"0.00\",\"shipping_total\":\"0.00\",\"shipping_tax\":\"0.00\",\"cart_tax\":\"0.00\",\"total\":\"79.38\",\"total_tax\":\"0.00\",\"customer_id\":0,\"order_key\":\"wc_order_C56e7DCiRejem\",\"billing\":{\"first_name\":\"Theodore\",\"last_name\":\"Sutter\",\"company\":\"\",\"address_1\":\"14410 46th Ave N\",\"address_2\":\"\",\"city\":\"Minneapolis\",\"state\":\"MN\",\"postcode\":\"55446\",\"country\":\"US\",\"email\":\"thetsutter@yahoo.com\",\"phone\":\"\"},\"shipping\":{\"first_name\":\"Theodore\",\"last_name\":\"Sutter\",\"company\":\"\",\"address_1\":\"14410 46th Ave N\",\"address_2\":\"\",\"city\":\"Minneapolis\",\"state\":\"MN\",\"postcode\":\"55446\",\"country\":\"US\",\"phone\":\"\"},\"payment_method\":\"stripe\",\"payment_method_title\":\"Credit Card (Stripe)\",\"transaction_id\":\"\",\"customer_ip_address\":\"\",\"customer_user_agent\":\"\",\"created_via\":\"rest-api\",\"customer_note\":\"\",\"date_completed\":null,\"date_paid\":\"2025-12-11T20:49:49\",\"cart_hash\":\"\",\"number\":\"13165\",\"meta_data\":[{\"id\":2293,\"key\":\"cart_session_id\",\"value\":\"bc818709-21e5-4917-956d-b1d48af85213\"},{\"id\":2291,\"key\":\"stripe_payment_intent_id\",\"value\":\"pi_3SdGnyKjv4zJvSsv1eLH2nuj\"},{\"id\":2292,\"key\":\"stripe_session_id\",\"value\":\"cs_live_b17cDeWGRWGItwxNzwjACRHTtOx2e2681x878Gv59csDPI1VyeW3O14ESd\"}],\"line_items\":[{\"id\":540,\"name\":\"Men\'s Psychedelic Swirl Tie-Dye Festival Boots \\u2013 Ideal for Rave Adventures - US11 (EU45)\",\"product_id\":11626,\"variation_id\":11634,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"79.38\",\"subtotal_tax\":\"0.00\",\"total\":\"79.38\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5406,\"key\":\"size\",\"value\":\"US11 (EU45)\",\"display_key\":\"Size\",\"display_value\":\"US11 (EU45)\"}],\"sku\":\"YP7V033W-8\",\"global_unique_id\":\"\",\"price\":79.38,\"image\":{\"id\":11615,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/1723922190-1-cuakvdcM05-1.jpeg\"},\"parent_name\":\"Men\'s Psychedelic Swirl Tie-Dye Festival Boots \\u2013 Ideal for Rave Adventures\"}],\"tax_lines\":[],\"shipping_lines\":[],\"fee_lines\":[],\"coupon_lines\":[],\"refunds\":[],\"payment_url\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/order-pay\\/13165\\/?pay_for_order=true&key=wc_order_C56e7DCiRejem\",\"is_editable\":false,\"needs_payment\":false,\"needs_processing\":true,\"date_created_gmt\":\"2025-12-11T20:49:48\",\"date_modified_gmt\":\"2025-12-11T20:49:52\",\"date_completed_gmt\":null,\"date_paid_gmt\":\"2025-12-11T20:49:49\",\"currency_symbol\":\"$\",\"_links\":{\"self\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\\/13165\",\"targetHints\":{\"allow\":[\"GET\",\"POST\",\"PUT\",\"PATCH\",\"DELETE\"]}}],\"collection\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\"}],\"email_templates\":[{\"embeddable\":true,\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\\/13165\\/actions\\/email_templates\"}]}}
+            [Response] => Array
+                (
+                    [Code] => 302
+                    [Message] => Found
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [server] => nginx
+                                    [content-type] => text/html; charset=utf-8
+                                    [cache-control] => no-cache, private
+                                    [date] => Thu, 11 Dec 2025 20:51:13 GMT
+                                    [location] => https://i.popcustoms.com
+                                    [access-control-allow-origin] => *
+                                    [access-control-expose-headers] => *
+                                    [x-total-execution-time] => 12ms
+                                    [x-bootstrap-time] => 7ms
+                                    [x-telescope-uuid] => a091ee38-7d55-4f8b-a7fa-c91c21738a8c
+                                    [x-robots-tag] => noindex, nofollow, nosnippet, noarchive
+                                    [strict-transport-security] => max-age=31536000; includeSubdomains; preload
+                                    [x-content-type-options] => nosniff
+                                    [x-frame-options] => Deny
+                                )
+
+                        )
+
+                    [Body] => <!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="refresh" content="0;url='https://i.popcustoms.com'" />
+
+        <title>Redirecting to https://i.popcustoms.com</title>
+    </head>
+    <body>
+        Redirecting to <a href="https://i.popcustoms.com">https://i.popcustoms.com</a>.
+    </body>
+</html>
+                )
+
+        )
+
+)
+2025-12-11T20:51:14+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => de37961bfea479fdbeb944890218014c
+            [Date] => Dec 11, 2025 @ 20:51
+            [URL] => https://i.popcustoms.com/api/v1/stores/24085/webhooks/orders
+            [Duration] => 0.49728
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/10.4.0 Hookshot (WordPress/6.9)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ggbe.groovygallerydesigns.com/
+                            [X-WC-Webhook-Topic] => order.updated
+                            [X-WC-Webhook-Resource] => order
+                            [X-WC-Webhook-Event] => updated
+                            [X-WC-Webhook-Signature] => jb60KaVQnr4FcwXnoYQYRffINPWuaF1lUzJEa8GNdGg=
+                            [X-WC-Webhook-ID] => 3
+                            [X-WC-Webhook-Delivery-ID] => de37961bfea479fdbeb944890218014c
+                        )
+
+                )
+
+            [Body] => {\"id\":13165,\"parent_id\":0,\"status\":\"processing\",\"currency\":\"USD\",\"version\":\"10.4.0\",\"prices_include_tax\":false,\"date_created\":\"2025-12-11T20:49:48\",\"date_modified\":\"2025-12-11T20:49:52\",\"discount_total\":\"0.00\",\"discount_tax\":\"0.00\",\"shipping_total\":\"0.00\",\"shipping_tax\":\"0.00\",\"cart_tax\":\"0.00\",\"total\":\"79.38\",\"total_tax\":\"0.00\",\"customer_id\":0,\"order_key\":\"wc_order_C56e7DCiRejem\",\"billing\":{\"first_name\":\"Theodore\",\"last_name\":\"Sutter\",\"company\":\"\",\"address_1\":\"14410 46th Ave N\",\"address_2\":\"\",\"city\":\"Minneapolis\",\"state\":\"MN\",\"postcode\":\"55446\",\"country\":\"US\",\"email\":\"thetsutter@yahoo.com\",\"phone\":\"\"},\"shipping\":{\"first_name\":\"Theodore\",\"last_name\":\"Sutter\",\"company\":\"\",\"address_1\":\"14410 46th Ave N\",\"address_2\":\"\",\"city\":\"Minneapolis\",\"state\":\"MN\",\"postcode\":\"55446\",\"country\":\"US\",\"phone\":\"\"},\"payment_method\":\"stripe\",\"payment_method_title\":\"Credit Card (Stripe)\",\"transaction_id\":\"\",\"customer_ip_address\":\"\",\"customer_user_agent\":\"\",\"created_via\":\"rest-api\",\"customer_note\":\"\",\"date_completed\":null,\"date_paid\":\"2025-12-11T20:49:49\",\"cart_hash\":\"\",\"number\":\"13165\",\"meta_data\":[{\"id\":2293,\"key\":\"cart_session_id\",\"value\":\"bc818709-21e5-4917-956d-b1d48af85213\"},{\"id\":2291,\"key\":\"stripe_payment_intent_id\",\"value\":\"pi_3SdGnyKjv4zJvSsv1eLH2nuj\"},{\"id\":2292,\"key\":\"stripe_session_id\",\"value\":\"cs_live_b17cDeWGRWGItwxNzwjACRHTtOx2e2681x878Gv59csDPI1VyeW3O14ESd\"}],\"line_items\":[{\"id\":540,\"name\":\"Men\'s Psychedelic Swirl Tie-Dye Festival Boots \\u2013 Ideal for Rave Adventures - US11 (EU45)\",\"product_id\":11626,\"variation_id\":11634,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"79.38\",\"subtotal_tax\":\"0.00\",\"total\":\"79.38\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5406,\"key\":\"size\",\"value\":\"US11 (EU45)\",\"display_key\":\"Size\",\"display_value\":\"US11 (EU45)\"}],\"sku\":\"YP7V033W-8\",\"global_unique_id\":\"\",\"price\":79.38,\"image\":{\"id\":11615,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/1723922190-1-cuakvdcM05-1.jpeg\"},\"parent_name\":\"Men\'s Psychedelic Swirl Tie-Dye Festival Boots \\u2013 Ideal for Rave Adventures\"}],\"tax_lines\":[],\"shipping_lines\":[],\"fee_lines\":[],\"coupon_lines\":[],\"refunds\":[],\"payment_url\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/order-pay\\/13165\\/?pay_for_order=true&key=wc_order_C56e7DCiRejem\",\"is_editable\":false,\"needs_payment\":false,\"needs_processing\":true,\"date_created_gmt\":\"2025-12-11T20:49:48\",\"date_modified_gmt\":\"2025-12-11T20:49:52\",\"date_completed_gmt\":null,\"date_paid_gmt\":\"2025-12-11T20:49:49\",\"currency_symbol\":\"$\",\"_links\":{\"self\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\\/13165\",\"targetHints\":{\"allow\":[\"GET\",\"POST\",\"PUT\",\"PATCH\",\"DELETE\"]}}],\"collection\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\"}],\"email_templates\":[{\"embeddable\":true,\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\\/13165\\/actions\\/email_templates\"}]}}
+            [Response] => Array
+                (
+                    [Code] => 302
+                    [Message] => Found
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [server] => nginx
+                                    [content-type] => text/html; charset=utf-8
+                                    [cache-control] => no-cache, private
+                                    [date] => Thu, 11 Dec 2025 20:51:14 GMT
+                                    [location] => https://i.popcustoms.com
+                                    [access-control-allow-origin] => *
+                                    [access-control-expose-headers] => *
+                                    [x-total-execution-time] => 12ms
+                                    [x-bootstrap-time] => 7ms
+                                    [x-telescope-uuid] => a091ee39-99cd-4329-aaad-a66ab1bc5754
+                                    [x-robots-tag] => noindex, nofollow, nosnippet, noarchive
+                                    [strict-transport-security] => max-age=31536000; includeSubdomains; preload
+                                    [x-content-type-options] => nosniff
+                                    [x-frame-options] => Deny
+                                )
+
+                        )
+
+                    [Body] => <!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="refresh" content="0;url='https://i.popcustoms.com'" />
+
+        <title>Redirecting to https://i.popcustoms.com</title>
+    </head>
+    <body>
+        Redirecting to <a href="https://i.popcustoms.com">https://i.popcustoms.com</a>.
+    </body>
+</html>
+                )
+
+        )
+
+)
+2025-12-11T20:51:15+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => ee71f93551c07a0333276462f3d98558
+            [Date] => Dec 11, 2025 @ 20:51
+            [URL] => https://i.popcustoms.com/api/v1/stores/23938/webhooks/orders
+            [Duration] => 0.71614
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/10.4.0 Hookshot (WordPress/6.9)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ggbe.groovygallerydesigns.com/
+                            [X-WC-Webhook-Topic] => order.updated
+                            [X-WC-Webhook-Resource] => order
+                            [X-WC-Webhook-Event] => updated
+                            [X-WC-Webhook-Signature] => h2QFZkkQdFhZV70j/4SADqvuswk4yiTBtsgJ1aUoUrU=
+                            [X-WC-Webhook-ID] => 1
+                            [X-WC-Webhook-Delivery-ID] => ee71f93551c07a0333276462f3d98558
+                        )
+
+                )
+
+            [Body] => {\"id\":13165,\"parent_id\":0,\"status\":\"processing\",\"currency\":\"USD\",\"version\":\"10.4.0\",\"prices_include_tax\":false,\"date_created\":\"2025-12-11T20:49:48\",\"date_modified\":\"2025-12-11T20:49:52\",\"discount_total\":\"0.00\",\"discount_tax\":\"0.00\",\"shipping_total\":\"0.00\",\"shipping_tax\":\"0.00\",\"cart_tax\":\"0.00\",\"total\":\"79.38\",\"total_tax\":\"0.00\",\"customer_id\":0,\"order_key\":\"wc_order_C56e7DCiRejem\",\"billing\":{\"first_name\":\"Theodore\",\"last_name\":\"Sutter\",\"company\":\"\",\"address_1\":\"14410 46th Ave N\",\"address_2\":\"\",\"city\":\"Minneapolis\",\"state\":\"MN\",\"postcode\":\"55446\",\"country\":\"US\",\"email\":\"thetsutter@yahoo.com\",\"phone\":\"\"},\"shipping\":{\"first_name\":\"Theodore\",\"last_name\":\"Sutter\",\"company\":\"\",\"address_1\":\"14410 46th Ave N\",\"address_2\":\"\",\"city\":\"Minneapolis\",\"state\":\"MN\",\"postcode\":\"55446\",\"country\":\"US\",\"phone\":\"\"},\"payment_method\":\"stripe\",\"payment_method_title\":\"Credit Card (Stripe)\",\"transaction_id\":\"\",\"customer_ip_address\":\"\",\"customer_user_agent\":\"\",\"created_via\":\"rest-api\",\"customer_note\":\"\",\"date_completed\":null,\"date_paid\":\"2025-12-11T20:49:49\",\"cart_hash\":\"\",\"number\":\"13165\",\"meta_data\":[{\"id\":2293,\"key\":\"cart_session_id\",\"value\":\"bc818709-21e5-4917-956d-b1d48af85213\"},{\"id\":2291,\"key\":\"stripe_payment_intent_id\",\"value\":\"pi_3SdGnyKjv4zJvSsv1eLH2nuj\"},{\"id\":2292,\"key\":\"stripe_session_id\",\"value\":\"cs_live_b17cDeWGRWGItwxNzwjACRHTtOx2e2681x878Gv59csDPI1VyeW3O14ESd\"}],\"line_items\":[{\"id\":540,\"name\":\"Men\'s Psychedelic Swirl Tie-Dye Festival Boots \\u2013 Ideal for Rave Adventures - US11 (EU45)\",\"product_id\":11626,\"variation_id\":11634,\"quantity\":1,\"tax_class\":\"\",\"subtotal\":\"79.38\",\"subtotal_tax\":\"0.00\",\"total\":\"79.38\",\"total_tax\":\"0.00\",\"taxes\":[],\"meta_data\":[{\"id\":5406,\"key\":\"size\",\"value\":\"US11 (EU45)\",\"display_key\":\"Size\",\"display_value\":\"US11 (EU45)\"}],\"sku\":\"YP7V033W-8\",\"global_unique_id\":\"\",\"price\":79.38,\"image\":{\"id\":11615,\"src\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-content\\/uploads\\/2025\\/04\\/1723922190-1-cuakvdcM05-1.jpeg\"},\"parent_name\":\"Men\'s Psychedelic Swirl Tie-Dye Festival Boots \\u2013 Ideal for Rave Adventures\"}],\"tax_lines\":[],\"shipping_lines\":[],\"fee_lines\":[],\"coupon_lines\":[],\"refunds\":[],\"payment_url\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/order-pay\\/13165\\/?pay_for_order=true&key=wc_order_C56e7DCiRejem\",\"is_editable\":false,\"needs_payment\":false,\"needs_processing\":true,\"date_created_gmt\":\"2025-12-11T20:49:48\",\"date_modified_gmt\":\"2025-12-11T20:49:52\",\"date_completed_gmt\":null,\"date_paid_gmt\":\"2025-12-11T20:49:49\",\"currency_symbol\":\"$\",\"_links\":{\"self\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\\/13165\",\"targetHints\":{\"allow\":[\"GET\",\"POST\",\"PUT\",\"PATCH\",\"DELETE\"]}}],\"collection\":[{\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\"}],\"email_templates\":[{\"embeddable\":true,\"href\":\"https:\\/\\/ggbe.groovygallerydesigns.com\\/wp-json\\/wc\\/v3\\/orders\\/13165\\/actions\\/email_templates\"}]}}
+            [Response] => Array
+                (
+                    [Code] => 302
+                    [Message] => Found
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [server] => nginx
+                                    [content-type] => text/html; charset=utf-8
+                                    [cache-control] => no-cache, private
+                                    [date] => Thu, 11 Dec 2025 20:51:15 GMT
+                                    [location] => https://i.popcustoms.com
+                                    [access-control-allow-origin] => *
+                                    [access-control-expose-headers] => *
+                                    [x-total-execution-time] => 12ms
+                                    [x-bootstrap-time] => 7ms
+                                    [x-telescope-uuid] => a091ee3a-e38c-4f8e-ae33-7b2f2f816e2e
+                                    [x-robots-tag] => noindex, nofollow, nosnippet, noarchive
+                                    [strict-transport-security] => max-age=31536000; includeSubdomains; preload
+                                    [x-content-type-options] => nosniff
+                                    [x-frame-options] => Deny
+                                )
+
+                        )
+
+                    [Body] => <!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="refresh" content="0;url='https://i.popcustoms.com'" />
+
+        <title>Redirecting to https://i.popcustoms.com</title>
+    </head>
+    <body>
+        Redirecting to <a href="https://i.popcustoms.com">https://i.popcustoms.com</a>.
+    </body>
+</html>
+                )
+
+        )
+
+)
+2025-12-11T20:51:16+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => 67751d17f8131ff12a4a53ca0dac0de0
+            [Date] => Dec 11, 2025 @ 20:51
+            [URL] => https://api-prod.printify.com/v1/callbacks/woo/orders/created/21320925
+            [Duration] => 0.79402
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/10.4.0 Hookshot (WordPress/6.9)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ggbe.groovygallerydesigns.com/
+                            [X-WC-Webhook-Topic] => action.woocommerce_order_status_processing
+                            [X-WC-Webhook-Resource] => action
+                            [X-WC-Webhook-Event] => woocommerce_order_status_processing
+                            [X-WC-Webhook-Signature] => 8TGQB8TwFSCSNN0+y1B07CklEovFypIBZ5YTEa/fl6M=
+                            [X-WC-Webhook-ID] => 29
+                            [X-WC-Webhook-Delivery-ID] => 67751d17f8131ff12a4a53ca0dac0de0
+                        )
+
+                )
+
+            [Body] => {\"action\":\"woocommerce_order_status_processing\",\"arg\":13165}
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [date] => Thu, 11 Dec 2025 20:51:16 GMT
+                                    [content-type] => application/json
+                                    [cf-ray] => 9ac7dbe7bd17f88f-ATL
+                                    [access-control-allow-origin] => *
+                                    [access-control-expose-headers] => X-AB-Test-Token, X-Total-Count, X-Ipqs-Request-Id, X-Pfy-Currency
+                                    [cache-control] => no-cache, private
+                                    [content-encoding] => gzip
+                                    [x-ab-test-token] => 3b7afc1c-195d-436e-9146-98480b47d2b1
+                                    [x-content-type-options] => nosniff
+                                    [x-dns-prefetch-control] => off
+                                    [x-pfy-correlation-id] => 01479460-0119-4bcc-944b-6631457833f9
+                                    [x-ratelimit-limit] => 4000
+                                    [x-ratelimit-remaining] => 3999
+                                    [x-xss-protection] => 1; mode=block
+                                    [cf-cache-status] => DYNAMIC
+                                    [vary] => accept-encoding
+                                    [set-cookie] => __cf_bm=cA2UjT4Se2HPztZnnPeCHEv7Lo9N43W0b7P9qKqYlQQ-1765486276-1.0.1.1-4OWpgRd09GF91KlZ3kWNo9a9LxNHiXJazf5Mmjghcip4q6Vs5bmEdSssuT0O6Q4cSN.IPZTpMgugQO0XVSW.ZBZ82xeAD2KlkGAJ.vAsL9s; path=/; expires=Thu, 11-Dec-25 21:21:16 GMT; domain=.printify.com; HttpOnly; Secure; SameSite=None
+                                    [server] => cloudflare
+                                    [alt-svc] => h3=":443"; ma=86400
+                                )
+
+                        )
+
+                    [Body] => {"error":"OrderDoesNotContainPrintifyItemsException"}
+                )
+
+        )
+
+)
+2025-12-11T20:51:17+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => c051bca5c1a8876fc028e95859748bd2
+            [Date] => Dec 11, 2025 @ 20:51
+            [URL] => https://api-prod.printify.com/v1/callbacks/woo/orders/created/20535997
+            [Duration] => 0.49565
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/10.4.0 Hookshot (WordPress/6.9)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ggbe.groovygallerydesigns.com/
+                            [X-WC-Webhook-Topic] => action.woocommerce_order_status_processing
+                            [X-WC-Webhook-Resource] => action
+                            [X-WC-Webhook-Event] => woocommerce_order_status_processing
+                            [X-WC-Webhook-Signature] => 2SD2+Oriihj2KtvsmYdAg8ITR9LJkt/TbR4APMoKCHk=
+                            [X-WC-Webhook-ID] => 14
+                            [X-WC-Webhook-Delivery-ID] => c051bca5c1a8876fc028e95859748bd2
+                        )
+
+                )
+
+            [Body] => {\"action\":\"woocommerce_order_status_processing\",\"arg\":13165}
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [date] => Thu, 11 Dec 2025 20:51:17 GMT
+                                    [content-type] => application/json
+                                    [cf-ray] => 9ac7dbecbf10c36e-ATL
+                                    [access-control-allow-origin] => *
+                                    [access-control-expose-headers] => X-AB-Test-Token, X-Total-Count, X-Ipqs-Request-Id, X-Pfy-Currency
+                                    [cache-control] => no-cache, private
+                                    [content-encoding] => gzip
+                                    [x-ab-test-token] => f78f09fc-9400-4862-a5d9-4cd7029a5827
+                                    [x-content-type-options] => nosniff
+                                    [x-dns-prefetch-control] => off
+                                    [x-pfy-correlation-id] => 91eb68e3-e7ea-499e-9749-ab36509790da
+                                    [x-ratelimit-limit] => 4000
+                                    [x-ratelimit-remaining] => 3998
+                                    [x-xss-protection] => 1; mode=block
+                                    [cf-cache-status] => DYNAMIC
+                                    [vary] => accept-encoding
+                                    [set-cookie] => __cf_bm=60RV61YzgwaD4INvpc8R1PL.2Uf9CVT8R2fO2AFZF3E-1765486277-1.0.1.1-DKXwUl52YzHPgkjRKzr27WUG6oF8D3B5D8VRvrP76HtKovikOCmSCHQp_o06ysv90Fi9z6jLoVS_J1l44Lb8JaeTA0TNsimnZP2L9V_toLo; path=/; expires=Thu, 11-Dec-25 21:21:17 GMT; domain=.printify.com; HttpOnly; Secure; SameSite=None
+                                    [server] => cloudflare
+                                    [alt-svc] => h3=":443"; ma=86400
+                                )
+
+                        )
+
+                    [Body] => {"error":"ShopNotSetException"}
+                )
+
+        )
+
+)
+2025-12-11T20:51:17+00:00 INFO Array
+(
+    [Webhook Delivery] => Array
+        (
+            [Delivery ID] => 748727a63e50f15d11b0d31f44417a1c
+            [Date] => Dec 11, 2025 @ 20:51
+            [URL] => https://api-prod.printify.com/v1/callbacks/woo/orders/created/19372693
+            [Duration] => 0.35901
+            [Request] => Array
+                (
+                    [Method] => POST
+                    [Headers] => Array
+                        (
+                            [User-Agent] => WooCommerce/10.4.0 Hookshot (WordPress/6.9)
+                            [Content-Type] => application/json
+                            [X-WC-Webhook-Source] => https://ggbe.groovygallerydesigns.com/
+                            [X-WC-Webhook-Topic] => action.woocommerce_order_status_processing
+                            [X-WC-Webhook-Resource] => action
+                            [X-WC-Webhook-Event] => woocommerce_order_status_processing
+                            [X-WC-Webhook-Signature] => LOrZpWe5O3F81xWlJbjWvUhgADcqns9KTBXD7WXK7o8=
+                            [X-WC-Webhook-ID] => 2
+                            [X-WC-Webhook-Delivery-ID] => 748727a63e50f15d11b0d31f44417a1c
+                        )
+
+                )
+
+            [Body] => {\"action\":\"woocommerce_order_status_processing\",\"arg\":13165}
+            [Response] => Array
+                (
+                    [Code] => 200
+                    [Message] => OK
+                    [Headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [date] => Thu, 11 Dec 2025 20:51:17 GMT
+                                    [content-type] => application/json
+                                    [cf-ray] => 9ac7dbf04b3dbc7d-ATL
+                                    [access-control-allow-origin] => *
+                                    [access-control-expose-headers] => X-AB-Test-Token, X-Total-Count, X-Ipqs-Request-Id, X-Pfy-Currency
+                                    [cache-control] => no-cache, private
+                                    [content-encoding] => gzip
+                                    [x-ab-test-token] => ef794df3-e056-496d-b648-d4bc2ec1b292
+                                    [x-content-type-options] => nosniff
+                                    [x-dns-prefetch-control] => off
+                                    [x-pfy-correlation-id] => 42919cba-b430-4446-a506-18ffbb19b813
+                                    [x-ratelimit-limit] => 4000
+                                    [x-ratelimit-remaining] => 3997
+                                    [x-xss-protection] => 1; mode=block
+                                    [vary] => accept-encoding
+                                    [cf-cache-status] => DYNAMIC
+                                    [set-cookie] => __cf_bm=VjuXZLVgYQxuYxIFTdso9ZibRDFhGkv9cltgVnKD1oI-1765486277-1.0.1.1-aaGxy1z9cre40gwZiobeveaTRkNa1X45e38tV450Azj4EV7mTsCJJOhsubqthEX5HhNn6k1NGgo6ogDcVLOVXnYj3vAEcRELJCumiQOKYzo; path=/; expires=Thu, 11-Dec-25 21:21:17 GMT; domain=.printify.com; HttpOnly; Secure; SameSite=None
+                                    [server] => cloudflare
+                                    [alt-svc] => h3=":443"; ma=86400
+                                )
+
+                        )
+
+                    [Body] => {"error":"ShopNotSetException"}
+                )
+
+        )
+
+)
