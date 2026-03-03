@@ -23,7 +23,7 @@ export default function ContactUsPage() {
         <p>
           Prefer email? Reach us at
           {" "}
-          <a href="mailto:support@groovygallerydesigns.com" className="underline text-blue-600 dark:text-blue-400">support@groovygallerydesigns.com</a>.
+          <a href="mailto:me@matt.forbush.biz" className="underline text-blue-600 dark:text-blue-400">me@matt.forbush.biz</a>.
         </p>
         <p className="mt-2">Typical response time: 1–2 business days.</p>
       </div>

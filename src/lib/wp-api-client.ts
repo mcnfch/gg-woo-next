@@ -1,4 +1,5 @@
 import { jwtManager } from './jwt-refresh';
+import { getActiveToken } from './token-store';
 
 interface WPAPIRequestOptions {
   method?: string;
@@ -24,8 +25,8 @@ export class WPAPIClient {
 
     const url = `${this.baseURL}${endpoint}`;
 
-    // Add JWT token if available
-    const token = process.env.WP_JWT_TOKEN;
+    // Add JWT token if available (PostgreSQL -> process.env fallback)
+    const token = await getActiveToken('wp_jwt') || process.env.WP_JWT_TOKEN;
     if (token) {
       headers.Authorization = `Bearer ${token}`;
     }
@@ -50,7 +51,7 @@ export class WPAPIClient {
 
       if (refreshResult) {
         // Update the authorization header with new token
-        const newToken = process.env.WP_JWT_TOKEN;
+        const newToken = await getActiveToken('wp_jwt') || process.env.WP_JWT_TOKEN;
         if (newToken) {
           requestOptions.headers = {
             ...requestOptions.headers,

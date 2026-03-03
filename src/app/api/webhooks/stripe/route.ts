@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { headers } from 'next/headers';
 import stripe from '@/lib/stripe';
 import Stripe from 'stripe';
+import { getActiveToken } from '@/lib/token-store';
 
 
 // Cart item metadata structure
@@ -106,6 +107,7 @@ async function handlePaymentIntentSucceeded(event: Stripe.PaymentIntentSucceeded
 
     // Log what we got from the session retrieve
     console.log('=== PAYMENT INTENT SESSION DATA ===');
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
     console.log('shipping_details:', JSON.stringify((session as any).shipping_details, null, 2));
     console.log('customer_details:', JSON.stringify(session.customer_details, null, 2));
     console.log('=== END PAYMENT INTENT SESSION DATA ===');
@@ -144,6 +146,7 @@ async function handleCheckoutSessionCompleted(event: Stripe.CheckoutSessionCompl
   
   // Log the RAW webhook event data to see what Stripe actually sends
   console.log('=== RAW WEBHOOK SESSION DATA ===');
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   console.log('shipping_details from webhook:', JSON.stringify((sessionFromEvent as any).shipping_details, null, 2));
   console.log('customer_details from webhook:', JSON.stringify(sessionFromEvent.customer_details, null, 2));
   console.log('=== END RAW WEBHOOK DATA ===');
@@ -160,9 +163,11 @@ async function handleCheckoutSessionCompleted(event: Stripe.CheckoutSessionCompl
       // Merge shipping_details from webhook event since retrieve may not include it
       const sessionWithShipping = {
         ...session,
+        // eslint-disable-next-line @typescript-eslint/no-explicit-any
         shipping_details: (sessionFromEvent as any).shipping_details || (session as any).shipping_details
       };
       
+      // eslint-disable-next-line @typescript-eslint/no-explicit-any
       await createWooCommerceOrder(sessionWithShipping as any, null);
       console.log(`WooCommerce order created for session: ${session.id}`);
     }
@@ -185,6 +190,7 @@ async function createWooCommerceOrder(session: Stripe.Checkout.Session, paymentI
 
     // Get shipping from payment_intent.shipping (where Stripe actually stores it)
     const paymentIntentObj = typeof session.payment_intent === 'object' ? session.payment_intent : null;
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
     const shippingFromPI = (paymentIntentObj as any)?.shipping;
 
     // Get cart items from session metadata
@@ -290,8 +296,8 @@ async function createWooCommerceOrder(session: Stripe.Checkout.Session, paymentI
     console.log(JSON.stringify(orderData, null, 2));
     console.log('=== END ORDER DATA ===');
 
-    // Create order in WooCommerce using JWT (this works!)
-    const jwtToken = process.env.WP_JWT_TOKEN;
+    // Create order in WooCommerce using JWT
+    const jwtToken = await getActiveToken('wp_jwt') || process.env.WP_JWT_TOKEN;
 
     const response = await fetch(`${base}/wp-json/wc/v3/orders`, {
       method: 'POST',

@@ -13,8 +13,9 @@ type WPPage = {
 
 async function fetchPageBySlug(slug: string): Promise<WPPage | null> {
   try {
+    const wooBase = (process.env.NEXT_PUBLIC_WOOCOMMERCE_URL || "https://wpwcbe.com").replace(/\/$/, '');
     const res = await fetch(
-      `https://woo.groovygallerydesigns.com/wp-json/wp/v2/pages?slug=${encodeURIComponent(slug)}`,
+      `${wooBase}/wp-json/wp/v2/pages?slug=${encodeURIComponent(slug)}`,
       { next: { revalidate: 3600 } }
     );
     if (!res.ok) return null;

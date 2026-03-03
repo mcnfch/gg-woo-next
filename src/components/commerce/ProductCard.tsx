@@ -35,8 +35,8 @@ export default function ProductCard({
   };
   return (
     <Link href={`/pdp/${slug}`} className="group cursor-pointer">
-      <div className="bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden hover:shadow-lg dark:hover:shadow-xl transition-all duration-300 border border-gray-200 dark:border-gray-700 group-hover:scale-105">
-        <div className="aspect-square bg-gray-100 dark:bg-gray-700 relative overflow-hidden">
+      <div className="bg-white dark:bg-gray-800 rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-all duration-300 border border-gray-200 dark:border-gray-700 hover:scale-[1.03] h-[540px] flex flex-col">
+        <div className="h-[300px] flex-shrink-0 bg-gray-100 dark:bg-gray-700 relative overflow-hidden">
           {image ? (
             <Image
               src={image}
@@ -51,8 +51,8 @@ export default function ProductCard({
             </div>
           )}
         </div>
-        <div className="p-4">
-          <h3 className="font-medium text-black dark:text-white line-clamp-2 mb-2 group-hover:text-purple-600 dark:group-hover:text-purple-400 transition-colors">{title}</h3>
+        <div className="p-4 flex flex-col flex-1 min-h-0">
+          <p className="font-medium text-black dark:text-white line-clamp-2 mb-2 group-hover:text-purple-600 dark:group-hover:text-purple-400 transition-colors">{title}</p>
 
           {/* Star rating between title and price */}
           {averageRating && parseFloat(averageRating) > 0 && (
@@ -86,7 +86,7 @@ export default function ProductCard({
               {variationsCount} variations available
             </div>
           )}
-          <div className="flex justify-end">
+          <div className="flex justify-end mt-auto">
             <span className="text-purple-600 dark:text-purple-400 text-sm font-medium group-hover:underline">
               Learn More →
             </span>

@@ -1,13 +1,12 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import { loadStripe } from '@stripe/stripe-js';
+import { loadStripe, Stripe } from '@stripe/stripe-js';
 import {
   EmbeddedCheckoutProvider,
   EmbeddedCheckout
 } from '@stripe/react-stripe-js';
-
-const stripePromise = loadStripe(process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY!);
+import { getConfigValue } from '@/lib/client-config';
 
 interface ProductSelection {
   productId: string;
@@ -25,14 +24,35 @@ interface BuyNowModalProps {
 
 export default function BuyNowModal({ isOpen, onClose, product, onError }: BuyNowModalProps) {
   const [clientSecret, setClientSecret] = useState<string | null>(null);
+  const [stripePromise, setStripePromise] = useState<Promise<Stripe | null> | null>(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
+  // Load Stripe publishable key from server
   useEffect(() => {
-    if (!isOpen || !product) {
-      console.log('BuyNowModal: Not open or no product', { isOpen, product });
+    getConfigValue('stripePublishableKey')
+      .then((key) => {
+        if (!key) {
+          throw new Error('Stripe publishable key not configured');
+        }
+        setStripePromise(loadStripe(key));
+      })
+      .catch((err) => {
+        const errorMessage = err instanceof Error ? err.message : 'Failed to load Stripe';
+        setError(errorMessage);
+        onError?.(errorMessage);
+      });
+  }, [onError]);
+
+  useEffect(() => {
+    if (!isOpen || !product || !stripePromise) {
+      console.log('BuyNowModal: Not ready', { isOpen, product, stripePromise: !!stripePromise });
       setClientSecret(null);
-      setError(null);
+      if (isOpen && product && !stripePromise) {
+        // Don't clear error here - let it show if Stripe failed to load
+      } else {
+        setError(null);
+      }
       return;
     }
 
@@ -72,7 +92,7 @@ export default function BuyNowModal({ isOpen, onClose, product, onError }: BuyNo
     };
 
     createBuyNowSession();
-  }, [isOpen, product, onError]);
+  }, [isOpen, product, stripePromise, onError]);
 
   if (!isOpen) return null;
 
@@ -88,14 +108,15 @@ export default function BuyNowModal({ isOpen, onClose, product, onError }: BuyNo
       <div className="relative bg-white dark:bg-gray-900 rounded-lg shadow-xl w-full max-w-4xl max-h-[90vh] overflow-hidden z-[10000]">
           {/* Header */}
           <div className="flex items-center justify-between p-4 border-b border-gray-200 dark:border-gray-700">
-            <h3 className="text-lg font-semibold text-gray-900 dark:text-white">
+            <p className="text-lg font-semibold text-gray-900 dark:text-white">
               Buy Now
-            </h3>
+            </p>
             <button
               onClick={onClose}
+              aria-label="Close modal"
               className="p-2 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-md transition-colors"
             >
-              <svg className="w-5 h-5 text-gray-500 dark:text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <svg className="w-5 h-5 text-gray-600 dark:text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
               </svg>
             </button>
@@ -127,7 +148,7 @@ export default function BuyNowModal({ isOpen, onClose, product, onError }: BuyNo
                   <svg className="w-5 h-5 text-red-600 dark:text-red-400 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
                   </svg>
-                  <h3 className="text-lg font-semibold text-red-800 dark:text-red-200">Payment Error</h3>
+                  <p className="text-lg font-semibold text-red-800 dark:text-red-200">Payment Error</p>
                 </div>
                 <p className="text-red-700 dark:text-red-300 mb-4">{error}</p>
                 <button
@@ -139,7 +160,7 @@ export default function BuyNowModal({ isOpen, onClose, product, onError }: BuyNo
               </div>
             )}
 
-            {clientSecret && !loading && !error && (
+            {clientSecret && stripePromise && !loading && !error && (
               <div className="w-full">
                 {/* Custom CSS for Buy Now checkout styling */}
                 <style jsx global>{`

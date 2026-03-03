@@ -1,6 +1,6 @@
 services:
   nginx:
-    image: nginx:alpine
+    image: docker.angie.software/angie:latest
     container_name: wp-nginx
     restart: unless-stopped
     depends_on:

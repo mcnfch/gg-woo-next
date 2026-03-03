@@ -1,7 +1,21 @@
 import { MetadataRoute } from 'next';
+import { headers } from 'next/headers';
 import { getProducts, getCategories } from '@/lib/woocommerce';
 
 export const revalidate = 3600; // Revalidate every hour
+
+async function getBaseUrl(): Promise<string> {
+  const headersList = await headers();
+  const host = headersList.get('host');
+  const protocol = headersList.get('x-forwarded-proto') || 
+                   (host?.includes('localhost') ? 'http' : 'https');
+  
+  if (host) {
+    return `${protocol}://${host}`;
+  }
+  
+  return process.env.NEXT_PUBLIC_BASE_URL || 'https://wpwcbe.com';
+}
 
 type WPPost = {
   id: number;
@@ -19,8 +33,9 @@ type WPPage = {
 
 async function fetchWordPressPosts(): Promise<WPPost[]> {
   try {
+    const wooBase = (process.env.NEXT_PUBLIC_WOOCOMMERCE_URL || 'https://wpwcbe.com').replace(/\/$/, '');
     const res = await fetch(
-      'https://woo.groovygallerydesigns.com/wp-json/wp/v2/posts?per_page=100',
+      `${wooBase}/wp-json/wp/v2/posts?per_page=100`,
       { next: { revalidate: 3600 } }
     );
     if (!res.ok) return [];
@@ -32,8 +47,9 @@ async function fetchWordPressPosts(): Promise<WPPost[]> {
 
 async function fetchWordPressPages(): Promise<WPPage[]> {
   try {
+    const wooBase = (process.env.NEXT_PUBLIC_WOOCOMMERCE_URL || 'https://wpwcbe.com').replace(/\/$/, '');
     const res = await fetch(
-      'https://woo.groovygallerydesigns.com/wp-json/wp/v2/pages?per_page=100',
+      `${wooBase}/wp-json/wp/v2/pages?per_page=100`,
       { next: { revalidate: 3600 } }
     );
     if (!res.ok) return [];
@@ -44,7 +60,7 @@ async function fetchWordPressPages(): Promise<WPPage[]> {
 }
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://groovygallerydesigns.com';
+  const baseUrl = await getBaseUrl();
 
   try {
     // Fetch all data in parallel

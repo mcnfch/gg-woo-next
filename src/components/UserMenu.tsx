@@ -21,7 +21,7 @@ export default function UserMenu({ size = 5 }: { size?: 4 | 5 }) {
 
   if (!loggedIn) {
     return (
-      <button onClick={openAuth} className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors font-medium">
+      <button onClick={openAuth} aria-label="Sign in" className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors font-medium">
         <svg className={`w-${size} h-${size}`} fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
         </svg>
@@ -33,6 +33,7 @@ export default function UserMenu({ size = 5 }: { size?: 4 | 5 }) {
     <div className="relative">
       <button
         onClick={() => setOpen(v => !v)}
+        aria-label="Account menu"
         className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors font-medium"
       >
         <svg className={`w-${size} h-${size}`} fill="none" stroke="currentColor" viewBox="0 0 24 24">

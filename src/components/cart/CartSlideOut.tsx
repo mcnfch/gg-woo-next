@@ -38,12 +38,13 @@ export default function CartSlideOut({ isOpen, onClose }: CartSlideOutProps) {
         
         {/* Header */}
         <div className="flex items-center justify-between p-4 border-b border-gray-200 dark:border-gray-700">
-          <h2 className="text-lg font-semibold text-gray-900 dark:text-white">SHOPPING BAG</h2>
+          <span className="text-lg font-semibold text-gray-900 dark:text-white">SHOPPING BAG</span>
           <button
             onClick={onClose}
+            aria-label="Close shopping cart"
             className="p-2 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-md"
           >
-            <svg className="w-5 h-5 text-gray-500 dark:text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <svg className="w-5 h-5 text-gray-600 dark:text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
             </svg>
           </button>
@@ -62,7 +63,7 @@ export default function CartSlideOut({ isOpen, onClose }: CartSlideOutProps) {
         <div className="flex-1 overflow-y-auto p-4">
           {loading && (
             <div className="flex items-center justify-center py-8">
-              <div className="text-gray-500">Loading...</div>
+              <div className="text-gray-600 dark:text-gray-400">Loading...</div>
             </div>
           )}
 
@@ -79,8 +80,8 @@ export default function CartSlideOut({ isOpen, onClose }: CartSlideOutProps) {
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 11V7a4 4 0 00-8 0v4M5 9h14l-1 9H6L5 9z" />
                 </svg>
               </div>
-              <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-2">Your bag is empty</h3>
-              <p className="text-gray-500 text-sm">Add some items to get started!</p>
+              <p className="text-lg font-semibold text-gray-900 dark:text-white mb-2">Your bag is empty</p>
+              <p className="text-gray-600 dark:text-gray-400 text-sm">Add some items to get started!</p>
             </div>
           )}
 
@@ -153,7 +154,7 @@ export default function CartSlideOut({ isOpen, onClose }: CartSlideOutProps) {
               </div>
               <div>
                 {/* Amazon Pay */}
-                <Image alt="Amazon Pay" className="w-9 h-6 border border-black rounded bg-white" src="/images/amazon-pay-icon.webp" width={36} height={24} />
+                <Image alt="Amazon Pay" className="w-9 h-6 border border-black rounded bg-white" src="/images/Amazon-Pay.jpg" width={36} height={23} />
               </div>
               <div>
                 {/* Mastercard */}
@@ -268,9 +269,9 @@ function CartItem({ item, onUpdateQuantity, onRemove, isUpdating }: CartItemProp
         )}
       </div>
       <div className="flex-1">
-        <h3 className="font-medium text-gray-900 dark:text-white text-sm mb-1 line-clamp-2">
+        <p className="font-medium text-gray-900 dark:text-white text-sm mb-1 line-clamp-2">
           {productName}
-        </h3>
+        </p>
         {variationText && (
           <p className="text-xs text-gray-600 dark:text-gray-400 mb-1">
             {variationText}

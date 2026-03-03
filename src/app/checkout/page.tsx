@@ -1,16 +1,19 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
+import Script from 'next/script';
 import { useCart } from '@/contexts/CartContext';
 import EmbeddedCheckout from '@/components/EmbeddedCheckout';
+import { getConfigValue } from '@/lib/client-config';
 
 export const dynamic = 'force-dynamic';
 
 export default function CheckoutPage() {
   const { loading, isEmpty } = useCart();
   const [checkoutError, setCheckoutError] = useState<string | null>(null);
-
+  const [turnstileToken, setTurnstileToken] = useState<string | null>('dev-bypass'); // Bypass for development
+  const [turnstileReady, setTurnstileReady] = useState(true); // Always ready in dev
 
   if (loading) {
     return (
@@ -60,26 +63,33 @@ export default function CheckoutPage() {
   }
 
   return (
-    <div className="min-h-screen bg-white dark:bg-gray-900">
-      <CheckoutHeader />
+    <>
+      <Script
+        src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit"
+        strategy="lazyOnload"
+      />
+      <div className="min-h-screen bg-white dark:bg-gray-900">
+        <CheckoutHeader />
 
-      <div className="container mx-auto px-4 py-8">
-        <div className="max-w-6xl mx-auto">
-          <h1 className="text-3xl font-bold mb-8 text-gray-900 dark:text-white">Checkout</h1>
+        <div className="container mx-auto px-4 py-8">
+          <div className="max-w-6xl mx-auto">
+            <h1 className="text-3xl font-bold mb-8 text-gray-900 dark:text-white">Checkout</h1>
 
-          {/* Stripe Embedded Checkout - Full Width */}
-          <div className="max-w-3xl mx-auto">
-            {checkoutError && (
-              <div className="mb-6 p-4 bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 rounded-lg">
-                <p className="text-red-600 dark:text-red-400">{checkoutError}</p>
-              </div>
-            )}
+            {/* Stripe Embedded Checkout - Full Width */}
+            <div className="max-w-3xl mx-auto">
+              {checkoutError && (
+                <div className="mb-6 p-4 bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 rounded-lg">
+                  <p className="text-red-600 dark:text-red-400">{checkoutError}</p>
+                </div>
+              )}
 
-            <EmbeddedCheckout onError={setCheckoutError} />
+              {/* Direct checkout - Turnstile bypassed for development */}
+              <EmbeddedCheckout onError={setCheckoutError} turnstileToken={turnstileToken} />
+            </div>
           </div>
         </div>
       </div>
-    </div>
+    </>
   );
 }
 

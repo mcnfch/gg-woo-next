@@ -24,8 +24,16 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Groovy Gallery Designs",
-  description: "Dig Our Designs",
+  title: {
+    default: 'Groovy Gallery Designs | Festival & Rave Fashion',
+    template: '%s',
+  },
+  description: 'Your source for unique festival and rave fashion. Shop holographic jackets, rave wear, festival accessories, and camping gear at Groovy Gallery Designs.',
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://wpwcbe.com'),
+  openGraph: {
+    type: 'website',
+    siteName: 'Groovy Gallery Designs',
+  },
 };
 
 export default function RootLayout({
@@ -36,11 +44,9 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
-        <link rel="preconnect" href={process.env.NEXT_PUBLIC_WOOCOMMERCE_URL || ''} crossOrigin="anonymous" />
-        <link rel="dns-prefetch" href={process.env.NEXT_PUBLIC_WOOCOMMERCE_URL || ''} />
-        <link rel="preconnect" href="https://api.stripe.com" crossOrigin="anonymous" />
-        <link rel="dns-prefetch" href="https://api.stripe.com" />
-        <link rel="preconnect" href="https://js.stripe.com" crossOrigin="anonymous" />
+        {process.env.NEXT_PUBLIC_WOOCOMMERCE_URL && (
+          <link rel="dns-prefetch" href={process.env.NEXT_PUBLIC_WOOCOMMERCE_URL} />
+        )}
         <link rel="dns-prefetch" href="https://js.stripe.com" />
       </head>
       <body

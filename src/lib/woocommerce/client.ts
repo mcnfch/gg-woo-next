@@ -291,7 +291,7 @@ export async function getCategories(params: {
 
   return wooFetch<WooCategory[]>(`products/categories?${searchParams.toString()}`, {
     next: {
-      revalidate: CACHE_TTL.CATEGORIES_LIST,
+      revalidate: 0, // TEMP: disabled cache for debugging
       tags: [CACHE_TAGS.categories()],
     },
   });

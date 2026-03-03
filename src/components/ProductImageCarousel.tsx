@@ -25,6 +25,9 @@ export default function ProductImageCarousel({
   activeIndex = 0,
   onImageChange,
 }: PropType) {
+  // Filter out images with invalid src to prevent Next.js Image errors
+  const validImages = images?.filter(img => img?.src && typeof img.src === 'string') || [];
+  
   const options: EmblaOptionsType = { dragFree: false, loop: false };
   const [selectedIndex, setSelectedIndex] = useState(0);
   const [emblaMainRef, emblaMainApi] = useEmblaCarousel(options);
@@ -63,7 +66,7 @@ export default function ProductImageCarousel({
     setSelectedIndex(activeIndex);
   }, [activeIndex, emblaMainApi, selectedIndex]);
 
-  if (!images || images.length === 0) {
+  if (!validImages || validImages.length === 0) {
     return (
       <div className="space-y-4">
         <div className="aspect-square relative overflow-hidden bg-gray-100 dark:bg-gray-800 rounded-lg">
@@ -78,10 +81,10 @@ export default function ProductImageCarousel({
   return (
     <div className="space-y-4">
       {/* Main Image Carousel */}
-      <div className="relative">
+      <div className="relative max-w-[70%] mx-auto">
         <div className="overflow-hidden rounded-lg" ref={emblaMainRef}>
           <div className="flex">
-            {images.map((image, index) => (
+            {validImages.map((image, index) => (
               <div key={index} className="flex-[0_0_100%] min-w-0">
                 <div className="aspect-square relative overflow-hidden bg-gray-100 dark:bg-gray-800">
                   <Image
@@ -108,7 +111,7 @@ export default function ProductImageCarousel({
         )}
 
         {/* Navigation Arrows - Desktop only */}
-        {images.length > 1 && (
+        {validImages.length > 1 && (
           <>
             <button
               className="absolute left-4 top-1/2 transform -translate-y-1/2 bg-white/80 hover:bg-white text-gray-800 rounded-full w-10 h-10 flex items-center justify-center shadow-lg transition-all duration-200 z-10 hidden md:flex"
@@ -130,17 +133,18 @@ export default function ProductImageCarousel({
         )}
 
         {/* Mobile Image Indicators */}
-        {images.length > 1 && (
-          <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2 flex space-x-2 md:hidden">
-            {images.map((_, index) => (
+        {validImages.length > 1 && (
+          <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2 flex space-x-2 md:hidden bg-black/40 px-3 py-2 rounded-full">
+            {validImages.map((_, index) => (
               <button
                 key={index}
-                className={`w-2 h-2 rounded-full transition-all ${
+                className={`w-3 h-3 rounded-full transition-all border-2 ${
                   index === selectedIndex
-                    ? 'bg-white'
-                    : 'bg-white/60'
+                    ? 'bg-white border-white scale-110'
+                    : 'bg-white/50 border-white/70'
                 }`}
                 onClick={() => onThumbClick(index)}
+                aria-label={`View image ${index + 1} of ${validImages.length}`}
               />
             ))}
           </div>
@@ -148,11 +152,11 @@ export default function ProductImageCarousel({
       </div>
 
       {/* Thumbnail Gallery - Desktop only */}
-      {images.length > 1 && (
+      {validImages.length > 1 && (
         <div className="hidden md:block">
           <div className="overflow-hidden" ref={emblaThumbsRef}>
             <div className="flex gap-2">
-              {images.map((image, index) => (
+              {validImages.map((image, index) => (
                 <button
                   key={index}
                   className={`flex-[0_0_auto] w-20 h-20 relative overflow-hidden rounded-lg transition-all duration-200 ${
