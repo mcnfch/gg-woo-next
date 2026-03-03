@@ -8,15 +8,33 @@ import ThemeToggle from "./ThemeToggle";
 import CartSlideOut from "./cart/CartSlideOut";
 import { useCart } from "@/contexts/CartContext";
 import UserMenu from "@/components/UserMenu";
-import { useState } from "react";
+import GlobalSearch from "./GlobalSearch";
+import { useState, useEffect } from "react";
+import { usePathname } from "next/navigation";
 
 export default function Header() {
+  const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [searchOpen, setSearchOpen] = useState(false);
   const { isCartOpen, openCart, closeCart, items } = useCart();
+
+  // Close search and mobile menu when navigating to a new page
+  useEffect(() => {
+    setSearchOpen(false);
+    setMobileOpen(false);
+  }, [pathname]);
 
   return (
     <header className="bg-white dark:bg-gray-900 shadow-sm sticky top-0 z-50">
       <AnnouncementBar />
+      {/* Search Bar - appears below announcement bar when open */}
+      {searchOpen && (
+        <div className="border-b border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-gray-800">
+          <div className="container mx-auto px-4 py-3">
+            <GlobalSearch />
+          </div>
+        </div>
+      )}
       <div className="container mx-auto px-4 py-4">
         {/* Mobile row */}
         <div className="flex items-center justify-between md:hidden">
@@ -26,7 +44,9 @@ export default function Header() {
               src="/images/ggd-logo.webp"
               alt="Groovy Gallery Designs"
               width={180}
-              height={56}
+              height={39}
+              sizes="180px"
+              quality={60}
               className="h-10 w-auto"
               priority
             />
@@ -34,7 +54,17 @@ export default function Header() {
 
           {/* Mobile: right icons + menu */}
           <div className="flex items-center space-x-3">
-            <button onClick={openCart} className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors font-medium relative">
+            <button
+              onClick={() => setSearchOpen(v => !v)}
+              aria-label="Toggle search"
+              className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+            >
+              <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" viewBox="0 0 24 24">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.35-4.35"></path>
+              </svg>
+            </button>
+            <button onClick={openCart} aria-label="Open shopping cart" className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors font-medium relative">
               <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" viewBox="0 0 24 24">
                 <path d="M4 7V19C4 19.5304 4.21071 20.0391 4.58579 20.4142C4.96086 20.7893 5.46957 21 6 21H18C18.5304 21 19.0391 20.7893 19.4142 20.4142C19.7893 20.0391 20 19.5304 20 19V7H4Z"></path>
                 <path d="M16 10C16 11.0609 15.5786 12.0783 14.8284 12.8284C14.0783 13.5786 13.0609 14 12 14C10.9391 14 9.92172 13.5786 9.17157 12.8284C8.42143 12.0783 8 11.0609 8 10"></path>
@@ -67,7 +97,9 @@ export default function Header() {
               src="/images/ggd-logo.webp"
               alt="Groovy Gallery Designs"
               width={180}
-              height={56}
+              height={39}
+              sizes="180px"
+              quality={60}
               className="h-14 w-auto"
               priority
             />
@@ -86,8 +118,18 @@ export default function Header() {
           </nav>
           {/* Right: icons */}
           <div className="flex items-center justify-end space-x-4">
+            <button
+              onClick={() => setSearchOpen(v => !v)}
+              aria-label="Toggle search"
+              className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+            >
+              <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" viewBox="0 0 24 24">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.35-4.35"></path>
+              </svg>
+            </button>
             <UserMenu size={5} />
-            <button onClick={openCart} className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors font-medium relative">
+            <button onClick={openCart} aria-label="Open shopping cart" className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors font-medium relative">
               <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" viewBox="0 0 24 24">
                 <path d="M4 7V19C4 19.5304 4.21071 20.0391 4.58579 20.4142C4.96086 20.7893 5.46957 21 6 21H18C18.5304 21 19.0391 20.7893 19.4142 20.4142C19.7893 20.0391 20 19.5304 20 19V7H4Z"></path>
                 <path d="M16 10C16 11.0609 15.5786 12.0783 14.8284 12.8284C14.0783 13.5786 13.0609 14 12 14C10.9391 14 9.92172 13.5786 9.17157 12.8284C8.42143 12.0783 8 11.0609 8 10"></path>

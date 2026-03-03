@@ -1,8 +1,19 @@
+import type { Metadata } from 'next';
 import ShopClient from "@/components/shop/ShopClient";
 import { getAllShopProducts } from '@/lib/woocommerce';
 
 // Enable ISR with 5-minute revalidation
 export const revalidate = 300;
+
+export const metadata: Metadata = {
+  title: 'Shop All Products | Festival & Rave Fashion | Groovy Gallery Designs',
+  description: 'Browse our complete collection of unique festival and rave fashion. Holographic jackets, rave wear, festival accessories, and camping gear for your next adventure.',
+  openGraph: {
+    title: 'Shop All Products | Groovy Gallery Designs',
+    description: 'Browse our complete collection of unique festival and rave fashion.',
+    type: 'website',
+  },
+};
 
 export default async function ShopPage() {
   const wooProducts = await getAllShopProducts();
@@ -19,7 +30,8 @@ export default async function ShopPage() {
     images: product.images?.map(img => ({
       src: img.src,
       alt: img.alt || product.name
-    })) || []
+    })) || [],
+    dateCreated: product.date_created
   }));
 
   return (

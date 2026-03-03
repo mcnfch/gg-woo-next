@@ -26,8 +26,9 @@ const passthroughLoader = ({ src }: ImageLoaderProps) => src;
 
 async function fetchPostBySlug(slug: string): Promise<WPPost | null> {
   try {
+    const wooBase = (process.env.NEXT_PUBLIC_WOOCOMMERCE_URL || "https://wpwcbe.com").replace(/\/$/, '');
     const res = await fetch(
-      `https://woo.groovygallerydesigns.com/wp-json/wp/v2/posts?slug=${encodeURIComponent(slug)}&_embed`,
+      `${wooBase}/wp-json/wp/v2/posts?slug=${encodeURIComponent(slug)}&_embed`,
       { next: { revalidate: 600 } }
     );
     if (!res.ok) return null;
@@ -63,11 +64,16 @@ function isNextImageAllowed(src: string): boolean {
   try {
     if (src.startsWith("/")) return true;
     const u = new URL(src);
-    return [
-      "ggbe.groovygallerydesigns.com",
-      "woo.groovygallerydesigns.com",
-      "cdn11.bigcommerce.com",
-    ].includes(u.hostname);
+    const allowed = new Set<string>(["cdn11.bigcommerce.com"]);
+    const wooHost = process.env.NEXT_PUBLIC_WOOCOMMERCE_URL
+      ? new URL(process.env.NEXT_PUBLIC_WOOCOMMERCE_URL).hostname
+      : null;
+    const baseHost = process.env.NEXT_PUBLIC_BASE_URL
+      ? new URL(process.env.NEXT_PUBLIC_BASE_URL).hostname
+      : null;
+    if (wooHost) allowed.add(wooHost);
+    if (baseHost) allowed.add(baseHost);
+    return allowed.has(u.hostname);
   } catch {
     return false;
   }

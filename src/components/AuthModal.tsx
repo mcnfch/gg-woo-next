@@ -1,8 +1,10 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect, useRef } from "react";
 import { useRouter } from "next/navigation";
 import { useAuthModal } from "@/contexts/AuthContext";
+import Script from "next/script";
+import { getConfigValue } from "@/lib/client-config";
 
 function getFormValue(formData: FormData, key: string): string {
   const value = formData.get(key);
@@ -14,13 +16,58 @@ export default function AuthModal() {
   const [tab, setTab] = useState<"login" | "register">("login");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [turnstileToken, setTurnstileToken] = useState<string | null>(null);
+  const [turnstileSiteKey, setTurnstileSiteKey] = useState<string | null>(null);
   const router = useRouter();
+
+  // Load Turnstile site key from server
+  useEffect(() => {
+    getConfigValue('turnstileSiteKey')
+      .then((key) => {
+        if (key) {
+          setTurnstileSiteKey(key);
+        }
+      })
+      .catch((err) => {
+        console.error('[AuthModal] Failed to load Turnstile site key:', err);
+      });
+  }, []);
+
+  // Reset and render Turnstile when modal opens and site key is available
+  useEffect(() => {
+    if (!isAuthOpen || !turnstileSiteKey) {
+      setTurnstileToken(null);
+      return;
+    }
+
+    setTurnstileToken(null);
+
+    const timer = setTimeout(() => {
+      const container = document.getElementById('turnstile-widget-login');
+
+      if (container && typeof window !== 'undefined' && (window as any).turnstile) {
+        container.innerHTML = '';
+        (window as any).turnstile.render('#turnstile-widget-login', {
+          sitekey: turnstileSiteKey,
+          callback: (token: string) => setTurnstileToken(token),
+        });
+      }
+    }, 200);
+
+    return () => clearTimeout(timer);
+  }, [isAuthOpen, turnstileSiteKey]);
 
   if (!isAuthOpen) return null;
 
   const handleLogin = async (formData: FormData) => {
     setLoading(true);
     setError(null);
+
+    if (!turnstileToken) {
+      setError("Please complete the security check");
+      setLoading(false);
+      return;
+    }
 
     try {
       const response = await fetch("/api/auth/login", {
@@ -29,6 +76,7 @@ export default function AuthModal() {
         body: JSON.stringify({
           username: getFormValue(formData, "username"),
           password: getFormValue(formData, "password"),
+          turnstileToken,
         }),
       });
 
@@ -52,6 +100,12 @@ export default function AuthModal() {
     setLoading(true);
     setError(null);
 
+    if (!turnstileToken) {
+      setError("Please complete the security check");
+      setLoading(false);
+      return;
+    }
+
     try {
       const response = await fetch("/api/auth/register", {
         method: "POST",
@@ -69,6 +123,7 @@ export default function AuthModal() {
           zipCode: getFormValue(formData, "zipCode"),
           country: getFormValue(formData, "country") || "US",
           marketingOptIn: formData.get("marketingOptIn") === "on",
+          turnstileToken,
         }),
       });
 
@@ -93,9 +148,14 @@ export default function AuthModal() {
   };
 
   return (
-    <div className="fixed inset-0 z-[60] flex items-center justify-center">
-      <div className="absolute inset-0 bg-black/50" onClick={closeAuth} />
-      <div className="relative bg-white dark:bg-gray-900 rounded-xl shadow-xl w-[90%] max-w-md p-6 border border-gray-200 dark:border-gray-800">
+    <>
+      <Script
+        src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit"
+        strategy="lazyOnload"
+      />
+      <div className="fixed inset-0 z-[60] flex items-center justify-center">
+        <div className="absolute inset-0 bg-black/50" onClick={closeAuth} />
+        <div className="relative bg-white dark:bg-gray-900 rounded-xl shadow-xl w-[90%] max-w-md p-6 border border-gray-200 dark:border-gray-800">
         <div className="flex gap-2 mb-4">
           <button
             className={`px-3 py-1 rounded-md text-sm font-medium ${tab === "login" ? "bg-blue-600 text-white" : "bg-gray-100 dark:bg-gray-800 text-gray-800 dark:text-gray-200"}`}
@@ -125,7 +185,8 @@ export default function AuthModal() {
               <label className="block text-sm mb-1">Password</label>
               <input name="password" type="password" required className="w-full rounded-md border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-900 px-3 py-2" />
             </div>
-            <button disabled={loading} className="w-full rounded-md bg-blue-600 hover:bg-blue-700 text-white py-2 font-medium">
+            <div id="turnstile-widget-login" className="flex justify-center"></div>
+            <button disabled={loading || !turnstileToken} className="w-full rounded-md bg-blue-600 hover:bg-blue-700 disabled:opacity-50 disabled:cursor-not-allowed text-white py-2 font-medium">
               {loading ? "Signing in…" : "Sign In"}
             </button>
           </form>
@@ -214,12 +275,13 @@ export default function AuthModal() {
               </div>
             </div>
 
-            <button disabled={loading} className="w-full rounded-md bg-blue-600 hover:bg-blue-700 disabled:opacity-50 text-white py-2 font-medium text-sm">
+            <button disabled={loading || !turnstileToken} className="w-full rounded-md bg-blue-600 hover:bg-blue-700 disabled:opacity-50 disabled:cursor-not-allowed text-white py-2 font-medium text-sm">
               {loading ? "Creating account…" : "Create Account"}
             </button>
           </form>
         )}
+        </div>
       </div>
-    </div>
+    </>
   );
 }

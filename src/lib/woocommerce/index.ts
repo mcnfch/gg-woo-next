@@ -67,9 +67,8 @@ export {
   getAllShopProducts,
   // Navigation
   getNavCategories,
+  getFrontPageCategories,
   getCategoryTree,
-  // Search
-  searchProducts,
   // Featured
   getFeaturedProducts,
   getSaleProducts,

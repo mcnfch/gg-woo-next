@@ -19,15 +19,17 @@ interface Product {
   variations: Array<VariationSummary>;
   averageRating?: string;
   ratingCount?: number;
+  dateCreated?: string;
 }
 
 interface LazyProductGridProps {
   categorySlug: string;
   initialProducts?: Product[];
   sort?: SortValue;
+  skipInitialCount?: number;
 }
 
-export default function LazyProductGrid({ categorySlug, initialProducts = [], sort = 'featured' }: LazyProductGridProps) {
+export default function LazyProductGrid({ categorySlug, initialProducts = [], sort = 'featured', skipInitialCount = 0 }: LazyProductGridProps) {
   const [products, setProducts] = useState<Product[]>([]);
   const [visibleProducts, setVisibleProducts] = useState<Product[]>([]);
   const [loading, setLoading] = useState(false);
@@ -43,7 +45,7 @@ export default function LazyProductGrid({ categorySlug, initialProducts = [], so
       case 'price-desc':
         return arr.sort((a, b) => (parseFloat(b.price || '0') || 0) - (parseFloat(a.price || '0') || 0));
       case 'newest':
-        return arr; // API returns newest first
+        return arr.sort((a, b) => new Date(b.dateCreated || 0).getTime() - new Date(a.dateCreated || 0).getTime());
       case 'featured':
       default:
         return arr;
@@ -94,9 +96,12 @@ export default function LazyProductGrid({ categorySlug, initialProducts = [], so
   }, [visibleProducts.length, sortedProducts]);
 
   // Reset visible products when products or sort changes
+  // Skip server-rendered products on initial featured load
   useEffect(() => {
-    setVisibleProducts(sortedProducts.slice(0, PRODUCTS_PER_BATCH));
-    setHasMore(sortedProducts.length > PRODUCTS_PER_BATCH);
+    const skip = sort === 'featured' ? skipInitialCount : 0;
+    const sliced = sortedProducts.slice(skip, skip + PRODUCTS_PER_BATCH);
+    setVisibleProducts(sliced);
+    setHasMore(skip + sliced.length < sortedProducts.length);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [sort, products]);
 
@@ -136,7 +141,7 @@ export default function LazyProductGrid({ categorySlug, initialProducts = [], so
   if (visibleProducts.length === 0) {
     return (
       <div className="text-center py-12">
-        <h3 className="text-xl font-medium text-black dark:text-white mb-2">No Products Found</h3>
+        <p className="text-xl font-medium text-black dark:text-white mb-2">No Products Found</p>
         <p className="text-gray-600 dark:text-gray-400">This category doesn&apos;t have any products yet.</p>
       </div>
     );
@@ -145,17 +150,19 @@ export default function LazyProductGrid({ categorySlug, initialProducts = [], so
   return (
     <div>
       <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
-        {visibleProducts.map((product) => (
-          <Link key={product.id} href={`/pdp/${product.slug}`} className="group cursor-pointer">
-            <div className="bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden hover:shadow-lg dark:hover:shadow-xl transition-all duration-300 border border-gray-200 dark:border-gray-700 group-hover:scale-105">
-              <div className="aspect-square bg-gray-100 dark:bg-gray-700 relative overflow-hidden">
+        {visibleProducts.map((product, index) => (
+          <Link key={`${product.id}-${index}`} href={`/pdp/${product.slug}`} className="group cursor-pointer">
+            <div className="bg-white dark:bg-gray-800 rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-all duration-300 border border-gray-200 dark:border-gray-700 hover:scale-[1.03] h-[540px] flex flex-col">
+              <div className="h-[300px] flex-shrink-0 bg-gray-100 dark:bg-gray-700 relative overflow-hidden">
                 {product.images?.[0] ? (
                   <Image
                     src={product.images[0].src}
                     alt={product.images[0].alt || product.name}
                     fill
-                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                    sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
                     className="object-cover group-hover:scale-110 transition-transform duration-300"
+                    priority={index < 4}
+                    loading={index < 4 ? "eager" : "lazy"}
                   />
                 ) : (
                   <div className="w-full h-full flex items-center justify-center text-gray-400 dark:text-gray-500">
@@ -163,8 +170,8 @@ export default function LazyProductGrid({ categorySlug, initialProducts = [], so
                   </div>
                 )}
               </div>
-              <div className="p-4">
-                <h3 className="font-medium text-black dark:text-white line-clamp-2 mb-2 group-hover:text-purple-600 dark:group-hover:text-purple-400 transition-colors">{product.name}</h3>
+              <div className="p-4 flex flex-col flex-1 min-h-0">
+                <p className="font-medium text-black dark:text-white line-clamp-2 mb-2 group-hover:text-purple-600 dark:group-hover:text-purple-400 transition-colors">{product.name}</p>
 
                 {/* Star rating between title and price */}
                 {product.averageRating && parseFloat(product.averageRating) > 0 && (
@@ -198,7 +205,7 @@ export default function LazyProductGrid({ categorySlug, initialProducts = [], so
                     {product.variations.length} variations available
                   </div>
                 )}
-                <div className="flex justify-end">
+                <div className="flex justify-end mt-auto">
                   <span className="text-purple-600 dark:text-purple-400 text-sm font-medium group-hover:underline">
                     Learn More →
                   </span>

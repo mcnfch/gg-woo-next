@@ -10,6 +10,7 @@ interface VariationImage {
 
 interface Variation {
   id: number;
+  sku?: string;
   image?: VariationImage;
   attributes: Array<{
     name: string;
@@ -34,6 +35,7 @@ interface VariantSelectorProps {
   onVariantChange?: (variation: Variation | null) => void;
   onAttributeChange?: (attributeName: string, value: string) => void;
   primaryImage?: VariationImage;
+  productSku?: string;
 }
 
 export default function VariantSelector({
@@ -42,6 +44,7 @@ export default function VariantSelector({
   onVariantChange,
   onAttributeChange,
   primaryImage,
+  productSku,
 }: VariantSelectorProps) {
   const [selectedAttributes, setSelectedAttributes] = useState<Record<string, string>>({});
 
@@ -315,7 +318,7 @@ export default function VariantSelector({
         if (hasImageVariants) return null;
 
         return (
-          <div key={attribute.id}>
+          <div key={attribute.name}>
             <label className="block text-sm font-medium text-gray-900 dark:text-white mb-3">
               {attribute.name}:
             </label>
@@ -372,7 +375,10 @@ export default function VariantSelector({
       {/* Selected variation info */}
       {selectedLabel && (
         <div className="text-sm text-gray-600 dark:text-gray-400">
-          Selected: {selectedLabel}
+          <div>Selected: {selectedLabel}</div>
+          {(findBestVariation()?.sku || productSku) && (
+            <div className="mt-1">SKU: {findBestVariation()?.sku || productSku}</div>
+          )}
         </div>
       )}
     </div>

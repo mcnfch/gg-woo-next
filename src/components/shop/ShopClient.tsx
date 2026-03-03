@@ -12,6 +12,7 @@ type Product = {
   salePrice: string;
   stockStatus: string;
   images: Array<{ src: string; alt?: string }>;
+  dateCreated?: string;
 };
 
 interface ShopClientProps {
@@ -29,8 +30,7 @@ export default function ShopClient({ initialProducts }: ShopClientProps) {
       case 'price-desc':
         return arr.sort((a, b) => (parseFloat(b.price || '0') || 0) - (parseFloat(a.price || '0') || 0));
       case 'newest':
-        // initialProducts already roughly newest first, keep as-is
-        return arr;
+        return arr.sort((a, b) => new Date(b.dateCreated || 0).getTime() - new Date(a.dateCreated || 0).getTime());
       case 'featured':
       default:
         return arr;

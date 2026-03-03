@@ -155,6 +155,20 @@ export async function getNavCategories(): Promise<WooCategory[]> {
 }
 
 /**
+ * Get ALL top-level categories for front page (includes empty categories)
+ */
+export async function getFrontPageCategories(): Promise<WooCategory[]> {
+  const allCategories = await getCategories({
+    hide_empty: false,  // Include empty categories
+    orderby: 'name',
+    order: 'asc',
+  });
+
+  // Return only parent categories (parent: 0) and exclude uncategorized
+  return allCategories.filter(cat => cat.parent === 0 && cat.slug !== 'uncategorized');
+}
+
+/**
  * Get category tree (parent with children)
  */
 export interface CategoryTree extends WooCategory {
@@ -179,24 +193,6 @@ export async function getCategoryTree(): Promise<CategoryTree[]> {
 // ============================================================================
 // Search
 // ============================================================================
-
-/**
- * Search products by keyword
- */
-export async function searchProducts(query: string, limit: number = 20): Promise<WooProduct[]> {
-  // WooCommerce search endpoint
-  const products = await getProducts({
-    per_page: limit,
-  });
-
-  // Client-side filter since WooCommerce search param requires different endpoint
-  const searchLower = query.toLowerCase();
-  return products.filter(product =>
-    product.name.toLowerCase().includes(searchLower) ||
-    product.sku?.toLowerCase().includes(searchLower) ||
-    product.short_description?.toLowerCase().includes(searchLower)
-  );
-}
 
 // ============================================================================
 // Featured / Sale Products

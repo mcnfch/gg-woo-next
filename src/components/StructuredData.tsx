@@ -25,7 +25,7 @@ export function generateProductStructuredData(product: {
   stock_status?: string;
   slug: string;
 }) {
-  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || `https://${process.env.PUBLIC_DOMAIN}` || 'https://groovygallerydesigns.com';
+  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || `https://${process.env.PUBLIC_DOMAIN}` || 'https://wpwcbe.com';
 
   const structuredData = {
     "@context": "https://schema.org",
@@ -79,7 +79,7 @@ export function generateCollectionStructuredData(category: {
   images?: Array<{ src: string }>;
   slug: string;
 }>) {
-  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || `https://${process.env.PUBLIC_DOMAIN}` || 'https://groovygallerydesigns.com';
+  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || `https://${process.env.PUBLIC_DOMAIN}` || 'https://wpwcbe.com';
 
   const structuredData = {
     "@context": "https://schema.org",
@@ -128,7 +128,7 @@ export function generateRelatedProductsStructuredData(relatedProducts: Array<{
   images?: Array<{ src: string }>;
   slug: string;
 }>) {
-  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || `https://${process.env.PUBLIC_DOMAIN}` || 'https://groovygallerydesigns.com';
+  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || `https://${process.env.PUBLIC_DOMAIN}` || 'https://wpwcbe.com';
 
   return {
     "@context": "https://schema.org",

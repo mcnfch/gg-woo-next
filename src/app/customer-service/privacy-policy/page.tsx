@@ -91,7 +91,7 @@ export default function PrivacyPolicyPage() {
             If you have questions about this Privacy Policy or our privacy practices, please contact us at:
           </p>
           <div className="mt-2">
-            <p>Email: privacy@groovygallerydesigns.com</p>
+            <p>Email: privacy@wpwcbe.com</p>
             <p>
               Mailing Address: Groovy Gallery Designs<br />
               Privacy Department<br />

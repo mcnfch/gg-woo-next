@@ -1,10 +1,89 @@
+import type { Metadata } from 'next';
 import PDPClient from '@/components/PDPClient';
-import { getPDPData } from '@/lib/woocommerce';
-import StructuredData, { generateProductStructuredData, generateRelatedProductsStructuredData } from '@/components/StructuredData';
+import { getPDPData, getProductBySlug } from '@/lib/woocommerce';
+import StructuredData, { generateProductStructuredData } from '@/components/StructuredData';
 import type { WooProduct, WooVariation } from '@/lib/woocommerce';
+import seoOverrides from '@/data/seo-overrides.json';
 
 // Enable ISR with 30-minute revalidation for better performance
 export const revalidate = 1800;
+
+// Type for SEO overrides
+interface SeoOverride {
+  meta_title: string;
+  meta_description: string;
+  focus_keywords: string[];
+}
+
+// Strip HTML tags and decode common entities
+function stripHtml(html: string): string {
+  if (!html) return '';
+  return html
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .replace(/&nbsp;/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+interface PDPPageProps {
+  params: Promise<{ slug: string }>;
+}
+
+export async function generateMetadata({ params }: PDPPageProps): Promise<Metadata> {
+  const { slug } = await params;
+  const product = await getProductBySlug(slug);
+
+  if (!product) {
+    return {
+      title: 'Product Not Found | Groovy Gallery Designs',
+      description: 'The requested product could not be found.',
+    };
+  }
+
+  // Check for SEO override
+  const override = (seoOverrides as Record<string, SeoOverride>)[slug];
+  
+  if (override) {
+    // Use override values
+    return {
+      title: override.meta_title,
+      description: override.meta_description,
+      keywords: override.focus_keywords,
+      openGraph: {
+        title: override.meta_title,
+        description: override.meta_description,
+        type: 'website',
+        images: product.images?.[0]?.src ? [{ url: product.images[0].src }] : undefined,
+      },
+    };
+  }
+
+  // Fallback to original logic
+  const productName = stripHtml(product.name);
+  const shortDesc = stripHtml(product.short_description || product.description);
+  const description = shortDesc.length > 155 
+    ? shortDesc.slice(0, 155) + '...' 
+    : shortDesc || `Shop ${productName} at Groovy Gallery Designs. Unique festival and rave fashion.`;
+
+  // Get primary category if available
+  const primaryCategory = product.categories?.[0]?.name || 'Festival Fashion';
+
+  return {
+    title: `${productName} | ${primaryCategory} | Groovy Gallery Designs`,
+    description,
+    openGraph: {
+      title: `${productName} | Groovy Gallery Designs`,
+      description,
+      type: 'website',
+      images: product.images?.[0]?.src ? [{ url: product.images[0].src }] : undefined,
+    },
+  };
+}
 
 export default async function PDP({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
@@ -55,6 +134,7 @@ export default async function PDP({ params }: { params: Promise<{ slug: string }
     name: product.name,
     slug: product.slug,
     type: product.type,
+    sku: product.sku,
     price: product.price,
     regular_price: product.regular_price,
     sale_price: product.sale_price,
@@ -67,6 +147,7 @@ export default async function PDP({ params }: { params: Promise<{ slug: string }
 
   const variationsForClient = variations.map((v: WooVariation) => ({
     id: v.id,
+    sku: v.sku,
     image: v.image ?? undefined,
     attributes: v.attributes,
     price: v.price,

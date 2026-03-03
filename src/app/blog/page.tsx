@@ -1,5 +1,16 @@
+import type { Metadata } from 'next';
 import Image, { type ImageLoaderProps } from "next/image";
 import Link from "next/link";
+
+export const metadata: Metadata = {
+  title: 'Blog | Festival Tips & Rave Culture | Groovy Gallery Designs',
+  description: 'Discover festival fashion tips, rave culture insights, event guides, and styling advice from Groovy Gallery Designs.',
+  openGraph: {
+    title: 'Blog | Groovy Gallery Designs',
+    description: 'Festival fashion tips, rave culture insights, and event guides.',
+    type: 'website',
+  },
+};
 
 type WPFeaturedMedia = {
   source_url?: string;
@@ -45,11 +56,16 @@ function isNextImageAllowed(src: string): boolean {
   try {
     if (src.startsWith("/")) return true;
     const u = new URL(src);
-    return [
-      "ggbe.groovygallerydesigns.com",
-      "woo.groovygallerydesigns.com",
-      "cdn11.bigcommerce.com",
-    ].includes(u.hostname);
+    const allowed = new Set<string>(["cdn11.bigcommerce.com"]);
+    const wooHost = process.env.NEXT_PUBLIC_WOOCOMMERCE_URL
+      ? new URL(process.env.NEXT_PUBLIC_WOOCOMMERCE_URL).hostname
+      : null;
+    const baseHost = process.env.NEXT_PUBLIC_BASE_URL
+      ? new URL(process.env.NEXT_PUBLIC_BASE_URL).hostname
+      : null;
+    if (wooHost) allowed.add(wooHost);
+    if (baseHost) allowed.add(baseHost);
+    return allowed.has(u.hostname);
   } catch {
     return false;
   }
@@ -57,8 +73,9 @@ function isNextImageAllowed(src: string): boolean {
 
 async function getPosts(): Promise<WPPost[]> {
   try {
+    const wooBase = (process.env.NEXT_PUBLIC_WOOCOMMERCE_URL || "https://wpwcbe.com").replace(/\/$/, '');
     const res = await fetch(
-      "https://woo.groovygallerydesigns.com/wp-json/wp/v2/posts?per_page=100&_embed",
+      `${wooBase}/wp-json/wp/v2/posts?per_page=100&_embed`,
       { next: { revalidate: 600 } }
     );
     if (!res.ok) return [];

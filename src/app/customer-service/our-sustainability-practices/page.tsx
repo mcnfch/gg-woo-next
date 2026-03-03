@@ -15,8 +15,9 @@ export const metadata: Metadata = {
 
 async function getPage(): Promise<WPPage | null> {
   try {
+    const wooBase = (process.env.NEXT_PUBLIC_WOOCOMMERCE_URL || "https://wpwcbe.com").replace(/\/$/, '');
     const res = await fetch(
-      "https://woo.groovygallerydesigns.com/wp-json/wp/v2/pages?slug=our-sustainability-practices",
+      `${wooBase}/wp-json/wp/v2/pages?slug=our-sustainability-practices`,
       { next: { revalidate: 3600 } }
     );
     if (!res.ok) return null;

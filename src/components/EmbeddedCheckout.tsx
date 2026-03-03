@@ -1,25 +1,44 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { loadStripe } from '@stripe/stripe-js';
+import { loadStripe, Stripe } from '@stripe/stripe-js';
 import {
   EmbeddedCheckoutProvider,
   EmbeddedCheckout
 } from '@stripe/react-stripe-js';
-
-// Load Stripe with publishable key
-const stripePromise = loadStripe(process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY!);
+import { getConfigValue } from '@/lib/client-config';
 
 interface EmbeddedCheckoutComponentProps {
   onError?: (error: string) => void;
+  turnstileToken?: string | null;
 }
 
-export default function EmbeddedCheckoutComponent({ onError }: EmbeddedCheckoutComponentProps) {
+export default function EmbeddedCheckoutComponent({ onError, turnstileToken }: EmbeddedCheckoutComponentProps) {
   const [clientSecret, setClientSecret] = useState<string | null>(null);
+  const [stripePromise, setStripePromise] = useState<Promise<Stripe | null> | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
+  // Load Stripe publishable key from server
   useEffect(() => {
+    getConfigValue('stripePublishableKey')
+      .then((key) => {
+        if (!key) {
+          throw new Error('Stripe publishable key not configured');
+        }
+        setStripePromise(loadStripe(key));
+      })
+      .catch((err) => {
+        const errorMessage = err instanceof Error ? err.message : 'Failed to load Stripe';
+        setError(errorMessage);
+        onError?.(errorMessage);
+        setLoading(false);
+      });
+  }, [onError]);
+
+  useEffect(() => {
+    if (!stripePromise) return;
+
     // Create checkout session
     const createCheckoutSession = async () => {
       try {
@@ -30,7 +49,8 @@ export default function EmbeddedCheckoutComponent({ onError }: EmbeddedCheckoutC
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
-          }
+          },
+          body: JSON.stringify({ turnstileToken }),
         });
 
         if (!response.ok) {
@@ -50,7 +70,7 @@ export default function EmbeddedCheckoutComponent({ onError }: EmbeddedCheckoutC
     };
 
     createCheckoutSession();
-  }, [onError]);
+  }, [onError, stripePromise]);
 
   if (loading) {
     return (
@@ -90,7 +110,7 @@ export default function EmbeddedCheckoutComponent({ onError }: EmbeddedCheckoutC
     );
   }
 
-  if (!clientSecret) {
+  if (!clientSecret || !stripePromise) {
     return (
       <div className="w-full p-6 bg-yellow-50 dark:bg-yellow-900/20 border border-yellow-200 dark:border-yellow-800 rounded-lg">
         <p className="text-yellow-800 dark:text-yellow-200">Setting up secure checkout...</p>

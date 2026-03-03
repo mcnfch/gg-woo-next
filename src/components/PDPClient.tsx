@@ -23,6 +23,7 @@ interface ProductAttribute {
 
 interface Variation {
   id: number;
+  sku?: string;
   image?: ProductImage;
   attributes: Array<{
     name: string;
@@ -39,6 +40,7 @@ interface Product {
   name: string;
   slug: string;
   type: string;
+  sku?: string;
   price?: string;
   regular_price?: string;
   sale_price?: string;
@@ -80,7 +82,7 @@ export default function PDPClient({
   const [selectedVariation, setSelectedVariation] = useState<Variation | null>(null);
   type SectionId = 'description' | 'returns' | 'shipping';
   const [showDetails, setShowDetails] = useState(false);
-  const [activeSection, setActiveSection] = useState<SectionId | null>('description');
+  const [activeSection, setActiveSection] = useState<SectionId | null>(null);
   const [isAddingToCart, setIsAddingToCart] = useState(false);
   const [showBuyNow, setShowBuyNow] = useState(false);
   const [buyNowError, setBuyNowError] = useState<string | null>(null);
@@ -302,6 +304,7 @@ export default function PDPClient({
                 variations={variations}
                 onVariantChange={handleVariantChange}
                 primaryImage={product.images?.[0]}
+                productSku={product.sku}
               />
             )}
 
@@ -345,6 +348,7 @@ export default function PDPClient({
                 </div>
               )}
             </div>
+
           </div>
         </div>
 
@@ -364,9 +368,9 @@ export default function PDPClient({
           {/* Mobile Product Info Section */}
           <div className="p-4 space-y-4">
             <div>
-              <h1 className="text-2xl font-bold text-gray-900 dark:text-white leading-tight mb-2">
+              <p className="text-2xl font-bold text-gray-900 dark:text-white leading-tight mb-2">
                 {product.name}
-              </h1>
+              </p>
               {(product.average_rating !== undefined && product.average_rating !== null && parseFloat(product.average_rating) > 0) && (
                 <div className="mb-3">
                   <StarRating
@@ -399,12 +403,13 @@ export default function PDPClient({
                 variations={variations}
                 onVariantChange={handleVariantChange}
                 primaryImage={product.images?.[0]}
+                productSku={product.sku}
               />
             )}
 
             {/* Benefits */}
             <div className="bg-gray-50 dark:bg-gray-800/50 rounded-lg p-4">
-              <h3 className="font-semibold text-gray-900 dark:text-white mb-3">Why You&apos;ll Love It</h3>
+              <p className="font-semibold text-gray-900 dark:text-white mb-3">Why You&apos;ll Love It</p>
               <ul className="space-y-2 text-sm">
                 <li className="flex items-start space-x-2">
                   <span className="text-green-500 mt-0.5">✓</span>
@@ -421,15 +426,54 @@ export default function PDPClient({
               </ul>
             </div>
 
-            {product.description && (
-              <div className="border-t pt-6">
-                <h3 className="font-semibold text-gray-900 dark:text-white mb-3">Description</h3>
-                <div 
-                  className="prose prose-sm max-w-none text-gray-700 dark:text-gray-300"
-                  dangerouslySetInnerHTML={{ __html: product.description }}
-                />
-              </div>
-            )}
+          </div>
+        </div>
+
+        {/* Product Tabs Accordion - Shared for both layouts */}
+        <div className="p-4 lg:p-8 pb-20 md:pb-8">
+          <div className="max-w-4xl mx-auto">
+            <div className="product-tabs mb-12 relative z-10">
+              {sections.map((section, index) => (
+                <div
+                  key={section.id}
+                  className={`border-t border-gray-200 dark:border-gray-700 ${
+                    index === sections.length - 1 ? 'border-b' : ''
+                  }`}
+                >
+                  <button
+                    type="button"
+                    className="w-full flex justify-between items-center py-4 text-left touch-manipulation"
+                    aria-expanded={activeSection === section.id}
+                    onClick={() => toggleSection(section.id)}
+                  >
+                    <h3 className="text-lg font-medium dark:text-white uppercase">
+                      {section.title}
+                    </h3>
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      className={`transition-transform duration-200 text-gray-500 dark:text-gray-400 ${
+                        activeSection === section.id ? 'rotate-180' : ''
+                      }`}
+                    >
+                      <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                  </button>
+                  {activeSection === section.id && (
+                    <div className="pb-4">
+                      {section.content}
+                    </div>
+                  )}
+                </div>
+              ))}
+            </div>
           </div>
         </div>
 
@@ -444,7 +488,7 @@ export default function PDPClient({
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
                   </svg>
                 </div>
-                <h3 className="font-semibold text-gray-900 dark:text-white mb-2">Premium Quality</h3>
+                <p className="font-semibold text-gray-900 dark:text-white mb-2">Premium Quality</p>
                 <p className="text-gray-600 dark:text-gray-400 text-sm">Made with the finest materials for lasting durability</p>
               </div>
               <div className="text-center">
@@ -453,7 +497,7 @@ export default function PDPClient({
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
                   </svg>
                 </div>
-                <h3 className="font-semibold text-gray-900 dark:text-white mb-2">Festival Ready</h3>
+                <p className="font-semibold text-gray-900 dark:text-white mb-2">Festival Ready</p>
                 <p className="text-gray-600 dark:text-gray-400 text-sm">Perfect for festivals, raves, and special events</p>
               </div>
               <div className="text-center">
@@ -462,7 +506,7 @@ export default function PDPClient({
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zM21 5a2 2 0 00-2-2h-4a2 2 0 00-2 2v12a4 4 0 004 4h4a2 2 0 002-2V5z" />
                   </svg>
                 </div>
-                <h3 className="font-semibold text-gray-900 dark:text-white mb-2">Unique Design</h3>
+                <p className="font-semibold text-gray-900 dark:text-white mb-2">Unique Design</p>
                 <p className="text-gray-600 dark:text-gray-400 text-sm">One-of-a-kind psychedelic patterns you won&apos;t find elsewhere</p>
               </div>
             </div>
@@ -513,7 +557,7 @@ export default function PDPClient({
             onClick={(event) => event.stopPropagation()}
           >
             <div className="flex items-center justify-between px-6 py-4 border-b border-gray-200 dark:border-gray-700">
-              <h3 className="text-lg font-semibold text-gray-900 dark:text-white">Product Details</h3>
+              <p className="text-lg font-semibold text-gray-900 dark:text-white">Product Details</p>
               <button
                 type="button"
                 onClick={() => setShowDetails(false)}

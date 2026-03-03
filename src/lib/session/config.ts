@@ -24,7 +24,7 @@ export const sessionOptions: SessionOptions = {
   cookieName: 'cart_session',
   ttl: 60 * 60 * 24 * 90, // 90 days
   cookieOptions: {
-    secure: process.env.NODE_ENV === 'production',
+    secure: false,
     httpOnly: true,
     sameSite: 'lax',
     path: '/',
